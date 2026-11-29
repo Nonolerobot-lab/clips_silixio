@@ -3,7 +3,7 @@
     {
       "date": "BACKLOG",
       "label": "⏳ Clips en retard",
-      "total_clips": 315,
+      "total_clips": 360,
       "streamers": [
         "acorn",
         "akiiral2",
@@ -11,7 +11,9 @@
         "asianjeff",
         "aussieantics",
         "buzzftn",
+        "community",
         "gentlemates",
+        "grizl raz",
         "izzi",
         "k1ng",
         "khanada_",
@@ -31,6 +33,20 @@
         "vadeal",
         "venofn",
         "wazz",
+        "zetfartv"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "total_clips": 53,
+      "streamers": [
+        "akiiral2",
+        "leothecrack",
+        "momsyfnv2",
+        "mrsavage",
+        "revenja",
+        "shxrkfnbr",
+        "stizo_",
         "zetfartv"
       ]
     },
@@ -164,23 +180,7 @@
         "wazz",
         "zetfartv"
       ]
-    },
-    {
-      "date": "2026-11-22",
-      "total_clips": 40,
-      "streamers": [
-        "aussieantics",
-        "community",
-        "khanada_",
-        "leothecrack",
-        "noahreyli",
-        "revenja",
-        "revenja_",
-        "risezd",
-        "snayzy",
-        "zetfartv"
-      ]
     }
   ],
-  "latest": "2026-11-28"
+  "latest": "2026-11-29"
 }
