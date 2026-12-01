@@ -3,37 +3,45 @@
     {
       "date": "BACKLOG",
       "label": "⏳ Clips en retard",
-      "total_clips": 413,
+      "total_clips": 305,
       "streamers": [
-        "acorn",
         "akiiral2",
-        "artskill",
         "asianjeff",
         "aussieantics",
         "buzzftn",
+        "chapfnr",
         "community",
         "gentlemates",
         "grizl raz",
-        "izzi",
-        "k1ng",
-        "khanada_",
         "kurama_203",
         "leothecrack",
         "momsyfnv2",
         "mrsavage",
         "nikof",
         "noahreyli",
-        "peterbot",
-        "podasai",
         "queasy",
         "revenja",
         "rezonfn",
         "shxrkfnbr",
-        "snayzy",
         "stizo_",
         "vadeal",
         "venofn",
         "wazz",
+        "zetfartv"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "total_clips": 54,
+      "streamers": [
+        "artskill",
+        "community",
+        "kurama_203",
+        "leothecrack",
+        "queasy",
+        "revenja",
+        "stizo_",
+        "taysonbanana",
         "zetfartv"
       ]
     },
@@ -142,33 +150,7 @@
         "vadeal",
         "venofn"
       ]
-    },
-    {
-      "date": "2026-11-24",
-      "total_clips": 165,
-      "streamers": [
-        "acorn",
-        "akiiral2",
-        "artskill",
-        "aussieantics",
-        "buzzftn",
-        "izzi",
-        "k1ng",
-        "khanada_",
-        "kurama_203",
-        "leothecrack",
-        "mrsavage",
-        "nikof",
-        "peterbot",
-        "podasai",
-        "revenja",
-        "shxrkfnbr",
-        "snayzy",
-        "stizo_",
-        "wazz",
-        "zetfartv"
-      ]
     }
   ],
-  "latest": "2026-11-30"
+  "latest": "2026-12-01"
 }
