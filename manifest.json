@@ -145,7 +145,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 32,
+      "note_jour_raison": "Second clip commu de Stizo, drôle mais moins lisible",
+      "redacteur_description": "Autre clip de Stizo envoyé par la communauté : un joueur en skin blanc se bat dans des constructions en brique en fin de zone, Stizo réagit en webcam."
     },
     {
       "filename": "clip_001_dentoz-kbac_score95_community_pro.mp4",
@@ -254,7 +257,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 39,
+      "note_jour_raison": "Clip drôle validé par la commu, Stizo très gardé",
+      "redacteur_description": "Clip de Stizo envoyé par la communauté : il suit avec sa webcam une fin de partie au-dessus de l'eau dans une cup, séquence validée comme drôle."
     },
     {
       "filename": "clip_001_wazz_score80.mp4",
@@ -365,7 +371,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "Pique sur Solary liée à l'actu, voix peu raccord",
+      "redacteur_description": "En cast avec Grimz, WaZz chambre Solary et Revenja sur les salaires et le budget joueurs, puis demande une game rapide sur Pixie."
     },
     {
       "filename": "clip_002_revenja_score80.mp4",
@@ -477,7 +486,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "Actu Solary du jour mais talk sur écran fixe",
+      "redacteur_description": "Devant le visuel Merci de Solary, Revenja tease une recrue qu'on n'imagine pas chez Solary parce que le club ne pourrait pas se l'offrir."
     },
     {
       "filename": "clip_005_leothecrack_score70.mp4",
@@ -589,7 +601,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "Annonce de tournoi sur affiche fixe, talk pur",
+      "redacteur_description": "Léo affiche le visuel de son tournoi 2v2 à 4000 euros et colle le lien dans le chat en expliquant le format à 16 équipes."
     },
     {
       "filename": "clip_003_mrsavage_score70_subs.mp4",
@@ -700,7 +715,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "Victory Royale de MrSavage, streamer gardé 4 %",
+      "redacteur_description": "MrSavage gagne le dernier combat de construction contre Szamek et décroche la Victory Royale en duo, presque sans un mot."
     },
     {
       "filename": "clip_006_buzzftn_score70.mp4",
@@ -812,7 +830,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 41,
+      "note_jour_raison": "Victory Royale de Buzz en Perf Cup, vr très gardé",
+      "redacteur_description": "Buzz gagne un combat de construction en fin de partie et la Victory Royale s'affiche en Performance Cup trio. Il annonce ensuite que son trio est top killers malgré un top 34."
     },
     {
       "filename": "clip_007_revenja_score70.mp4",
@@ -923,7 +944,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "Talk sans transcription, anecdote de coulisses Solary",
+      "redacteur_description": "Pendant un cast, Revenja raconte qu'un joueur pro lui a envoyé un GIF pour se proposer à Solary après les départs."
     },
     {
       "filename": "clip_004_wazz_score70.mp4",
@@ -991,9 +1015,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1KJAk9hnKgDA7XaPcW6c2TkhwHGV9d47j/view",
       "chat_clip_url": "",
       "size_mb": 32.8,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-02_1",
+      "arc_position": 1,
+      "arc_label": "HAVOK EN PERF CUP : TRIPLE KILL DE PIXIE PUIS TOP 1",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1034,7 +1058,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 21,
+      "note_jour_raison": "Triple kill de Pixie casté par WaZz, pioche finale",
+      "redacteur_description": "WaZz s'enflamme sur Pixie qui met une grosse balle de pompe, finit le deuxième en l'air et le troisième à la pioche."
     },
     {
       "filename": "clip_008_wazz_score70.mp4",
@@ -1102,9 +1129,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1NWB-HrKWZc_DGnRdN9KsX5zQaD3gTguE/view",
       "chat_clip_url": "",
       "size_mb": 33.5,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-02_1",
+      "arc_position": 2,
+      "arc_label": "HAVOK EN PERF CUP : TRIPLE KILL DE PIXIE PUIS TOP 1",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1145,7 +1172,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 46,
+      "note_jour_raison": "Top 1 HavoK à 49 kills, Victory Royale et qualification",
+      "redacteur_description": "WaZz et ses co-casteurs hurlent pendant la fin de partie des joueurs HavoK, qui décrochent la Victory Royale à 49 kills et montent à 339 points."
     },
     {
       "filename": "clip_015_snayzy_score60.mp4",
@@ -1214,9 +1244,9 @@
       "drive_view_url": "https://drive.google.com/file/d/15Wfg8nkt53PdwX2NJNipDkMd_jSe_G2W/view",
       "chat_clip_url": "",
       "size_mb": 52.4,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-02_2",
+      "arc_position": 1,
+      "arc_label": "SNAYZY AU CAST DE LA PERF CUP : LE CANON ET LES 26 KILLS",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1257,7 +1287,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 37,
+      "note_jour_raison": "Snayzy s'enflamme en cast, 26 kills et top 1",
+      "redacteur_description": "Snayzy caste la fin de partie de Morax, à 26 kills, qui joue le top 1 dans une zone sur l'eau. Il s'emballe en oh la la jusqu'à l'écran de fin."
     },
     {
       "filename": "clip_013_vadeal_score60_subs.mp4",
@@ -1369,7 +1402,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "Fou rire de Vadeal en allemand, déjà jeté le 28/11",
+      "redacteur_description": "Vadeal, Rezon et Qerz achèvent un joueur qui porte le token, puis Vadeal part dans un long fou rire en webcam."
     },
     {
       "filename": "clip_017_mrsavage_score60_subs.mp4",
@@ -1480,7 +1516,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "Plainte en anglais sur écran de classement fixe",
+      "redacteur_description": "Devant le classement de la Performance Cup, MrSavage dit qu'il passera à plein temps sur GTA 6 si Fortnite garde ces règles."
     },
     {
       "filename": "clip_016_buzzftn_score60.mp4",
@@ -1592,7 +1631,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 14,
+      "note_jour_raison": "Fight de Buzz en maison, pas de conclusion claire",
+      "redacteur_description": "Buzz entre dans une maison, tombe sur une équipe et enchaîne le combat en répétant qu'ils sont là, pendant que ses mates commentent."
     },
     {
       "filename": "clip_011_aussieantics_score60_subs.mp4",
@@ -1703,7 +1745,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "Triple kill en cast anglais, Aussie peu gardé hors finales",
+      "redacteur_description": "AussieAntics commente un 1v3 en tournoi qui finit en triple kill, avec l'overlay OMFG BEST 1V3 à l'écran."
     },
     {
       "filename": "clip_012_wazz_score60.mp4",
@@ -1814,7 +1859,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "Mise au point de 70 s sur les fans, ton posé",
+      "redacteur_description": "WaZz répond aux comptes qui annoncent quitter HavoK sur Twitter : il dit ne jamais les avoir vus en cast et recadre aussi ses ultras."
     },
     {
       "filename": "clip_009_mrsavage_score60_subs.mp4",
@@ -1926,7 +1974,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "Savage meurt dans la zone, 134 vues mais anglais",
+      "redacteur_description": "MrSavage meurt dans la tempête à deux ticks et peste contre les nouvelles zones de la Performance Cup."
     },
     {
       "filename": "clip_014_akiiral2_score60.mp4",
@@ -2037,7 +2088,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "Akiira sans voix ni cam, simple fight, top 1 non montré",
+      "redacteur_description": "Akiira enchaîne des combats de construction en duo en fin de partie, sans webcam ni voix exploitable. Le top 1 annoncé n'apparaît pas à l'écran."
     },
     {
       "filename": "clip_010_stizo__score60.mp4",
@@ -2148,7 +2202,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "Info mercato Tylio mais talk, sans transcription",
+      "redacteur_description": "Pendant un cast, Stizo explique que plusieurs structures ont fait une offre à Tylio et que sa prolongation chez GameWard n'est pas acquise."
     },
     {
       "filename": "clip_018_aussieantics_score60_subs.mp4",
@@ -2259,7 +2316,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 25,
+      "note_jour_raison": "Victory Royale castée, 1v2 d'Acorn, vr souvent gardé",
+      "redacteur_description": "AussieAntics suit Acorn qui gagne un 1v2 final et décroche la Victory Royale dans une partie à 28 kills."
     },
     {
       "filename": "clip_020_aussieantics_score60_subs.mp4",
@@ -2371,7 +2431,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "Explication de règlement en anglais, talk jamais gardé",
+      "redacteur_description": "AussieAntics détaille à l'écran les nouvelles zones et la limite de 400 matériaux de la Performance Cup, qu'il juge être le pire tournoi."
     },
     {
       "filename": "clip_022_snayzy_score60.mp4",
@@ -2482,7 +2545,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "Aveu sur M8 intéressant mais talk sans transcription",
+      "redacteur_description": "Pendant un cast, Snayzy confie que son cœur a toujours penché du côté de M8, où il dit avoir vécu les moments les plus forts."
     },
     {
       "filename": "clip_019_aussieantics_score60_subs.mp4",
@@ -2594,7 +2660,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "Anecdote racontée en anglais, aucun moment de jeu",
+      "redacteur_description": "AussieAntics raconte qu'un fan l'a abordé à l'urinoir pendant un spectacle avec ses parents, sur fond de partie sans action."
     },
     {
       "filename": "clip_021_aussieantics_score60_subs.mp4",
@@ -2705,7 +2774,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "Réaction anglophone sur joueurs inconnus du public FR",
+      "redacteur_description": "AussieAntics s'enflamme quand Lacey élimine Ron en tournoi, puis le stream passe sur l'écran de sélection de round."
     },
     {
       "filename": "clip_024_stizo__score50.mp4",
@@ -2816,7 +2888,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 30,
+      "note_jour_raison": "Stizo funny très gardé, 86 vues, piège au lapin",
+      "redacteur_description": "Stizo commente un joueur qui piège son adversaire à l'ancienne avec un lapin dans un combat confus en maison, et le trouve incroyable."
     },
     {
       "filename": "clip_026_izziftn_score50.mp4",
@@ -2939,7 +3014,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "Izzi jamais gardé sur 30 jours, duel sans voix",
+      "redacteur_description": "Izzi gagne un duel de construction en hauteur en Eval Cup NAC et crie qu'il a gagné."
     },
     {
       "filename": "clip_027_leothecrack_score50.mp4",
@@ -3051,7 +3129,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "Bavardage de Léo en spectate, aucune action",
+      "redacteur_description": "Léo chambre Lovero qui se moque de l'accent de sa mère et de son chat Milou, pendant une phase de spectate sans combat."
     },
     {
       "filename": "clip_028_vadeal_score50.mp4",
@@ -3162,7 +3243,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "Vadeal danse en silence, aucun contexte Fortnite",
+      "redacteur_description": "Vadeal danse debout face à sa webcam dans sa chambre pendant trente secondes, sans un mot."
     },
     {
       "filename": "clip_023_mrsavage_score50_subs.mp4",
@@ -3273,7 +3357,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "Endgame confus de Savage, phrase répétée, pas de pic",
+      "redacteur_description": "MrSavage se bat dans un endgame chargé et répète qu'un joueur le guette dans son dos."
     },
     {
       "filename": "clip_030_momsyfnv2_score50.mp4",
@@ -3384,7 +3471,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "Momsy muet, jamais gardé, fights sans temps fort",
+      "redacteur_description": "Momsy enchaîne en silence plusieurs combats au fusil en ville, près d'un pont."
     },
     {
       "filename": "clip_031_revenja_score50.mp4",
@@ -3495,7 +3585,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "Cast de Revenja sur un kill, action modeste",
+      "redacteur_description": "Revenja caste Teiko qui récupère le kill sur Daïa, avec un passage sur la carte entre deux actions."
     },
     {
       "filename": "clip_025_rezonfn_score50_subs.mp4",
@@ -3607,7 +3700,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 1,
+      "note_jour_raison": "Talk en allemand, Rezon jamais gardé",
+      "redacteur_description": "Rezon affirme en jouant qu'il connaît le projet Fortnite 2 depuis la Gamescom et qu'il est préparé depuis des années."
     },
     {
       "filename": "clip_029_snayzy_score50.mp4",
@@ -3718,7 +3814,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 23,
+      "note_jour_raison": "Snayzy joue lui-même, 180 en boxfight puis chambrage",
+      "redacteur_description": "En box fight créatif, Snayzy place un 180 puis une cool box et chambre son adversaire en lui disant qu'il l'a choqué."
     },
     {
       "filename": "clip_032_risezd_score50_subs.mp4",
@@ -3829,7 +3928,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "Fight de Rise en anglais, streamer gardé 6 %",
+      "redacteur_description": "Rise enchaîne un combat rapide dans les builds avec ses mates, puis l'écran de classement s'affiche."
     },
     {
       "filename": "clip_033_noahreyli_score50_subs.mp4",
@@ -3941,7 +4043,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 17,
+      "note_jour_raison": "Noahreyli hurle après un boxfight gagné, cri net",
+      "redacteur_description": "Noahreyli gagne un combat en box, bonnet de Noël sur le skin, et crie plusieurs fois en suédois."
     },
     {
       "filename": "clip_037_snayzy_score50.mp4",
@@ -4009,9 +4114,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1A_PYAY4PX43JSvyCBoSEOQvoTZjNGZGQ/view",
       "chat_clip_url": "",
       "size_mb": 34.7,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-02_2",
+      "arc_position": 2,
+      "arc_label": "SNAYZY AU CAST DE LA PERF CUP : LE CANON ET LES 26 KILLS",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -4052,7 +4157,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 27,
+      "note_jour_raison": "Snayzy sidéré par un joueur caché dans le canon",
+      "redacteur_description": "En cast de la Perf Cup, Snayzy voit un joueur partir du canon et traverser le ciel, et répète qu'il ne comprend pas comment."
     },
     {
       "filename": "clip_038_revenja_score50.mp4",
@@ -4164,7 +4272,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "Talk, la voix ne porte pas le pronostic annoncé",
+      "redacteur_description": "En pleine partie, Revenja répond au chat sur les cups et donne son pronostic sur des départs chez HavoK."
     },
     {
       "filename": "clip_039_revenja_score50.mp4",
@@ -4276,7 +4387,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 19,
+      "note_jour_raison": "Victory Royale en partie perso, joueurs inconnus",
+      "redacteur_description": "Revenja commente le 1v1 final de sa partie personnalisée : Reflex bat Vava et la Victory Royale s'affiche."
     },
     {
       "filename": "clip_034_mrsavage_score50_subs.mp4",
@@ -4388,7 +4502,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "Mort et rage brève de Savage, écran de score",
+      "redacteur_description": "MrSavage se fait éliminer par Yaaghi, peste contre le jeu et reste sur l'écran de résultats."
     },
     {
       "filename": "clip_035_rezonfn_score50_subs.mp4",
@@ -4500,7 +4617,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "Clip de 5 secondes, Rezon jamais gardé",
+      "redacteur_description": "Rezon crie en boucle pendant cinq secondes de combat rapproché, puis le clip s'arrête."
     },
     {
       "filename": "clip_040_aussieantics_score50_subs.mp4",
@@ -4612,7 +4732,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "Talk sur la future carte, coupure de signal au milieu",
+      "redacteur_description": "AussieAntics parle de la future carte en forme de planète, voit Swizzy détruire un joueur, puis sa carte de capture affiche No Signal."
     },
     {
       "filename": "clip_044_revenja_score50.mp4",
@@ -4724,7 +4847,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "Talk avant la finale, liste de noms, rien ne se passe",
+      "redacteur_description": "Revenja lit des messages et cite les joueurs présents avant la finale de la Performance Cup, avec plusieurs fenêtres ouvertes à l'écran."
     },
     {
       "filename": "clip_042_aussieantics_score50_subs.mp4",
@@ -4836,7 +4962,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "Talk en anglais, info Pollo Shark seulement suggérée",
+      "redacteur_description": "En appel avec AussieAntics, Pollo, face caméra devant un sapin, laisse entendre qu'il pourrait jouer la Reload en duo avec Shark."
     },
     {
       "filename": "clip_043_aussieantics_score50_subs.mp4",
@@ -4947,7 +5076,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "Réaction anglophone, Peterbot survit, pas de chute nette",
+      "redacteur_description": "AussieAntics n'en revient pas quand Peterbot survit à 190 de dégâts, puis se moque de la voix de Jolly."
     },
     {
       "filename": "clip_041_mrsavage_score50_subs.mp4",
@@ -5058,7 +5190,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "Fight banal de Savage, 1 vue, rien à monter",
+      "redacteur_description": "MrSavage et son coéquipier gagnent un combat contre une équipe, se soignent et repartent."
     },
     {
       "filename": "clip_001_noiagg_score50_twitter_2127899929272045941_subs.mp4",
@@ -5170,7 +5305,284 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "Clip Twitter court, vanne risquée, image très petite",
+      "redacteur_description": "Noia crie que sa vie en dépend pendant une action, lâche une comparaison absurde puis échoue à 110 de dégâts."
     }
-  ]
+  ],
+  "redacteur": {
+    "sujet_du_jour": "La Performance Cup sous les nouvelles règles, racontée par les casts : c'est la seule actu du brief portée par des clips que Silixio garde (Victory Royale, cris de cast), alors que les départs Solary n'arrivent qu'en talk.",
+    "titres": [
+      {
+        "titre": "HAVOK QUALIFIÉ SUR UN TOP 1 À 49 KILLS 🤯 BUZZ GAGNE EN PERF CUP 🏆",
+        "accroche_1": {
+          "clip_id": "co_SpinelessGlamorousPepperoniTBTacoRight-zjp5wAO96ensd7xs__wazz_1202",
+          "pourquoi": "Victory Royale des HavoK à 49 kills castée par WaZz, avec la qualification annoncée.",
+          "existe": true,
+          "streamer": "wazz"
+        },
+        "accroche_2": {
+          "clip_id": "co_FaintShortPeachSwiftRage-ppXtefEhw_f2msi0__buzzftn_1202",
+          "pourquoi": "Victory Royale de Buzz à l'écran en Performance Cup trio.",
+          "existe": true,
+          "streamer": "buzzftn"
+        },
+        "angle": "performance"
+      },
+      {
+        "titre": "REVENJA TEASE UN ÉNORME TRANSFERT CHEZ SOLARY 😱 WAZZ LE TACLE SUR SON SALAIRE 😡",
+        "accroche_1": {
+          "clip_id": "co_LongSeductiveEggMcaT-UigzNesjC1qEcxhs__revenja_1202",
+          "pourquoi": "Revenja parle d'une recrue qu'on n'imagine pas chez Solary, l'actu du brief.",
+          "existe": true,
+          "streamer": "revenja"
+        },
+        "accroche_2": {
+          "clip_id": "co_RelievedHappyFalconBloodTrail-2BdY6xxiVr6srK6D__wazz_1202",
+          "pourquoi": "WaZz chambre Revenja et Solary sur le salaire et le budget joueurs.",
+          "existe": true,
+          "streamer": "wazz"
+        },
+        "angle": "actu"
+      },
+      {
+        "titre": "SNAYZY AVOUE QUE SON CŒUR EST CHEZ M8 🥹 MRSAVAGE VEUT QUITTER FORTNITE ? 😡",
+        "accroche_1": {
+          "clip_id": "co_DifferentTriangularWatercressDatSheffy-txsE8YIZSenm5RRp__snayzy_1202",
+          "pourquoi": "Snayzy dit que son cœur a toujours penché du côté de M8.",
+          "existe": true,
+          "streamer": "snayzy"
+        },
+        "accroche_2": {
+          "clip_id": "co_SpoopyKitschyNoodleCoolStoryBob-DtrKmfoS16MneYxU__mrsavage_1202",
+          "pourquoi": "MrSavage menace de passer à plein temps sur GTA 6 si les règles restent, d'où la question.",
+          "existe": true,
+          "streamer": "mrsavage"
+        },
+        "angle": "croustillant"
+      }
+    ],
+    "a_eviter": "Ne pas refaire le drama M8 contre HavoK ni la TCS Cup du 01/12, et ne pas bâtir le titre n° 1 sur des clips talk ou des blagues de Léo : Silixio les a tous jetés.",
+    "modele": "claude-fable-5-2",
+    "genere_le": "2026-12-02T06:35:38",
+    "plan": {
+      "titre_index": 1,
+      "titre": "HAVOK QUALIFIÉ SUR UN TOP 1 À 49 KILLS 🤯 BUZZ GAGNE EN PERF CUP 🏆",
+      "duree_cible_min": 15,
+      "ossature": [
+        {
+          "position": 1,
+          "clip_id": "co_SpinelessGlamorousPepperoniTBTacoRight-zjp5wAO96ensd7xs__wazz_1202",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "ouverture",
+          "pourquoi": "Cris de cast, Victory Royale et qualification : se comprend sans contexte, c'est l'accroche 1."
+        },
+        {
+          "position": 2,
+          "clip_id": "co_PoliteBrainyLeopardKappaClaus-_UQ3m3graHVTSOy-__wazz_1202",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Même cast : le triple kill de Pixie prolonge la soirée HavoK."
+        },
+        {
+          "position": 3,
+          "clip_id": "co_HilariousHandsomeWasabiDancingBanana-urqdhFxMtZPGyGlL__snayzy_1202",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Autre cast de la même cup : Snayzy s'enflamme sur les 26 kills de Morax."
+        },
+        {
+          "position": 4,
+          "clip_id": "co_DreamySparklyWrenchEleGiggle-VIbF0EYaxlEVNBig__snayzy_1202",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Respiration drôle chez Snayzy avec le joueur caché dans le canon."
+        },
+        {
+          "position": 5,
+          "clip_id": "community_dentoz-kbac",
+          "streamer": "community",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Clip drôle de Stizo validé par la commu, change de voix et de ton."
+        },
+        {
+          "position": 6,
+          "clip_id": "community_dentoz-7u5g",
+          "streamer": "community",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Second clip commu de Stizo, court, à enchaîner avec le précédent."
+        },
+        {
+          "position": 7,
+          "clip_id": "co_VibrantIgnorantArtichokeDAESuppy-DhP0mDFxrV51xIPD__stizo_1202",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Stizo encore, le piège au lapin, clip le plus vu de son lot."
+        },
+        {
+          "position": 8,
+          "clip_id": "co_FlirtyCallousRamenKeyboardCat-k9iZaT2FduAsqrPp__revenja_1202",
+          "streamer": "revenja",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Fait entrer Revenja au cast avant sa Victory Royale."
+        },
+        {
+          "position": 9,
+          "clip_id": "co_SpunkyVivaciousPistachioOhMyDog-QUjjq_itABo7Z1Sb__revenja_1202",
+          "streamer": "revenja",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "1v1 final et Victory Royale chez Revenja, relance le rythme."
+        },
+        {
+          "position": 10,
+          "clip_id": "co_AttractiveBlazingTrayRiPepperonis-nuQXXcbEcM2vmziG__buzzftn_1202",
+          "streamer": "buzzftn",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Installe Buzz en cup juste avant son top 1."
+        },
+        {
+          "position": 11,
+          "clip_id": "co_FaintShortPeachSwiftRage-ppXtefEhw_f2msi0__buzzftn_1202",
+          "streamer": "buzzftn",
+          "existe": true,
+          "role": "reponse",
+          "pourquoi": "La Victory Royale de Buzz promise par le titre, vers 60 % de la vidéo."
+        },
+        {
+          "position": 12,
+          "clip_id": "co_AdventurousSpoopyGoldfishTBTacoLeft-7VrobojbqM3aGAqM__snayzy_1202",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Snayzy joue lui-même et chambre après son 180."
+        },
+        {
+          "position": 13,
+          "clip_id": "co_InspiringHelpfulShallotJebaited-Wok-dLSMhWR7LMmI__aussieantics_1202",
+          "streamer": "aussieantics",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Victory Royale d'Acorn à 28 kills côté NA."
+        },
+        {
+          "position": 14,
+          "clip_id": "co_LazyFreezingMuleBudBlast-g23gLLEVT30FICJO__aussieantics_1202",
+          "streamer": "aussieantics",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Triple kill court casté par AussieAntics, colle au clip précédent."
+        },
+        {
+          "position": 15,
+          "clip_id": "co_FriendlyHelpfulPenguinJKanStyle-TX3OqVk4ZxW7rOQA__noahreyli_1202",
+          "streamer": "noahreyli",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Cri de Noahreyli, très court, donne du rythme."
+        },
+        {
+          "position": 16,
+          "clip_id": "co_GentleVainDoveANELE-7QPWh7s90_J2ojp6__akiiral2_1202",
+          "streamer": "akiiral2",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Fait entrer Akiira, un Français, avant la fin."
+        },
+        {
+          "position": 17,
+          "clip_id": "co_BoxyRepleteHamsterRedCoat-VEhF0NIxmfcPldD5__mrsavage_1202",
+          "streamer": "mrsavage",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Victory Royale de MrSavage, dernière victoire avant la chute."
+        },
+        {
+          "position": 18,
+          "clip_id": "co_FantasticRepleteMetalFrankerZ-WtxuaduNUjXM10WD__vadeal_1202",
+          "streamer": "vadeal",
+          "existe": true,
+          "role": "chute",
+          "pourquoi": "Le fou rire de Vadeal laisse sur une émotion légère."
+        }
+      ],
+      "reponse_du_titre": {
+        "clip_id": "co_FaintShortPeachSwiftRage-ppXtefEhw_f2msi0__buzzftn_1202",
+        "streamer": "buzzftn",
+        "existe": true,
+        "minute_cible": 9.0
+      },
+      "remplissage": "Entre les clips de l'ossature, compléter avec le recadrage de WaZz sur Solary et le clip de MrSavage qui meurt dans la nouvelle zone, pour rappeler les règles de la Perf Cup."
+    },
+    "miniature": {
+      "source": "fable",
+      "titre": "HAVOK QUALIFIÉ SUR UN TOP 1 À 49 KILLS 🤯 BUZZ GAGNE EN PERF CUP 🏆",
+      "gauche": {
+        "clip_id": "co_SpinelessGlamorousPepperoniTBTacoRight-zjp5wAO96ensd7xs__wazz_1202",
+        "streamer": "wazz",
+        "texte": "HAVOK QUALIFIÉ SUR UN TOP 1 À 49 KILLS",
+        "punchline": "49 KILLS !!",
+        "emoji": "🤯",
+        "expression": "shouting with excitement, mouth wide open, eyebrows raised, leaning toward the camera",
+        "scene": "Fortnite endgame in a tight storm circle, Victory Royale banner visible, wooden builds in the background",
+        "palette": [
+          "hot pink",
+          "cyan",
+          "white"
+        ],
+        "planche_case": 15,
+        "seconde": 25.37,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Bannière Victory Royale à l'écran en fin de partie, sans visage de WaZz"
+      },
+      "droite": {
+        "clip_id": "co_FaintShortPeachSwiftRage-ppXtefEhw_f2msi0__buzzftn_1202",
+        "streamer": "buzzftn",
+        "texte": "BUZZ GAGNE EN PERF CUP",
+        "punchline": "ON EST TOP KILLERS",
+        "emoji": "🏆",
+        "expression": "proud confident grin, chin slightly up, one fist clenched at chest level",
+        "scene": "Fortnite character standing on a build above water at sunset, Victory Royale banner in the sky",
+        "palette": [
+          "orange",
+          "navy blue",
+          "gold"
+        ],
+        "planche_case": 11,
+        "seconde": 18.18,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Bannière Victory Royale au-dessus du skin de Buzz, sans webcam"
+      },
+      "element_jeu": {
+        "clip_id": "co_SpinelessGlamorousPepperoniTBTacoRight-zjp5wAO96ensd7xs__wazz_1202",
+        "streamer": "wazz",
+        "planche_case": 15,
+        "seconde": 25.37,
+        "description": "écran Victory Royale du top 1 des HavoK"
+      },
+      "idee_creative": "Aucun des deux clips ne montre de visage : WaZz et Buzz ne sont pas à l'écran, il faut une photo de chacun. À gauche, WaZz crie devant la bannière Victory Royale avec trois médailles de kill posées devant lui ; à droite, Buzz sourit, la couronne de la victoire posée sur une construction.",
+      "visage_manquant": "wazz (et buzz pour la moitié droite)",
+      "idees_de_repli": [
+        "À gauche, le visage de Snayzy pris dans son clip de box fight, case 6, à la place de WaZz, avec le texte 26 KILLS.",
+        "Sans photo de Buzz, garder à droite son skin sous la bannière Victory Royale en grand, avec la couronne au premier plan."
+      ],
+      "ambiance": "Lumière vive de fin de partie, joie de victoire des deux côtés, plus explosive à gauche et plus fière à droite.",
+      "a_eviter": "Pas d'écran de classement ni de lobby, pas deux fois la même bouche ouverte, pas de mains sur la tête.",
+      "assets_demandes": [
+        "Bannière Victory Royale (actuelle)",
+        "Médaille d'élimination (or)",
+        "Couronne de la victoire"
+      ]
+    }
+  }
 }
