@@ -28,6 +28,21 @@
       ]
     },
     {
+      "date": "2026-12-03",
+      "total_clips": 70,
+      "streamers": [
+        "asianjeff",
+        "aussieantics",
+        "leothecrack",
+        "mrsavage",
+        "revenja",
+        "risezd",
+        "snayzy",
+        "stizo_",
+        "zetfartv"
+      ]
+    },
+    {
       "date": "2026-12-02",
       "total_clips": 46,
       "streamers": [
@@ -129,27 +144,7 @@
         "venofn",
         "wazz"
       ]
-    },
-    {
-      "date": "2026-11-26",
-      "total_clips": 53,
-      "streamers": [
-        "asianjeff",
-        "buzzftn",
-        "fortnitefraactu",
-        "k1ng",
-        "khanada_",
-        "kirillianfn1",
-        "kurama_203",
-        "leothecrack",
-        "momsyfnv2",
-        "nikof",
-        "podasai",
-        "revenja",
-        "risezd",
-        "zetfartv"
-      ]
     }
   ],
-  "latest": "2026-12-02"
+  "latest": "2026-12-03"
 }
