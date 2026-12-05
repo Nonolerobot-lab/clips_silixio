@@ -109,9 +109,9 @@
       "drive_view_url": "https://drive.google.com/file/d/19yKtNFOJxA7WHyF7NtNflDMIlfnhp8iJ/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1omBf1pRfg123wCXAJzmsyyzbt315B3Ww&export=download&confirm=t",
       "size_mb": 112.8,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-05_2",
+      "arc_position": 3,
+      "arc_label": "LES ANNONCES HAVOK 2027 : QUI RESTE, QUI PART ?",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -208,7 +208,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 32,
+      "note_jour_raison": "départ de Pixx, pic de chat énorme, sujet du jour",
+      "redacteur_description": "WaZz fait voter le chat puis lance la vidéo : Pixx quitte Havok après deux ans et le chat se remplit de cœurs."
     },
     {
       "filename": "clip_002_01-22-45_score92_v6_hype.mp4",
@@ -277,9 +280,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1M96kjIg7Xn1s-C_ddMCwdKfC3ZdGSHr1/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1q_ot7hwYdgdwxLyvSYTiwgFKexzmw6lu&export=download&confirm=t",
       "size_mb": 121.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-05_2",
+      "arc_position": 5,
+      "arc_label": "LES ANNONCES HAVOK 2027 : QUI RESTE, QUI PART ?",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -380,7 +383,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 50,
+      "note_jour_raison": "faux départ de Wox, plus gros pic du live, bait réussi",
+      "redacteur_description": "La vidéo de Wox ressemble à des adieux puis se retourne : il est en prison chez Havok et reprend un an ferme ; le chat explose."
     },
     {
       "filename": "clip_002_02-17-00_score84_v6_drama.mp4",
@@ -532,7 +538,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "leak du départ de Pixx puis Léo touché, même moment chez WaZz",
+      "redacteur_description": "Mathéo lâche le départ de Pixx en vocal juste avant la vidéo ; Léo croit à un bait puis avoue que ça lui fait de la peine."
     },
     {
       "filename": "clip_004_01-17-46_score83_v6_funny.mp4",
@@ -601,9 +610,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1z3qVChvQ4LoGlmlBV4a-j7BTedu-8DuH/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1cPFzUhLt8t4gSv3r46yVADMsqFSS2_3J&export=download&confirm=t",
       "size_mb": 104.8,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-05_2",
+      "arc_position": 4,
+      "arc_label": "LES ANNONCES HAVOK 2027 : QUI RESTE, QUI PART ?",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -663,7 +672,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 23,
+      "note_jour_raison": "sketch des Danois, chat hilare, vidéo d'org longue",
+      "redacteur_description": "Grimz joue un enquêteur qui accuse Tjino et Pablo d'un vol de matériel et les libère s'ils resignent : ils prolongent."
     },
     {
       "filename": "clip_005_02-28-53_score83_v6_drama.mp4",
@@ -819,7 +831,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 17,
+      "note_jour_raison": "coup de gueule de Léo sur Falcon, vrai pic mais long",
+      "redacteur_description": "Devant la prolongation de Wox, Léo s'emporte : Falcon l'a viré dès sa première mauvaise année, il n'a plus d'amour du maillot."
     },
     {
       "filename": "clip_004_02-24-29_score83_v6_funny.mp4",
@@ -955,7 +970,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 11,
+      "note_jour_raison": "vidéo des Danois vue chez Léo, mieux servie chez WaZz",
+      "redacteur_description": "Léo regarde la fausse garde à vue de Tjino et Pablo qui prolongent chez Havok et se moque du leaker qui annonçait leur départ."
     },
     {
       "filename": "clip_001_01-19-05_score82_v6_drama_subs.mp4",
@@ -1135,7 +1153,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "MrSavage quitte la cup, long, anglais, drama",
+      "redacteur_description": "Troisième de la GameWard Cup, le trio de MrSavage rate la game 4 sur un bug de file ; l'orga ne relance pas et il abandonne."
     },
     {
       "filename": "clip_006_04-28-42_score82_v6_drama.mp4",
@@ -1284,7 +1305,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 13,
+      "note_jour_raison": "accusation de streamhack sur Pixie, croustillant mais 8 minutes",
+      "redacteur_description": "Après la victoire de Pixie, Léo et Nocif repassent la pov pour prouver un streamhack ; Léo se voit refuser le vocal des admins."
     },
     {
       "filename": "clip_005_00-20-33_score81_v6_funny.mp4",
@@ -1353,9 +1377,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1AYFWABxmgrEJGHs7e6kGpjgW2u4Euuyp/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1Q8_RaU_ktayr0CAojHXQ5o0lkkdGP3bL&export=download&confirm=t",
       "size_mb": 65.7,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-05_2",
+      "arc_position": 1,
+      "arc_label": "LES ANNONCES HAVOK 2027 : QUI RESTE, QUI PART ?",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1415,7 +1439,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 19,
+      "note_jour_raison": "gag Grimz CEO, gros pic de chat, vidéo sponsor",
+      "redacteur_description": "Dans la vidéo Asus ROG, Grimz joue le patron et se proclame CEO à la fin ; WaZz découvre le passage en direct."
     },
     {
       "filename": "clip_008_02-34-38_score80_v6_hype.mp4",
@@ -1608,7 +1635,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 24,
+      "note_jour_raison": "finale GameWard en POV Nocif, longue, top 1 à l'écran",
+      "redacteur_description": "Léo suit la finale en pov de Nocif : deux top 2, un top 1, puis Pixie pousse Nocif en dernière game et son trio prend la cup."
     },
     {
       "filename": "clip_007_01-27-30_score76_v6_talk.mp4",
@@ -1677,9 +1707,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1soSYpCMLTPD4Jy-2UxFkE-sY_1UXILSl/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1B4ju2hp4ydmAhXXASwbYKNQmeFZ_B6w-&export=download&confirm=t",
       "size_mb": 41.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-05_2",
+      "arc_position": 6,
+      "arc_label": "LES ANNONCES HAVOK 2027 : QUI RESTE, QUI PART ?",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1739,7 +1769,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "explication calme du buyout d'iDrop, talk",
+      "redacteur_description": "WaZz explique qu'iDrop a dit oui une heure avant le live et prolonge avec une clause de rachat ; le roster 2027 s'affiche."
     },
     {
       "filename": "clip_021_01-06-26_score76_v6_talk.mp4",
@@ -1857,7 +1890,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "talk sur écran d'attente, catégorie quasi jamais gardée",
+      "redacteur_description": "Sur son écran d'attente, Léo raconte que Wox lui envoie des messages rageux après chaque token perdu puis vient s'excuser."
     },
     {
       "filename": "clip_026_02-32-33_score75_v6_talk.mp4",
@@ -1984,7 +2020,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk, explication du buyout d'iDrop relayée",
+      "redacteur_description": "Léo écoute WaZz expliquer qu'iDrop prolonge avec une clause de rachat et se demande pourquoi Pixx est parti."
     },
     {
       "filename": "clip_025_01-44-37_score75_v6_talk.mp4",
@@ -2115,7 +2154,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "sept minutes de PowerPoint Havok commenté, talk",
+      "redacteur_description": "Léo regarde le bilan Havok : les gains d'iDrop et Pixx, puis l'année ratée de Wox après sa chute dans les escaliers."
     },
     {
       "filename": "clip_008_01-10-30_score73_v6_talk.mp4",
@@ -2184,9 +2226,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1Tl4x8Hj7c67f5YQBryMISj7LKv03YiRj/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1dWL8M2pYtP_OVFzmaXiehdysdY3yJf8C&export=download&confirm=t",
       "size_mb": 6.0,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-05_2",
+      "arc_position": 2,
+      "arc_label": "LES ANNONCES HAVOK 2027 : QUI RESTE, QUI PART ?",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -2234,7 +2276,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 8,
+      "note_jour_raison": "annonce Pixie Swizzy, chat en W mais talk",
+      "redacteur_description": "WaZz met fin aux rumeurs : Pixie et Swizzy sont sous contrat pour 2027 et reforment leur duo Reload."
     },
     {
       "filename": "clip_035_02-09-35_score73_v6_talk.mp4",
@@ -2365,7 +2410,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "talk sur le live Havok, annonce mineure de Grimz",
+      "redacteur_description": "Léo suit le live Havok : sans Vitality le club s'arrêtait, puis la première annonce tombe, Grimz prolongé jusqu'en 2029."
     },
     {
       "filename": "clip_036_02-15-31_score73_v6_talk.mp4",
@@ -2493,7 +2541,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 4,
+      "note_jour_raison": "talk, même annonce que chez WaZz en moins net",
+      "redacteur_description": "Léo regarde Havok présenter l'académie avec Seekk puis confirmer que Pixie et Swizzy restent et rejouent ensemble."
     },
     {
       "filename": "clip_032_00-05-52_score73_v6_talk.mp4",
@@ -2645,7 +2696,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "talk de 4 minutes, lecture d'article EWC",
+      "redacteur_description": "Léo découvre le tweet et la page EWC qui confirment Fortnite en duo Reload pour 2027 et se réjouit du retour à Riyad."
     },
     {
       "filename": "clip_009_00-48-30_score72_v6_talk.mp4",
@@ -2786,7 +2840,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 4,
+      "note_jour_raison": "sept minutes de slides de gains, talk",
+      "redacteur_description": "WaZz présente les gains de Pixie et Swizzy, la progression de Seekk et le palmarès de Pixie depuis son arrivée."
     },
     {
       "filename": "clip_008_leothecrack_score70.mp4",
@@ -2898,7 +2955,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "extrait de 30 s du même leak, talk, 2 vues",
+      "redacteur_description": "Court extrait où le chat de Léo explose de rire quand le départ de Pixx fuite avant l'annonce."
     },
     {
       "filename": "clip_001_00-49-39_score84_v6_drama.mp4",
@@ -3087,7 +3147,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 15,
+      "note_jour_raison": "finale ratée sur un bug, engueulade longue, drama rarement gardé",
+      "redacteur_description": "Le trio de Buzz ne se lance pas en game 1 de la finale, attend 46 minutes au lobby puis meurt game après game ; ça finit en engueulade avec Clément."
     },
     {
       "filename": "clip_006_00-39-50_score81_v6_funny.mp4",
@@ -3214,7 +3277,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "vanne du graphique et réponse de Wox, drôle mais PowerPoint",
+      "redacteur_description": "Le graphique des duos de Wox affiche WaZz pour une seule cup ; Wox écrit en français dans le chat que c'est donc pour ça l'année pas folle."
     },
     {
       "filename": "clip_007_05-06-22_score81_v6_hype.mp4",
@@ -3370,7 +3436,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 18,
+      "note_jour_raison": "contient le 2v1 d'Izzi mais noyé dans cinq minutes",
+      "redacteur_description": "Léo repart en token avec Izzi, menace d'arrêter le stream à -115 pendant qu'Izzi gagne un 2v1 sur Calle."
     },
     {
       "filename": "clip_006_stizo__score80.mp4",
@@ -3438,9 +3507,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1idyrEfWXRm9Vn5jb-bvhqfN1arl2-TiO/view",
       "chat_clip_url": "",
       "size_mb": 72.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-05_1",
+      "arc_position": 2,
+      "arc_label": "FINALE GAMEWARD CUP : PIXIE ET WOX SACRÉS",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -3482,7 +3551,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 72,
+      "note_jour_raison": "top 1 décisif de Pixie et Wox, cast Stizo, sujet du jour",
+      "redacteur_description": "Dernière game de la finale GameWard Cup : Pixie, Wox et Zarbeh gagnent le 3v3 puis le 2v1 et prennent la Victory Royale."
     },
     {
       "filename": "clip_004_khanada__score80_subs.mp4",
@@ -3551,9 +3623,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1mkZVlvP3WB_OkNHzFIsPoTR9mPtasnOh/view",
       "chat_clip_url": "",
       "size_mb": 65.3,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-05_3",
+      "arc_position": 1,
+      "arc_label": "KHANADA ENCHAÎNE LES TOP 1 EN EVAL NAE",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -3594,7 +3666,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 44,
+      "note_jour_raison": "Victory Royale nette de Khanada, chat qui explose en W",
+      "redacteur_description": "Khanada joue la fin de zone en eval trio NAE et décroche la Victory Royale ; le chat se remplit de W et de OMG."
     },
     {
       "filename": "clip_001_wazz_score80.mp4",
@@ -3705,7 +3780,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 22,
+      "note_jour_raison": "adieu à Pixx en 70 s, doublon du funnel WaZz",
+      "redacteur_description": "Après la vidéo hommage, WaZz annonce le départ de Pixx et demande au chat de lui envoyer de l'amour."
     },
     {
       "filename": "clip_002_stizo__score80.mp4",
@@ -3774,9 +3852,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1cqbWfU2-WnewUpklDq-iCHPba5e1uAb0/view",
       "chat_clip_url": "",
       "size_mb": 71.6,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-05_1",
+      "arc_position": 1,
+      "arc_label": "FINALE GAMEWARD CUP : PIXIE ET WOX SACRÉS",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -3817,7 +3895,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 66,
+      "note_jour_raison": "top 1 d'Izzi en 1v1 casté par Stizo, pic net",
+      "redacteur_description": "En finale GameWard Cup, Nocif tombe, Izzi gagne le 1v1 final et offre le top 1 à son trio après deux top 2 ; Stizo s'enflamme."
     },
     {
       "filename": "clip_003_shxrkfnbr_score80_subs.mp4",
@@ -3928,7 +4009,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 68,
+      "note_jour_raison": "Victory Royale de Shxrk au pro-am, cris, streamer gardé à 58 %",
+      "redacteur_description": "Shxrk gagne la dernière game du tournoi de Lacy et Clix et crie let's go en boucle ; le chat explose en W."
     },
     {
       "filename": "clip_005_wazz_score80.mp4",
@@ -4039,7 +4123,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 30,
+      "note_jour_raison": "prolongation de Wox en 36 s, 106 vues, doublon du funnel",
+      "redacteur_description": "Fin de la vidéo en prison : Wox apprend que sa peine est prolongée d'un an, puis WaZz confirme qu'il reste."
     },
     {
       "filename": "clip_008_02-08-37_score78_v6_funny.mp4",
@@ -4196,7 +4283,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 10,
+      "note_jour_raison": "version longue du sketch José, six minutes de clash vocal",
+      "redacteur_description": "Pendant la game 3, Buzz et Floki se clashent sur leurs pères, puis Buzz improvise la fausse interview du fils de José."
     },
     {
       "filename": "clip_016_02-00-14_score78_v6_talk.mp4",
@@ -4331,7 +4421,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "débat du goat de 5 minutes, talk jamais gardé",
+      "redacteur_description": "Devant le slide des prétendants au titre de goat, Léo place Swizzy devant Peterbot au palmarès et compare la NA au Bayern en Bundesliga."
     },
     {
       "filename": "clip_011_00-08-34_score77_v6_react.mp4",
@@ -4496,7 +4589,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 7,
+      "note_jour_raison": "pluie de subs de 5 minutes, aucun moment de jeu",
+      "redacteur_description": "Dragoushhh enchaîne les packs de 10 subs chez Buzz, le train de hype monte au niveau 10 et Buzz promet un stream de 24 h."
     },
     {
       "filename": "clip_017_00-27-28_score77_v6_react.mp4",
@@ -4640,7 +4736,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "réaction longue au swat de la Fifty House, peu d'action",
+      "redacteur_description": "Léo regarde les vidéos du swat de la Fifty House, avec voitures de police et joueurs menottés, et réclame de la prison pour l'auteur."
     },
     {
       "filename": "clip_019_04-44-38_score77_v6_drama.mp4",
@@ -4808,7 +4907,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "tokens perdus et cris au cheat, déjà jeté plusieurs fois",
+      "redacteur_description": "Léo et Seyyto se font dominer en token par Vampi et Calle ; Léo hurle au cheat puis admet qu'il se surcote."
     },
     {
       "filename": "clip_006_03-04-02_score76_v6_drama_subs.mp4",
@@ -4944,7 +5046,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "six minutes de tier list en anglais",
+      "redacteur_description": "MrSavage découvre qu'il est en F dans la tier list de Boop, s'agace de voir Velo devant lui puis comprend qu'elle ne couvre que 2026."
     },
     {
       "filename": "clip_022_02-07-40_score76_v6_funny.mp4",
@@ -5062,7 +5167,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "échange drôle avec Chap dans le chat, visuel pauvre",
+      "redacteur_description": "Léo demande à Chap son prix pour rejoindre XP42, Chap répond 10 000 et Léo lui demande si ce sont des V-bucks."
     },
     {
       "filename": "clip_023_03-57-49_score76_v6_funny.mp4",
@@ -5180,7 +5288,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "vanne sur le maillot GameWard, chat hilare, court",
+      "redacteur_description": "Léo fait mine de remercier Stizo pour le maillot GameWard puis le chambre ; le chat hurle de rire et il promet de le porter."
     },
     {
       "filename": "clip_013_01-39-58_score75_v6_react.mp4",
@@ -5337,7 +5448,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 9,
+      "note_jour_raison": "réaction de 8 minutes aux annonces GameWard, peu de pic",
+      "redacteur_description": "Buzz regarde les annonces GameWard sur le stream de Stizo : maillot à 55 euros, Astro et Zocian créateurs, Chilio prolongé ; le chat spamme des L."
     },
     {
       "filename": "clip_024_01-17-37_score75_v6_talk.mp4",
@@ -5468,7 +5582,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "analyse mercato sur écran fixe, talk pur",
+      "redacteur_description": "Léo explique que Pollo aura du mal à trouver un duo EWC, aucun joueur sous contrat ne voulant lâcher son salaire."
     },
     {
       "filename": "clip_028_03-21-22_score75_v6_funny.mp4",
@@ -5609,7 +5726,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 10,
+      "note_jour_raison": "GeoGuessr hors Fortnite, six minutes",
+      "redacteur_description": "Léo joue à GeoGuessr pendant la pause ; Tjino lui jure qu'une rue coréenne est au Danemark et il se fait avoir."
     },
     {
       "filename": "clip_027_03-01-14_score75_v6_talk.mp4",
@@ -5736,7 +5856,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "FAQ budget XP42 de 5 minutes, talk pur",
+      "redacteur_description": "En jouant, Léo répond au chat sur le budget de XP42, le coût de son annonce et la rentabilité de M8."
     },
     {
       "filename": "clip_030_04-00-58_score75_v6_drama.mp4",
@@ -5880,7 +6003,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "six minutes sur la tier list, drama de chat",
+      "redacteur_description": "Léo montre à Nocif qu'Izzi est en C, écrit à Boop dans un anglais approximatif puis refuse de lui offrir des clips."
     },
     {
       "filename": "clip_001_buzzftn_score75_fan.mp4",
@@ -5998,7 +6124,10 @@
       "seq_long_mode": "",
       "seq_span_sec": null,
       "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1D_LZh6EXZbWOWlUolbj8veuGV5MUnRhN",
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 2,
+      "note_jour_raison": "tiktok fan mal étiqueté, simple début de game sans action",
+      "redacteur_description": "Buzz atterrit avec son trio, loote une maison et annonce qu'il va être nul ; la légende TikTok parle d'un tout autre sujet."
     },
     {
       "filename": "clip_016_00-38-31_score74_v6_funny.mp4",
@@ -6130,7 +6259,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 13,
+      "note_jour_raison": "sketch du permis au lobby, drôle mais bavard",
+      "redacteur_description": "Au lobby, Buzz jure qu'il a eu son permis, le chat n'y croit pas et il avoue qu'il roule toujours sans."
     },
     {
       "filename": "clip_031_04-13-38_score74_v6_talk.mp4",
@@ -6253,7 +6385,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "anecdote de streamhack racontée, talk",
+      "redacteur_description": "Léo raconte avoir surpris Marius en train de regarder le stream adverse pendant un token en bootcamp."
     },
     {
       "filename": "clip_037_04-51-15_score73_v6_funny.mp4",
@@ -6393,7 +6528,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "vannes de vocal hors jeu au lobby",
+      "redacteur_description": "Au lobby, la voc de Léo part en vannes puis il raconte une blague ratée montée contre Roquex."
     },
     {
       "filename": "clip_040_04-17-51_score72_v6_funny.mp4",
@@ -6511,7 +6649,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "histoire du MMA déjà jetée le 29/11",
+      "redacteur_description": "Léo avoue avoir inventé une urgence à Lyon pour annuler son cours de MMA et se rendormir, deux fois."
     },
     {
       "filename": "clip_038_03-17-45_score72_v6_drama.mp4",
@@ -6663,7 +6804,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "réaction à la tier list de Boop, en anglais, long",
+      "redacteur_description": "Léo regarde Boop et Shxrk classer Momsy derrière Thomas puis Nocif derrière iDrop, et crie au ragebait."
     },
     {
       "filename": "clip_003_fortnitefraactu_score70_twitter_2128962638990250319_subs.mp4",
@@ -6792,7 +6936,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 12,
+      "note_jour_raison": "même top 1 que le cast de Stizo, compte jamais gardé",
+      "redacteur_description": "Reprise Twitter du cast : Wox, Pixie et Zarbeh prennent la Victory Royale de la dernière game de la finale GameWard Cup."
     },
     {
       "filename": "clip_007_00-44-36_score70_v6_talk_subs.mp4",
@@ -6932,7 +7079,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "MrSavage gardé à 4 %, talk en anglais",
+      "redacteur_description": "MrSavage dit qu'il n'a pas encore de duo pour l'EWC et compare ses demandes à des invitations au bal de promo."
     },
     {
       "filename": "clip_014_stizo__score70.mp4",
@@ -7001,9 +7151,9 @@
       "drive_view_url": "https://drive.google.com/file/d/18HJLLQQ_FMcq29b1JY9zQG-IJ1zmH72n/view",
       "chat_clip_url": "",
       "size_mb": 72.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-05_1",
+      "arc_position": 4,
+      "arc_label": "FINALE GAMEWARD CUP : PIXIE ET WOX SACRÉS",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -7045,7 +7195,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 56,
+      "note_jour_raison": "top 1 Havok en 3v3 contre Izzi, cast complet",
+      "redacteur_description": "Game 2 de la finale : MrSavage tombe, puis Pixie et Wox gagnent le 3v3 contre Izzi, Nocif et Ghonzo malgré la tentative de clutch d'Izzi."
     },
     {
       "filename": "clip_010_stizo__score70.mp4",
@@ -7114,9 +7267,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1PKyF_tQipXrOQhWquAanXimhBzKOVK_e/view",
       "chat_clip_url": "",
       "size_mb": 72.0,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-05_1",
+      "arc_position": 3,
+      "arc_label": "FINALE GAMEWARD CUP : PIXIE ET WOX SACRÉS",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -7157,7 +7310,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 43,
+      "note_jour_raison": "même top 1 que le POV de Kurama, version cast",
+      "redacteur_description": "Stizo caste la fin de la première game de la finale : le trio de Kurama, Werex et Dandepuzo prend le top 1 face à Izzi."
     },
     {
       "filename": "clip_007_wazz_score70.mp4",
@@ -7269,7 +7425,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 6,
+      "note_jour_raison": "visuel fixe Pixie Swizzy, talk, doublon",
+      "redacteur_description": "WaZz confirme que Pixie et Swizzy restent et rejouent ensemble en Reload ; le chat spamme des W."
     },
     {
       "filename": "clip_009_revenja_score70.mp4",
@@ -7381,7 +7540,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "Revenja commente le roster, talk de 40 s",
+      "redacteur_description": "Devant le visuel du roster Havok 2027, Revenja demande à son chat s'il aurait voulu du nouveau."
     },
     {
       "filename": "clip_012_kurama_203_score70.mp4",
@@ -7493,7 +7655,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 54,
+      "note_jour_raison": "top 1 de Kurama en POV, streamer gardé à 41 %",
+      "redacteur_description": "Kurama, en duo avec Werex, joue la fin de zone et prend la Victoire Royale dès la première game de la finale ; le chat compte les 100 euros."
     },
     {
       "filename": "clip_011_aussieantics_score70_subs.mp4",
@@ -7604,7 +7769,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "swat de Sphinx spectaculaire mais drama anglophone, écran noir",
+      "redacteur_description": "AussieAntics regarde le stream de Sphinx, champion FNCS, pendant que la police arrive chez lui ; Sphinx demande au chat par quelle porte sortir."
     },
     {
       "filename": "clip_013_leothecrack_score70.mp4",
@@ -7717,7 +7885,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 20,
+      "note_jour_raison": "clutch d'Izzi en 30 s, doublon du clip à 49 vues",
+      "redacteur_description": "Léo meurt et regarde Izzi finir le round en 2v1 ; le chat s'enflamme."
     },
     {
       "filename": "clip_016_leothecrack_score60.mp4",
@@ -7829,7 +8000,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 36,
+      "note_jour_raison": "clutch d'Izzi le plus clippé, chat en feu, Léo crie",
+      "redacteur_description": "Léo, éliminé, regarde Izzi gagner seul le round contre Calle et lance que ce joueur est tout en bas de la tier list de Boop."
     },
     {
       "filename": "clip_018_stizo__score60.mp4",
@@ -7898,9 +8072,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1CGAx3wpLb1nHQKxYQ3p34uCFtJv51gqe/view",
       "chat_clip_url": "",
       "size_mb": 18.2,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-05_1",
+      "arc_position": 5,
+      "arc_label": "FINALE GAMEWARD CUP : PIXIE ET WOX SACRÉS",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -7941,7 +8115,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 34,
+      "note_jour_raison": "cri de cast de Stizo sur Savage arraché, court",
+      "redacteur_description": "En finale GameWard Cup, un joueur sort d'un buisson et élimine MrSavage ; Stizo s'exclame."
     },
     {
       "filename": "clip_017_revenja_score60.mp4",
@@ -8054,7 +8231,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 3,
+      "note_jour_raison": "spéculation d'avant annonce, périmée",
+      "redacteur_description": "Avant l'annonce, Revenja juge incohérent le tweet qui annonçait les départs de Tjino et Wox."
     },
     {
       "filename": "clip_015_wazz_score60.mp4",
@@ -8166,7 +8346,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "teasing du programme d'annonces, pas de moment",
+      "redacteur_description": "WaZz déroule le programme des annonces et évoque un joueur dont le sort s'est décidé une heure avant."
     },
     {
       "filename": "clip_019_buzzftn_score60.mp4",
@@ -8279,7 +8462,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 14,
+      "note_jour_raison": "fausse interview du fils de José, court, doublon du funnel",
+      "redacteur_description": "En pleine game, Buzz improvise une fausse interview du fils de José et le chat éclate de rire."
     },
     {
       "filename": "clip_020_khanada__score60_subs.mp4",
@@ -8347,9 +8533,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1D14MZ-5-nzBCTUWLdxaoHcpDbvcnr7UD/view",
       "chat_clip_url": "",
       "size_mb": 36.0,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-05_3",
+      "arc_position": 2,
+      "arc_label": "KHANADA ENCHAÎNE LES TOP 1 EN EVAL NAE",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -8390,7 +8576,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 39,
+      "note_jour_raison": "deuxième top 1 de Khanada en 3v2, moins fort que l'autre",
+      "redacteur_description": "Khanada et son trio gagnent le 3v2 final en eval trio NAE et prennent la Victory Royale."
     },
     {
       "filename": "clip_024_revenja_score60.mp4",
@@ -8502,7 +8691,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 5,
+      "note_jour_raison": "vidéo Havok brute chez Revenja, sans voix",
+      "redacteur_description": "La vidéo de l'interrogatoire de Tjino et Pablo passe chez Revenja jusqu'à la signature du contrat 2027."
     },
     {
       "filename": "clip_025_revenja_score60.mp4",
@@ -8614,7 +8806,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 21,
+      "note_jour_raison": "même top 1 que chez Stizo, sans voix, 1 vue",
+      "redacteur_description": "Revenja caste la fin de la game 2 : Nocif et Izzi tombent, Zarbeh, Pixie et Wox prennent la Victory Royale."
     },
     {
       "filename": "clip_022_venofn_score60_subs.mp4",
@@ -8726,7 +8921,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "trash talk de Veno après un kill, 1 vue",
+      "redacteur_description": "Veno et Cuffem éliminent le duo de JShock et Veno les renvoie au lobby en les chambrant."
     },
     {
       "filename": "clip_023_peterbot_score60_subs.mp4",
@@ -8837,7 +9035,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "kill de Peterbot sur AsianJeff, court, sans chat",
+      "redacteur_description": "Peterbot surprend AsianJeff dans sa box, l'élimine et se moque de lui."
     },
     {
       "filename": "clip_026_asianjeff_score60_subs.mp4",
@@ -8962,7 +9163,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "asianjeff jamais gardé en 17 clips, drama anglophone",
+      "redacteur_description": "AsianJeff, en repérage sur la carte, s'énerve contre Peterbot qui le gêne partout, en jeu comme dans la vraie vie."
     },
     {
       "filename": "clip_036_stizo__score60.mp4",
@@ -9031,9 +9235,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1Wo-DWgDic5thaoGstznre03JN8hapz-L/view",
       "chat_clip_url": "",
       "size_mb": 18.2,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-05_1",
+      "arc_position": 6,
+      "arc_label": "FINALE GAMEWARD CUP : PIXIE ET WOX SACRÉS",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -9074,7 +9278,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 31,
+      "note_jour_raison": "Savage élimine Clément et Floki, cast vivant",
+      "redacteur_description": "Stizo caste MrSavage qui élimine Clément et Floki, les mates de Buzz, en pleine finale."
     },
     {
       "filename": "clip_028_leothecrack_score50.mp4",
@@ -9186,7 +9393,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "extrait de la tier list, même sujet que le funnel",
+      "redacteur_description": "Léo commente avec Nocif la tier list de Boop qui range Izzi en C ; le chat éclate de rire."
     },
     {
       "filename": "clip_029_revenja_score50.mp4",
@@ -9298,7 +9508,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 2,
+      "note_jour_raison": "rumeurs d'avant annonce en jouant, talk",
+      "redacteur_description": "En pleine game, Revenja évoque les fuites Twitter sur des départs chez Havok."
     },
     {
       "filename": "clip_030_artskill_score50.mp4",
@@ -9409,7 +9622,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "artskill peu gardé, rage en zone, 2 vues, sans transcription",
+      "redacteur_description": "Artskill meurt dans la zone en Perf Cup, s'en prend à la taille de la zone et à un viewer, puis retombe sur l'écran de chargement."
     },
     {
       "filename": "clip_027_mrsavage_score50_subs.mp4",
@@ -9521,7 +9737,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 1,
+      "note_jour_raison": "avis de MrSavage sur l'année, talk anglais",
+      "redacteur_description": "MrSavage juge que l'année compétitive a été ennuyeuse et espère de meilleurs objets pour la suivante."
     },
     {
       "filename": "clip_031_khanada__score50_subs.mp4",
@@ -9589,9 +9808,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1v0-NicKflBf7CzZgUh95rrbW0lCsoRsF/view",
       "chat_clip_url": "",
       "size_mb": 70.6,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-05_3",
+      "arc_position": 3,
+      "arc_label": "KHANADA ENCHAÎNE LES TOP 1 EN EVAL NAE",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -9632,7 +9851,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 27,
+      "note_jour_raison": "endgame tendu de Khanada sans écran de victoire",
+      "redacteur_description": "Khanada gère une fin de partie serrée en eval trio NAE, se soigne à la limite et sauve la game ; le chat salue le save."
     },
     {
       "filename": "clip_034_artskill_score50.mp4",
@@ -9744,7 +9966,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "mort banale d'Artskill, punchline faible, streamer à 11 %",
+      "redacteur_description": "Artskill se fait éliminer en plein fight contre un trio et compare son adversaire à 300 kilos ; le chat rit un peu."
     },
     {
       "filename": "clip_033_leothecrack_score50.mp4",
@@ -9856,7 +10081,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "mort en token et accusation de triche, déjà vu chez Léo",
+      "redacteur_description": "Léo perd un round de token et accuse aussitôt son adversaire de tricher."
     },
     {
       "filename": "clip_032_mrsavage_score50_subs.mp4",
@@ -9968,7 +10196,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "même swat que chez Aussie, écran quasi noir",
+      "redacteur_description": "MrSavage regarde Sphinx se faire menotter en plein stream et n'en revient pas."
     },
     {
       "filename": "clip_037_revenja_score50.mp4",
@@ -10080,7 +10311,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "annonce Grimz 2029, visuel fixe, talk",
+      "redacteur_description": "Le visuel de prolongation de Grimz jusqu'en 2029 reste à l'écran pendant que Revenja le commente."
     },
     {
       "filename": "clip_038_revenja_score50.mp4",
@@ -10191,7 +10425,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "maillot Havok descendu par le chat, talk sans voix",
+      "redacteur_description": "La vidéo du maillot Havok 2027 passe chez Revenja et le chat le descend en boucle."
     },
     {
       "filename": "clip_035_khanada__score50_subs.mp4",
@@ -10303,7 +10540,275 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "petit moment drôle de Khanada, chat ailleurs",
+      "redacteur_description": "Le trio de Khanada poursuit un adversaire dans une maison et Khanada lâche que c'est un jeu d'horreur."
     }
-  ]
+  ],
+  "redacteur": {
+    "sujet_du_jour": "Havok fait son mercato et gagne le même soir : le faux départ de Wox donne l'accroche, la finale GameWard castée par Stizo fournit les Victory Royale que Silixio garde.",
+    "titres": [
+      {
+        "titre": "HAVOK : WOX SUR LE DÉPART ? 😱 PIXIE GAGNE LA GAMEWARD CUP 🏆",
+        "accroche_1": {
+          "clip_id": "v6_cl_4965__wazz_1205",
+          "pourquoi": "La vidéo de Wox ressemble à des adieux avant le retournement, plus gros pic du live Havok.",
+          "existe": true,
+          "streamer": "wazz"
+        },
+        "accroche_2": {
+          "clip_id": "co_AgreeableHardArugulaPartyTime-Cx1jtltU8DftkRfc__stizo_1205",
+          "pourquoi": "Top 1 de la dernière game qui sacre Pixie, Wox et Zarbeh, casté par Stizo.",
+          "existe": true,
+          "streamer": "stizo_"
+        },
+        "angle": "actu"
+      },
+      {
+        "titre": "LEO ACCUSE PIXIE DE STREAMHACK 😡 LE NOUVEAU TRIO D'IZZI GAGNE DÉJÀ 🤩",
+        "accroche_1": {
+          "clip_id": "v6_cl_16122__leothecrack_1205",
+          "pourquoi": "Léo et Nocif repassent la pov pour accuser le trio de Pixie après la finale.",
+          "existe": true,
+          "streamer": "leothecrack"
+        },
+        "accroche_2": {
+          "clip_id": "co_PoisedFriendlyYakMoreCowbell-VTdav5X6ScdpN4gZ__stizo_1205",
+          "pourquoi": "Première d'Izzi, Nocif et Ghonzo : top 1 arraché en 1v1 par Izzi.",
+          "existe": true,
+          "streamer": "stizo_"
+        },
+        "angle": "croustillant"
+      },
+      {
+        "titre": "BUZZ RATE SA FINALE SUR UN BUG 😭 KURAMA TOP 1 D'ENTRÉE 🏆",
+        "accroche_1": {
+          "clip_id": "v6_cl_2980__buzzftn_1205",
+          "pourquoi": "Le trio de Buzz ne se lance pas en game 1 et attend 46 minutes au lobby.",
+          "existe": true,
+          "streamer": "buzzftn"
+        },
+        "accroche_2": {
+          "clip_id": "co_SpinelessSmoothCheetahVoteYea-rPPL--71OgRD-4DP__kurama203_1205",
+          "pourquoi": "Kurama et Werex prennent la Victoire Royale dès la première game de la finale.",
+          "existe": true,
+          "streamer": "kurama_203"
+        },
+        "angle": "performance"
+      }
+    ],
+    "a_eviter": "Ne pas refaire un titre départs comme ceux de M8 ou Solary, ni le pro-am de Shxrk proposé hier ; éviter les vidéos de plus de 17 minutes, dont la rétention tombe vers 41 %.",
+    "modele": "claude-fable-5-2",
+    "genere_le": "2026-12-05T07:49:08",
+    "plan": {
+      "titre_index": 1,
+      "titre": "HAVOK : WOX SUR LE DÉPART ? 😱 PIXIE GAGNE LA GAMEWARD CUP 🏆",
+      "duree_cible_min": 15,
+      "ossature": [
+        {
+          "position": 1,
+          "clip_id": "v6_cl_4410__wazz_1205",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "ouverture",
+          "pourquoi": "WaZz demande qui reste et qui part, puis Pixx s'en va : l'enjeu se comprend seul."
+        },
+        {
+          "position": 2,
+          "clip_id": "v6_cl_4666__wazz_1205",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Le sketch des Danois détend et montre que tout le monde ne part pas."
+        },
+        {
+          "position": 3,
+          "clip_id": "v6_cl_2390__wazz_1205",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "L'année ratée de Wox installe le doute sur son avenir."
+        },
+        {
+          "position": 4,
+          "clip_id": "co_CarefulBlitheOrangePJSugar-fFaCil08BsA5SHiu__stizo_1205",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Bascule vers la finale GameWard avec un cri de cast court."
+        },
+        {
+          "position": 5,
+          "clip_id": "co_SpinelessSmoothCheetahVoteYea-rPPL--71OgRD-4DP__kurama203_1205",
+          "streamer": "kurama_203",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Premier top 1 de la finale, en POV Kurama."
+        },
+        {
+          "position": 6,
+          "clip_id": "co_OriginalProudTurnipSwiftRage-GT1DwaNBeFcy8Cfr__stizo_1205",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Savage sort les mates de Buzz, relance le rythme."
+        },
+        {
+          "position": 7,
+          "clip_id": "co_ResilientWrongShingleNononoCat-Q5O93BCDB8aqlU5r__stizo_1205",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Pixie et Wox gagnent la game 2 : Wox est bien là."
+        },
+        {
+          "position": 8,
+          "clip_id": "co_PoisedFriendlyYakMoreCowbell-VTdav5X6ScdpN4gZ__stizo_1205",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Izzi répond avec un top 1 en 1v1, la finale se tend."
+        },
+        {
+          "position": 9,
+          "clip_id": "TameOutstandingPenguinOSsloth-kE2l3Ra-71ta3tdd",
+          "streamer": "leothecrack",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Clutch d'Izzi chez Léo, court, fait entrer Léo."
+        },
+        {
+          "position": 10,
+          "clip_id": "v6_cl_4965__wazz_1205",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "reponse",
+          "pourquoi": "La réponse au titre : faux adieu, Wox reprend un an ferme."
+        },
+        {
+          "position": 11,
+          "clip_id": "v6_cl_8933__leothecrack_1205",
+          "streamer": "leothecrack",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Léo réagit à chaud à la prolongation et s'emporte sur Falcon."
+        },
+        {
+          "position": 12,
+          "clip_id": "v6_cl_1233__wazz_1205",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Gag Grimz CEO pour respirer après le temps fort."
+        },
+        {
+          "position": 13,
+          "clip_id": "co_EndearingEvilPeachSaltBae-2Y4WBtwLCTGrjQsC__shxrkfnbr_1205",
+          "streamer": "shxrkfnbr",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Shxrk gagne au pro-am et hurle : une autre tête d'affiche."
+        },
+        {
+          "position": 14,
+          "clip_id": "co_MoldyFlirtyDuckTakeNRG-zE93t7h6YL5GMEFj__khanada_1205",
+          "streamer": "khanada_",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Victory Royale de Khanada, chat en feu."
+        },
+        {
+          "position": 15,
+          "clip_id": "co_ExpensiveVictoriousWolfPeteZaroll-toEQzwwKWAZ1AUT0__khanada_1205",
+          "streamer": "khanada_",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Deuxième top 1 de Khanada, court."
+        },
+        {
+          "position": 16,
+          "clip_id": "v6_cl_2980__buzzftn_1205",
+          "streamer": "buzzftn",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "La finale ratée de Buzz, contrepoint drôle avant la fin."
+        },
+        {
+          "position": 17,
+          "clip_id": "co_AgreeableHardArugulaPartyTime-Cx1jtltU8DftkRfc__stizo_1205",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "chute",
+          "pourquoi": "Pixie et Wox soulèvent la cup : fin sur la victoire, accroche 2."
+        }
+      ],
+      "reponse_du_titre": {
+        "clip_id": "v6_cl_4965__wazz_1205",
+        "streamer": "wazz",
+        "existe": true,
+        "minute_cible": 9.0
+      },
+      "remplissage": "Entre les temps forts : le top 1 de Kurama casté par Stizo, l'endgame de Khanada et l'adieu court à Pixx chez WaZz."
+    },
+    "miniature": {
+      "source": "fable",
+      "titre": "HAVOK : WOX SUR LE DÉPART ? 😱 PIXIE GAGNE LA GAMEWARD CUP 🏆",
+      "gauche": {
+        "clip_id": "v6_cl_4965__wazz_1205",
+        "streamer": "wazz",
+        "texte": "HAVOK : WOX SUR LE DÉPART ?",
+        "punchline": "IL S'EN VA ?!",
+        "emoji": "😱",
+        "expression": "worried and tense, eyebrows raised, lips slightly parted, looking straight at the camera",
+        "scene": "dim prison cell with vertical bars and a single warm lamp, a gaming chair in the shadows",
+        "palette": [
+          "black",
+          "white",
+          "gold"
+        ],
+        "planche_case": 12,
+        "seconde": 184.67,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Affiche de prolongation : Wox de face, assis dans un fauteuil, maillot Havok rayé, bien éclairé"
+      },
+      "droite": {
+        "clip_id": "v6_cl_4230__wazz_1205",
+        "streamer": "wazz",
+        "texte": "PIXIE GAGNE LA GAMEWARD CUP",
+        "punchline": "ENCORE GAGNÉ !!",
+        "emoji": "🏆",
+        "expression": "confident proud smile, chin slightly up, relaxed",
+        "scene": "Fortnite endgame build fight with the Victory Royale banner visible, purple storm sky",
+        "palette": [
+          "magenta",
+          "deep purple",
+          "ice blue"
+        ],
+        "planche_case": 8,
+        "seconde": 32.67,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Affiche Havok : Pixie à gauche et Swizzy à droite, de face, maillot rayé, trophée entre eux"
+      },
+      "element_jeu": {
+        "clip_id": "co_AgreeableHardArugulaPartyTime-Cx1jtltU8DftkRfc__stizo_1205",
+        "streamer": "stizo_",
+        "planche_case": 16,
+        "seconde": 54.54,
+        "description": "bannière Victory Royale de la dernière game de la finale GameWard Cup"
+      },
+      "idee_creative": "WaZz n'a pas de webcam dans ses clips : à gauche on prend Wox sur son affiche, derrière des barreaux comme dans la vidéo, avec une valise posée au sol. À droite, Pixie seul (Swizzy recadré hors champ) devant l'écran de victoire, trophée en main.",
+      "visage_manquant": "wazz",
+      "idees_de_repli": [
+        "À gauche le texte Merci pour tout sur fond noir avec le visage de Wox inquiet, à droite Pixie et le trophée.",
+        "À gauche Wox dans son fauteuil avec un point d'interrogation doré, à droite la bannière Victory Royale seule avec le logo de la cup."
+      ],
+      "ambiance": "Gauche sombre et tendue, lumière chaude de cellule ; droite éclatante, joie de victoire.",
+      "a_eviter": "Pas d'écran de chat ou de lobby, pas deux visages souriants, ne pas montrer Swizzy à la place de Pixie.",
+      "assets_demandes": [
+        "Bannière Victory Royale (actuelle)",
+        "Trophée de champion"
+      ]
+    }
+  }
 }
