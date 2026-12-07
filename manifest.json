@@ -244,7 +244,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 41,
+      "note_jour_raison": "1v3 d'Akiira casté par Leo, chat en feu, doublon",
+      "redacteur_description": "Leo caste la fin de game : Akiira et Kurama à deux contre le trio de Shxrk, Akiira finit à 1 HP et prend la Victory Royale."
     },
     {
       "filename": "clip_001_03-42-41_score92_v6_drama.mp4",
@@ -313,9 +316,9 @@
       "drive_view_url": "https://drive.google.com/file/d/123XI6Aecp9V-Gt-UJs7Mkc_s7DtgkRA4/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1MC-6Ag1yOPSnyL7pAedYS1LiVoDTfh83&export=download&confirm=t",
       "size_mb": 328.3,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_4",
+      "arc_position": 2,
+      "arc_label": "Pixie et Shark : la qualif puis les top 2",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -460,7 +463,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 30,
+      "note_jour_raison": "3v1 perdu par Pixie et Shark, curse de Grimz",
+      "redacteur_description": "Pixie, Shark et T3eny sont à trois contre un sans soin, Grimz crie victoire et Akiira retourne le fight ; le chat spamme Grimz."
     },
     {
       "filename": "clip_002_00-57-57_score92_v6_talk_subs.mp4",
@@ -587,7 +593,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "version longue de l'annonce Ghost, talk",
+      "redacteur_description": "Après une mort, MrSavage fait deviner son duo EWC au chat puis annonce qu'il tente avec Ghost."
     },
     {
       "filename": "clip_013_01-01-07_score84_v6_talk.mp4",
@@ -766,7 +775,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "talk mercato de lobby, 6 minutes",
+      "redacteur_description": "Leo lit le tweet supprimé d'Akiira sur un joueur sorti en boîte, puis discute en vocal du trio Akiira-Werex-Kurama."
     },
     {
       "filename": "clip_002_00-41-27_score83_v6_talk.mp4",
@@ -938,7 +950,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 7,
+      "note_jour_raison": "catégorie talk, blague structure Jobs, 7 minutes",
+      "redacteur_description": "En regardant la cup, Buzz imagine recruter Kurama dans sa structure pour 500 € par mois avec l'aide de la mission locale."
     },
     {
       "filename": "clip_019_01-28-29_score80_v6_talk.mp4",
@@ -1085,7 +1100,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "talk EWC et Momsy, 7 minutes de lobby",
+      "redacteur_description": "Depuis le lobby, Leo lâche que Darm jouerait avec Pixx à l'EWC et s'indigne que personne ne propose rien à Momsy."
     },
     {
       "filename": "clip_007_wazz_score80.mp4",
@@ -1198,7 +1216,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 19,
+      "note_jour_raison": "version 30 s du 3v1 perdu, doublon WaZz",
+      "redacteur_description": "WaZz et Grimz annoncent le premier cash de Pixie et Shark en 3v1, puis l'écran affiche la 2e place et le chat accuse Grimz."
     },
     {
       "filename": "clip_004_leothecrack_score80.mp4",
@@ -1330,7 +1351,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 34,
+      "note_jour_raison": "version 30 s du 1v3 d'Akiira par Leo, doublon",
+      "redacteur_description": "Leo commente le dernier fight d'Akiira à 1 HP, la bannière Victory Royale s'affiche et il valide le 1v3."
     },
     {
       "filename": "clip_006_00-59-10_score77_v6_react.mp4",
@@ -1475,7 +1499,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 29,
+      "note_jour_raison": "Buzz réagit au top 1 du trio Kurama, sujet du jour",
+      "redacteur_description": "Buzz suit le trio Kurama-Akiira-Werex en spectate, chambre Kurama à zéro kill, puis le trio gagne la game."
     },
     {
       "filename": "clip_039_00-16-40_score71_v6_talk.mp4",
@@ -1628,7 +1655,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 3,
+      "note_jour_raison": "talk rumeur Pixx-Darm et duo Pixie-Swizzy",
+      "redacteur_description": "WaZz recadre la rumeur Pixx-Darm et se réjouit du retour du duo Pixie-Swizzy en Reload."
     },
     {
       "filename": "clip_021_02-49-40_score70_v6_react.mp4",
@@ -1789,7 +1819,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 16,
+      "note_jour_raison": "Momsy rate la qualif, suspense mais vu par spectate",
+      "redacteur_description": "Buzz suit la dernière game de Momsy, éliminé à 285 points sous la barre ; seul le trio Kurama-Akiira-Werex passe côté FR."
     },
     {
       "filename": "clip_031_01-35-23_score70_v6_talk.mp4",
@@ -1952,7 +1985,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "talk sur Kurama qui dort, lobby et vocal",
+      "redacteur_description": "Leo et ses mates reprochent à Kurama de dormir encore à 17 h le jour de la cup, puis parlent des options d'Akiira."
     },
     {
       "filename": "clip_033_02-01-05_score70_v6_talk.mp4",
@@ -2085,7 +2121,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 3,
+      "note_jour_raison": "talk leak Tjino en NA, lobby",
+      "redacteur_description": "En vocal, Akiira révèle que Tjino hésite à partir en NA et Leo pousse Skyjump à rejouer avec Momsy."
     },
     {
       "filename": "clip_018_buzzftn_score70.mp4",
@@ -2198,7 +2237,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 11,
+      "note_jour_raison": "même moment que le funnel Buzz, planche à moitié noire",
+      "redacteur_description": "Extrait court du même moment : Buzz parle de Solary puis découvre le site X affiché chez Floki, le chat explose."
     },
     {
       "filename": "clip_034_wazz_score60.mp4",
@@ -2312,7 +2354,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 12,
+      "note_jour_raison": "même Victoire Royale de Pixie, version clip",
+      "redacteur_description": "Extrait du cast de WaZz : Victoire Royale du trio de Pixie puis suivi de Swizzy en duo."
     },
     {
       "filename": "clip_068_snayzy_score60.mp4",
@@ -2423,7 +2468,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "lecture de classement, tableur à l'écran",
+      "redacteur_description": "Snayzy lit le classement et annonce la qualification d'Akiira, Kurama et Werex à 350 points."
     },
     {
       "filename": "clip_001_01-20-55_score99_v6_funny.mp4",
@@ -2580,7 +2628,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 33,
+      "note_jour_raison": "fou rire de Buzz, chat en feu, clippé deux fois",
+      "redacteur_description": "Buzz découvre un site X ouvert sur le stream de Floki, pleure de rire et en rajoute sur le garage pendant que le chat explose."
     },
     {
       "filename": "clip_003_dentoz-zstz_score95_community_pro.mp4",
@@ -2689,7 +2740,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "mort sur lag d'Alibaba, 9 s, cam visible",
+      "redacteur_description": "Alibaba court sur un pont, son PC lag et il se retrouve éliminé à la 3e place, dépité face cam."
     },
     {
       "filename": "clip_001_02-20-28_score92_v6_funny_subs.mp4",
@@ -2816,7 +2870,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "écran noir puis aveu, drôle mais rien à voir",
+      "redacteur_description": "Après un écran noir, MrSavage revient et avoue avoir parlé seul deux minutes en se croyant en live."
     },
     {
       "filename": "clip_003_05-43-27_score92_v6_funny_subs.mp4",
@@ -2956,7 +3013,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 18,
+      "note_jour_raison": "version longue du fail tyrolienne, pic de chat énorme",
+      "redacteur_description": "Calle rate la tyrolienne et meurt de chute, le trio fait une minute de silence et regarde le replay de Boop."
     },
     {
       "filename": "clip_002_shxrkfnbr_score90_subs.mp4",
@@ -3067,7 +3127,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 56,
+      "note_jour_raison": "Victory Royale de Shxrk à 1000 $, streamer très gardé",
+      "redacteur_description": "Shxrk gagne la dernière game du pro-am en hauteur, Victory Royale à 1 000 $, il tremble et le chat explose."
     },
     {
       "filename": "clip_001_snayzy_score90.mp4",
@@ -3136,9 +3199,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1Dz7bHrk1ltby97Iuw8g79erOwiRovVaq/view",
       "chat_clip_url": "",
       "size_mb": 69.5,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_2",
+      "arc_position": 1,
+      "arc_label": "Rax, Malibuca et Panzer jusqu'à la win en finale",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -3179,7 +3242,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 62,
+      "note_jour_raison": "win de Rax-Malibuca en finale, Snayzy hurle, chat en feu",
+      "redacteur_description": "Rax, Malibuca et Panzer gagnent une game de la finale contre Kami et iDrop ; Snayzy hurle oh my god en cast."
     },
     {
       "filename": "clip_008_revenja_score80.mp4",
@@ -3298,7 +3364,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 10,
+      "note_jour_raison": "même top 1 vu par Revenja, sans voix ni pic",
+      "redacteur_description": "Revenja regarde la fin de game de la finale : Victoire Royale du trio Akiira-Kurama-Werex face à Pixie et Shxrk."
     },
     {
       "filename": "clip_010_akiiral2_score80.mp4",
@@ -3417,7 +3486,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 21,
+      "note_jour_raison": "même top 1 que Kurama, POV Akiira sans cam, doublon",
+      "redacteur_description": "POV d'Akiira sur la fin de game de la finale : build fight sous pression puis Victory Royale avec Kurama et Werex."
     },
     {
       "filename": "clip_003_kurama_203_score90.mp4",
@@ -3536,7 +3608,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 78,
+      "note_jour_raison": "top 1 du trio Kurama en finale, POV et cri",
+      "redacteur_description": "Kurama gagne la première game de la finale avec Akiira et Werex : Victoire Royale à l'écran, il crie let's go et le chat fête le retour du trio."
     },
     {
       "filename": "clip_012_snayzy_score80.mp4",
@@ -3655,7 +3730,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 47,
+      "note_jour_raison": "même top 1 de finale que Kurama, cast Snayzy",
+      "redacteur_description": "Snayzy caste le clutch à deux d'Akiira et Kurama sur la première game de la finale et s'extasie devant la Victory Royale."
     },
     {
       "filename": "clip_004_04-17-04_score90_v6_vr_subs.mp4",
@@ -3823,7 +3901,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "version longue de la win à 14 kills",
+      "redacteur_description": "Savage analyse la game 1 perdue, puis son trio tient la hauteur en game 2 et gagne à 14 kills."
     },
     {
       "filename": "clip_005_07-20-21_score87_v6_hype.mp4",
@@ -3995,7 +4076,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "1v1 à 20 € contre un viewer, 7 minutes",
+      "redacteur_description": "Leo affronte Zayki en 1v1 pour 20 € avec trois kills d'avance offerts, gagne 7-5 après un abandon suspect."
     },
     {
       "filename": "clip_009_02-57-44_score85_v6_drama.mp4",
@@ -4179,7 +4263,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "embrouille avec un viewer, drama rarement gardé",
+      "redacteur_description": "Leo désigne Nocif meilleur IGL français, s'acharne sur un viewer, demande qui est intelligent et le chat spamme moi."
     },
     {
       "filename": "clip_010_05-04-46_score85_v6_react.mp4",
@@ -4331,7 +4418,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 10,
+      "note_jour_raison": "visite de maison en anglais, 8 minutes",
+      "redacteur_description": "Fifty fait visiter en appel vidéo la maison des pros NA et propose le sous-sol à Leo pour streamer."
     },
     {
       "filename": "clip_010_01-25-40_score85_v6_vr_subs.mp4",
@@ -4511,7 +4601,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "récap de qualif Savage, montage de plusieurs games",
+      "redacteur_description": "Le trio Savage-Calle-Vampi remonte de 66 points à la qualif avec deux victoires et une 2e place."
     },
     {
       "filename": "clip_003_01-56-32_score84_v6_drama_subs.mp4",
@@ -4663,7 +4756,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "élimination à 21 points de la qualif NA",
+      "redacteur_description": "Dernière game en cup NA : le trio de Savage se bat pour la hauteur et tombe à 21 points de la qualif."
     },
     {
       "filename": "clip_002_04-34-45_score84_v6_funny.mp4",
@@ -4807,7 +4903,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "sketch sur le père de Grimz, 6 minutes",
+      "redacteur_description": "Grimz raconte que son père Canto préfère Frenchy, le chat vote pour lui offrir un maillot et Canto répond."
     },
     {
       "filename": "clip_004_01-13-34_score83_v6_drama_subs.mp4",
@@ -4967,7 +5066,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "choke de Savage en cup NA, drama",
+      "redacteur_description": "Le trio de Savage arrive top 3 après un kill sur Peterbot, Savage rate le tir décisif et dit avoir choke."
     },
     {
       "filename": "clip_005_03-32-45_score83_v6_react.mp4",
@@ -5094,7 +5196,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "Pixx dans le chat, moment de communauté",
+      "redacteur_description": "Pixx apparaît dans le chat de WaZz, le chat explose et il écrit qu'il reviendra."
     },
     {
       "filename": "clip_006_00-49-45_score82_v6_funny.mp4",
@@ -5266,7 +5371,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "running gag régie, 4 minutes",
+      "redacteur_description": "La copine de Paulo change de POV au pire moment d'une sneaky d'iDrop et WaZz en fait un gag."
     },
     {
       "filename": "clip_010_04-38-03_score81_v6_drama.mp4",
@@ -5335,9 +5443,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1ftmU28B63VXO_Ad4JvYBxwaFeYNYxQcO/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=13AI8dm89xb2NbhDiFcaxHeoGOEjKa1hj&export=download&confirm=t",
       "size_mb": 246.5,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_4",
+      "arc_position": 3,
+      "arc_label": "Pixie et Shark : la qualif puis les top 2",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -5414,7 +5522,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "top 2 d'iDrop noyé dans le bavardage",
+      "redacteur_description": "Grimz tente une curse inversée, WaZz dit que Shark n'est pas en forme et iDrop perd le 3v3 final."
     },
     {
       "filename": "clip_018_02-37-18_score81_v6_talk.mp4",
@@ -5545,7 +5656,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk souvenirs Falcon, 5 minutes",
+      "redacteur_description": "Leo explique pourquoi les EU boudent Akiira et raconte qu'il était vu comme le clown du roster Falcon."
     },
     {
       "filename": "clip_006_01-36-24_score80_v6_hype_subs.mp4",
@@ -5725,7 +5839,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "cup NA de nuit, top 6 sans victoire",
+      "redacteur_description": "Le trio de Savage va chercher des kills en cup NA, Axeforce enchaîne et ils finissent top 6 à 14 kills."
     },
     {
       "filename": "clip_013_00-37-50_score80_v6_funny.mp4",
@@ -5848,7 +5965,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "vanne interne sur Paulo, rien à l'image",
+      "redacteur_description": "WaZz interroge Paulo sur la fausse vidéo de départ de Wox et finit par se moquer de son chat."
     },
     {
       "filename": "clip_014_01-09-25_score80_v6_funny.mp4",
@@ -5975,7 +6095,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "anecdote académie, ton posé",
+      "redacteur_description": "WaZz raconte un candidat à l'académie qui réclamait un salaire sans aucune grande finale."
     },
     {
       "filename": "clip_011_00-14-55_score80_v6_drama.mp4",
@@ -6183,7 +6306,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "Swizzy plombé par le réveil de Focus, 7 minutes",
+      "redacteur_description": "WaZz suit le trio de Swizzy, parti 25 minutes en retard car Focus dormait ; la dernière game ne se lance pas."
     },
     {
       "filename": "clip_009_khanada__score80.mp4",
@@ -6294,7 +6420,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 27,
+      "note_jour_raison": "Victory Royale de Khanada, chat plein de W, 03/12",
+      "redacteur_description": "Khanada gagne un build fight en hauteur en fin de partie et décroche la Victory Royale, le chat spamme des W."
     },
     {
       "filename": "clip_005_mrsavage_score80_subs.mp4",
@@ -6405,7 +6534,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "win du trio Savage, 80 vues, streamer rarement gardé",
+      "redacteur_description": "Le trio de MrSavage gagne une game de la finale ; Savage félicite ses mates et le chat spamme des W."
     },
     {
       "filename": "clip_006_snayzy_score80.mp4",
@@ -6473,9 +6605,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1q-WyZaMH6-XR62mBqC1CIukstiCMCHOP/view",
       "chat_clip_url": "",
       "size_mb": 69.0,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_1",
+      "arc_position": 1,
+      "arc_label": "Le trio Kurama-Akiira-Werex casté par Snayzy",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -6516,7 +6648,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 54,
+      "note_jour_raison": "top 1 du trio Kurama en open, cast Snayzy",
+      "redacteur_description": "Akiira, Kurama et Werex font top 1 en open : Akiira tombe à 1 PV et Kurama finit le fight, Snayzy et le chat fêtent."
     },
     {
       "filename": "clip_013_snayzy_score80.mp4",
@@ -6627,7 +6762,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 50,
+      "note_jour_raison": "clutch solo de Pollo, chat qui explose, Snayzy gardé",
+      "redacteur_description": "Pollo, seul, enchaîne les kills au bord de la zone en cast chez Snayzy ; le chat spamme le poulet."
     },
     {
       "filename": "clip_011_mrsavage_score80_subs.mp4",
@@ -6743,7 +6881,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 24,
+      "note_jour_raison": "fail tyrolienne en finale, court, meilleur angle",
+      "redacteur_description": "Calle saute vers une tyrolienne, la rate et meurt de chute ; il craque en vocal pendant que le chat explose de rire."
     },
     {
       "filename": "clip_025_aussieantics_score70_subs.mp4",
@@ -6859,7 +7000,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "fail tyrolienne vu par Aussie, doublon du clip Savage",
+      "redacteur_description": "Aussie regarde le trio de Savage : Calle rate la tyrolienne, meurt de chute et le chat explose de rire."
     },
     {
       "filename": "clip_004_01-56-07_score79_v6_funny.mp4",
@@ -6987,7 +7131,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 16,
+      "note_jour_raison": "Buzz se vante face aux pros, chat qui recadre",
+      "redacteur_description": "Buzz raconte qu'il battait Pixie, Pablo et Vico à leurs débuts et que seuls Shark et Tjino sortent du lot aujourd'hui."
     },
     {
       "filename": "clip_017_01-05-57_score79_v6_hype.mp4",
@@ -7187,7 +7334,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 20,
+      "note_jour_raison": "VR puis clutch de Wox, sans qualif au bout",
+      "redacteur_description": "Wox gagne une game puis sort un clutch à zéro mat, avant d'échouer aux portes de la finale."
     },
     {
       "filename": "clip_021_04-08-04_score79_v6_hype.mp4",
@@ -7387,7 +7537,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "game 2 de finale, win de Savage vue par WaZz",
+      "redacteur_description": "iDrop tient la hauteur puis tombe, Calle sort un 1v2 et le trio de Savage gagne la game."
     },
     {
       "filename": "clip_005_01-16-20_score78_v6_funny.mp4",
@@ -7524,7 +7677,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 18,
+      "note_jour_raison": "gros pic de chat mais vannes de vocal",
+      "redacteur_description": "Buzz envoie son chat spammer chez Poda, puis lance un vote et le chat se remplit de 2 pendant qu'il spectate un endgame."
     },
     {
       "filename": "clip_007_00-06-52_score76_v6_funny.mp4",
@@ -7665,7 +7821,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 20,
+      "note_jour_raison": "sketch Buzz et Jo sur le skin, boutique à l'écran",
+      "redacteur_description": "Buzz supplie Jordan de lui offrir le skin Lexa dans la boutique, lui rappelle le resto payé et finit par l'obtenir."
     },
     {
       "filename": "clip_024_01-25-15_score76_v6_funny.mp4",
@@ -7817,7 +7976,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "WaZz mute, gag de chat",
+      "redacteur_description": "WaZz réalise qu'il parlait mute depuis plusieurs minutes et le chat se moque de lui."
     },
     {
       "filename": "clip_021_03-17-05_score76_v6_talk.mp4",
@@ -7940,7 +8102,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk annonces XP42, ton posé",
+      "redacteur_description": "Leo annonce des départs chez XP42 en décembre, des annonces début janvier et explique la séparation avec Velo."
     },
     {
       "filename": "clip_022_06-18-56_score76_v6_funny.mp4",
@@ -8116,7 +8281,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "blagues body count, pic de chat mais hors jeu",
+      "redacteur_description": "Leo chambre la coupe d'Izzi, fait avouer au chat son nombre de partenaires et raconte avoir menti à l'école."
     },
     {
       "filename": "clip_009_02-58-16_score75_v6_funny.mp4",
@@ -8277,7 +8445,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 22,
+      "note_jour_raison": "Buzz solo, skybase ratée puis victoire, 8 minutes",
+      "redacteur_description": "Buzz lance une solo classée avec son nouveau skin, rate sa skybase en une seconde, puis finit la partie par une victoire."
     },
     {
       "filename": "clip_026_03-24-20_score75_v6_funny.mp4",
@@ -8420,7 +8591,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "blagues skins dorés et jeton, 6 minutes",
+      "redacteur_description": "Grimz et WaZz comparent leurs skins dorés, Grimz peste contre son Miku et raconte la chasse au jeton."
     },
     {
       "filename": "clip_023_02-46-52_score75_v6_react.mp4",
@@ -8489,9 +8663,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1-ogW_vvXWs53UBpjhFzu7_ALqtTkulk4/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1QYk__9xJWd8Y4PF356adb8J8Krzx_1KL&export=download&confirm=t",
       "size_mb": 340.4,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_3",
+      "arc_position": 1,
+      "arc_label": "Momsy rate la qualif à 6 points",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -8596,7 +8770,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "cast Momsy top 3, 8 minutes, peu de pic",
+      "redacteur_description": "Leo caste le trio Momsy-Twi-Cringe, salue la mère de Twi dans le chat et commente leur clutch jusqu'au top 3."
     },
     {
       "filename": "clip_011_01-51-20_score74_v6_funny.mp4",
@@ -8715,7 +8892,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 17,
+      "note_jour_raison": "court, chat qui vanne Floki, format sketch",
+      "redacteur_description": "Buzz demande au chat s'il prendrait une photo avec Floki dans la rue ; les réponses moqueuses défilent."
     },
     {
       "filename": "clip_029_00-33-20_score74_v6_funny.mp4",
@@ -8855,7 +9035,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 14,
+      "note_jour_raison": "chat qui spamme W Pixx, WaZz joue l'offusqué",
+      "redacteur_description": "Pixx bat Pixie sur un fight, le chat spamme W Pixx et WaZz menace d'envoyer les pseudos à Pixie."
     },
     {
       "filename": "clip_030_04-19-56_score74_v6_funny.mp4",
@@ -8982,7 +9165,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "blague coupure à la langue, hors jeu",
+      "redacteur_description": "Grimz demande au chat un remède pour sa coupure à la langue et reçoit des réponses absurdes."
     },
     {
       "filename": "clip_011_00-46-04_score74_v6_talk_subs.mp4",
@@ -9100,7 +9286,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "talk sur les messages de haine, lobby",
+      "redacteur_description": "MrSavage raconte recevoir des messages lui disant de se tuer depuis qu'il a eu le jeton pirate."
     },
     {
       "filename": "clip_012_00-11-53_score73_v6_vr.mp4",
@@ -9281,7 +9470,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 35,
+      "note_jour_raison": "Buzz découvre la première personne et gagne, veine gardée hier",
+      "redacteur_description": "Buzz joue en vue première personne, enchaîne les kills, engueule Jordan qui le laisse mourir, puis la partie finit en victoire."
     },
     {
       "filename": "clip_015_01-38-30_score73_v6_funny.mp4",
@@ -9458,7 +9650,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 15,
+      "note_jour_raison": "débat prénoms en vocal, 7 minutes, peu de pic",
+      "redacteur_description": "Jordan affirme s'appeler Sofiane, Buzz le contredit et le débat dérive sur Manoel Da Costa pendant le spectate de la cup."
     },
     {
       "filename": "clip_031_00-56-25_score73_v6_vr.mp4",
@@ -9527,9 +9722,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1aVrWlntlvhM7M-8aQpfCh1dm6F7IOSL4/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1PQbmH9W3KiB4DfLkBneXqUTU8_Nj8MzN&export=download&confirm=t",
       "size_mb": 160.6,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_4",
+      "arc_position": 1,
+      "arc_label": "Pixie et Shark : la qualif puis les top 2",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -9643,7 +9838,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 26,
+      "note_jour_raison": "Victoire Royale de Pixie-Shark, 14 kills, cast WaZz",
+      "redacteur_description": "WaZz caste le trio Pixie-Shark-T3eny qui valide la finale avec une Victoire Royale, Shark à 14 kills."
     },
     {
       "filename": "clip_032_01-14-46_score73_v6_hype.mp4",
@@ -9847,7 +10045,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 18,
+      "note_jour_raison": "top 1 du trio iDrop en open, cast WaZz",
+      "redacteur_description": "Le trio d'iDrop survit à 1 HP grâce à une splash et finit premier des opens avec un top 1."
     },
     {
       "filename": "clip_024_00-12-45_score73_v6_funny.mp4",
@@ -9974,7 +10175,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "anecdote de like politique, sujet sensible",
+      "redacteur_description": "Leo raconte face cam avoir liké par erreur un tweet politique en scrollant et panique, le chat se moque."
     },
     {
       "filename": "clip_025_02-03-49_score73_v6_talk.mp4",
@@ -10142,7 +10346,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk coachs et tier list, pub en fond",
+      "redacteur_description": "Leo traite de fraudes les coachs qui ne prennent que des tops, salue ADN et compte les vrais T1 européens."
     },
     {
       "filename": "clip_026_04-33-40_score73_v6_vr.mp4",
@@ -10211,9 +10418,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1DWl5naUdXnvtcaDvFCEO2ZrQpWGNi6lK/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1kQ_E0lHH2ENN6NjxrAIktYLLNMKi4WIz&export=download&confirm=t",
       "size_mb": 186.9,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_3",
+      "arc_position": 3,
+      "arc_label": "Momsy rate la qualif à 6 points",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -10306,7 +10513,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "Momsy éliminé à 285 points, VR sans victoire",
+      "redacteur_description": "Leo caste la dernière game de Momsy, qui finit à 285 points sous la barre de 291 ; seul le trio Kurama passe."
     },
     {
       "filename": "clip_009_00-31-24_score72_v6_hype_subs.mp4",
@@ -10478,7 +10688,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "7 minutes de game Savage sans victoire",
+      "redacteur_description": "Savage joue une partie en lurk, gagne un 1v1 à 1 PV, puis son trio se fait éliminer d'un coup en endgame."
     },
     {
       "filename": "clip_016_02-21-45_score72_v6_talk.mp4",
@@ -10643,7 +10856,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 2,
+      "note_jour_raison": "talk rap FR hors Fortnite, 6 minutes",
+      "redacteur_description": "Buzz et Jo comparent les showcases de rap français, Buzz chante du Jul et fait voter le chat entre Jul et Ninho."
     },
     {
       "filename": "clip_038_00-34-22_score72_v6_funny.mp4",
@@ -10761,7 +10977,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "pic sonore de la régie, gag court",
+      "redacteur_description": "Un énorme pic de son part de la régie, WaZz crie de douleur et le chat enchaîne les L Paulo."
     },
     {
       "filename": "clip_029_01-03-12_score72_v6_funny.mp4",
@@ -10897,7 +11116,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "7 minutes de vocal, même passage que le talk",
+      "redacteur_description": "Éjecté d'une partie par Poda et Nocif, Leo prépare sa revanche et veut pousser Seyyto à récupérer Tylio."
     },
     {
       "filename": "clip_019_01-28-24_score71_v6_funny.mp4",
@@ -11046,7 +11268,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 14,
+      "note_jour_raison": "6 minutes d'insultes et de chihuahua, trop long",
+      "redacteur_description": "Après une salve d'insultes, Floki n'arrive plus à parler à cause du chihuahua de sa mère sur son torse ; Buzz en rit aux larmes."
     },
     {
       "filename": "clip_030_04-09-35_score71_v6_talk.mp4",
@@ -11182,7 +11407,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "talk nostalgie scène FR",
+      "redacteur_description": "Leo liste les bons joueurs français actuels, se moque de son niveau de 2024 et regrette la LAN de Dallas."
     },
     {
       "filename": "clip_013_01-16-57_score70_v6_drama_subs.mp4",
@@ -11342,7 +11570,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "game ratée de Savage, 7 minutes",
+      "redacteur_description": "Savage atterrit sans pompe, meurt full vie en deux balles et regarde Axeforce tenter le clutch."
     },
     {
       "filename": "clip_020_00-46-01_score70_v6_funny.mp4",
@@ -11470,7 +11701,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Buzz"
+      "editorial_context": "Dans best-of Dentoz recemment : Buzz",
+      "note_jour": 13,
+      "note_jour_raison": "récit de bagarre en vocal, rien à l'image",
+      "redacteur_description": "Buzz et Floki se disputent en vocal sur leur bagarre de Malte, version sumo en costume, jusqu'au fou rire."
     },
     {
       "filename": "clip_032_01-49-06_score70_v6_funny.mp4",
@@ -11601,7 +11835,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "Chap chante du rap FR, drôle mais écran de navigateur",
+      "redacteur_description": "Leo regarde un clip où Chap chante du Naza en mourant, le déclare un des nôtres, puis Chap arrive dans le chat."
     },
     {
       "filename": "clip_035_03-34-13_score70_v6_vr.mp4",
@@ -11761,7 +11998,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 31,
+      "note_jour_raison": "top 1 du trio de Poda casté par Leo",
+      "redacteur_description": "Leo suit le late du trio de Poda avec sa voix d'IGL et sa cam ; le trio finit premier de la game."
     },
     {
       "filename": "clip_034_03-26-16_score70_v6_hype.mp4",
@@ -11830,9 +12070,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1IiS4kIPDAOrRU4cO4hm2KEbHXS_YyRy8/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1mVl4OhcQtXaQKL5Nzvly_2ZmkFeysRVc&export=download&confirm=t",
       "size_mb": 197.0,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_3",
+      "arc_position": 2,
+      "arc_label": "Momsy rate la qualif à 6 points",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -11941,7 +12181,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 21,
+      "note_jour_raison": "cast Momsy top 2 à 19 kills, pas de VR",
+      "redacteur_description": "Leo caste le trio de Momsy qui domine le low ground et enchaîne les kills jusqu'à un top 2 à 19 kills."
     },
     {
       "filename": "clip_036_06-33-36_score70_v6_react.mp4",
@@ -12068,7 +12311,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "react vidéo Clix, écran de navigateur",
+      "redacteur_description": "Leo regarde Clix offrir un an de loyer à un père de famille en larmes et dit que ça lui fait de la peine."
     },
     {
       "filename": "clip_020_aussieantics_score70_subs.mp4",
@@ -12179,7 +12425,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "talk roadmap 2027 déjà jeté plusieurs fois hier",
+      "redacteur_description": "Aussie lit la roadmap compétitive 2027 affichée à l'écran : BR en trio, Reload en duo sur Oasis, LAN studio sans public."
     },
     {
       "filename": "clip_015_mrsavage_score70_subs.mp4",
@@ -12291,7 +12540,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "annonce de duo EWC, talk dans le lobby",
+      "redacteur_description": "Depuis le lobby, MrSavage annonce qu'il va tenter les qualifs EWC avec Ghost."
     },
     {
       "filename": "clip_014_leothecrack_score70.mp4",
@@ -12403,7 +12655,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "même moment que le funnel, version 30 s",
+      "redacteur_description": "Leo recadre un viewer qui l'appelle frère et demande au chat qui se croit intelligent pendant un spectate."
     },
     {
       "filename": "clip_022_revenja_score70.mp4",
@@ -12514,7 +12769,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk roster Solary pendant un fight",
+      "redacteur_description": "Revenja détaille en jouant le format du roster Solary 2027 : quatre pros et trois académiques."
     },
     {
       "filename": "clip_019_vadeal_score70_subs.mp4",
@@ -12625,7 +12883,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "back to back de Vadeal puis promo de map",
+      "redacteur_description": "Vadeal finit un trio en contrebas, gagne une deuxième game d'affilée et enchaîne sur la pub de sa map."
     },
     {
       "filename": "clip_016_aussieantics_score70_subs.mp4",
@@ -12736,7 +12997,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "win de Savage vue par Aussie, moment couvert six fois",
+      "redacteur_description": "Aussie caste le 1v1 final de MrSavage, qui gagne la game en trio ; bannière Victory Royale à l'écran."
     },
     {
       "filename": "clip_017_snayzy_score70.mp4",
@@ -12847,7 +13111,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "avis posé de Snayzy sur le trio, talk",
+      "redacteur_description": "Snayzy donne son avis sur le trio Akiira-Kurama-Werex pendant qu'il suit un de leurs fights."
     },
     {
       "filename": "clip_021_mrsavage_score70_subs.mp4",
@@ -12958,7 +13225,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "jeton pirate du 05/12, moment déjà monté hier",
+      "redacteur_description": "MrSavage ouvre un coffre sur la plage, obtient l'accès à la boutique pirate et hurle oh my god."
     },
     {
       "filename": "clip_023_vanyak3kk_score70.mp4",
@@ -13069,7 +13339,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 20,
+      "note_jour_raison": "mort de chute de Vanyak, 152 vues, sans voix",
+      "redacteur_description": "Vanyak monte en build en pleine Eval Cup, tombe et meurt de chute ; écran de classement 16e."
     },
     {
       "filename": "clip_027_revenja_score70.mp4",
@@ -13181,7 +13454,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "talk budget Solary, lobby fixe",
+      "redacteur_description": "Dans le lobby, Revenja explique ce qu'est un roster et parle du budget Solary, entre deux scores de foot."
     },
     {
       "filename": "clip_024_mrsavage_score70_subs.mp4",
@@ -13292,7 +13568,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "avant la win de Savage, doublon sans la victoire",
+      "redacteur_description": "Le trio de Savage tient la hauteur en fin de game et enchaîne les kills, le chat supplie pour la victoire."
     },
     {
       "filename": "clip_026_vadeal_score70_subs.mp4",
@@ -13403,7 +13682,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "clutch de Vadeal près d'un pont, allemand",
+      "redacteur_description": "Vadeal élimine plusieurs adversaires d'affilée près d'un pont et relève ses mates."
     },
     {
       "filename": "clip_055_snayzy_score70.mp4",
@@ -13472,9 +13754,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1JI5nOvB53OhC154eXp90wGmL860tBLux/view",
       "chat_clip_url": "",
       "size_mb": 54.0,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_1",
+      "arc_position": 2,
+      "arc_label": "Le trio Kurama-Akiira-Werex casté par Snayzy",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -13515,7 +13797,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 44,
+      "note_jour_raison": "deuxième top 1 du trio Akiira en open, cast Snayzy",
+      "redacteur_description": "Akiira gagne le 3v3 final au pompe et offre un nouveau top 1 à son trio, Snayzy applaudit."
     },
     {
       "filename": "clip_056_snayzy_score70.mp4",
@@ -13627,7 +13912,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 30,
+      "note_jour_raison": "top 1 de Vanyak casté, trio moins suivi",
+      "redacteur_description": "Vanyak, Howly et Lusha reprennent la hauteur en dix secondes et gagnent la game en open, commentés par Snayzy."
     },
     {
       "filename": "clip_054_snayzy_score70.mp4",
@@ -13738,7 +14026,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 32,
+      "note_jour_raison": "faux crash pad de Veno, action maligne en cast",
+      "redacteur_description": "Veno piège ses adversaires avec un faux crash pad et Snayzy s'enthousiasme sur son intelligence de jeu."
     },
     {
       "filename": "clip_057_snayzy_score70.mp4",
@@ -13806,9 +14097,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1OLhHh8wT_9ktj8Fy6wTILbkgO_7Q8hg-/view",
       "chat_clip_url": "",
       "size_mb": 70.4,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_2",
+      "arc_position": 2,
+      "arc_label": "Rax, Malibuca et Panzer jusqu'à la win en finale",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -13849,7 +14140,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 40,
+      "note_jour_raison": "top 1 de Rax-Malibuca-Panzer en open, cast Snayzy",
+      "redacteur_description": "Rax prend le dernier kill et son trio avec Malibuca et Panzer fait top 1 en open de l'Eval Cup."
     },
     {
       "filename": "clip_058_snayzy_score70.mp4",
@@ -13917,9 +14211,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1zwntcgedgF0UtWYgsmfLNXP-MlgftFVA/view",
       "chat_clip_url": "",
       "size_mb": 30.3,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_1",
+      "arc_position": 3,
+      "arc_label": "Le trio Kurama-Akiira-Werex casté par Snayzy",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -13960,7 +14254,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 28,
+      "note_jour_raison": "Werex rate le clutch, cri de Snayzy, planche vide",
+      "redacteur_description": "Werex, seul, tient presque le top 1 puis tombe faute de build ; Snayzy hurle non et le chat le chambre."
     },
     {
       "filename": "clip_053_mrsavage_score70_subs.mp4",
@@ -14071,7 +14368,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "même win à 14 kills, planche presque vide",
+      "redacteur_description": "Fin de game du trio de Savage : dernier fight puis Victory Royale à 14 kills."
     },
     {
       "filename": "clip_029_leothecrack_score60.mp4",
@@ -14182,7 +14482,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "top 1 de Leo en pub, VR jeté hier",
+      "redacteur_description": "Leo discute de YouTube avec Poda en pleine partie, gagne le dernier fight et décroche le top 1."
     },
     {
       "filename": "clip_033_stizo__score60.mp4",
@@ -14294,7 +14597,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 24,
+      "note_jour_raison": "Stizo découvre la double zone, réaction franche",
+      "redacteur_description": "Stizo ouvre la carte, voit deux cercles de tempête séparés et s'emporte contre ce changement."
     },
     {
       "filename": "clip_028_rezonfn_score60_subs.mp4",
@@ -14405,7 +14711,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "triple headshot de Rezon, allemand, pub",
+      "redacteur_description": "Rezon met trois headshots en sautant avec la nouvelle arme et s'étonne de sa puissance."
     },
     {
       "filename": "clip_031_venofn_score60_subs.mp4",
@@ -14517,7 +14826,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "drama NA sur Peterbot, anglais, lobby",
+      "redacteur_description": "Veno confirme en vocal avoir refusé de jouer avec Peterbot, ce qui a bloqué la venue d'un joueur en NA."
     },
     {
       "filename": "clip_032_khanada__score60_subs.mp4",
@@ -14629,7 +14941,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "défaite de Khanada en fin de game, 1 vue",
+      "redacteur_description": "Khanada perd une fin de partie serrée en hauteur en répétant qu'il a raté, le chat crie non et le félicite."
     },
     {
       "filename": "clip_036_zetfartv_score60.mp4",
@@ -14742,7 +15057,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "annonce de chiffres Twitch, lobby",
+      "redacteur_description": "Depuis le lobby, ZetFar annonce 1 million de vues sur son live de la veille et près de 25 000 abonnés gagnés."
     },
     {
       "filename": "clip_037_talmo_score60.mp4",
@@ -14854,7 +15172,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "Victoire de Talmo en pub, streamer peu gardé",
+      "redacteur_description": "Talmo gagne un build fight final et décroche une Victoire immuable, face cam."
     },
     {
       "filename": "clip_030_aussieantics_score60_subs.mp4",
@@ -14966,7 +15287,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "analyse à froid du top 1 Akiira, doublon du moment",
+      "redacteur_description": "Aussie analyse l'endgame où le trio d'Akiira tient face au rush de Shxrk et Pixie, puis Victory Royale à l'écran."
     },
     {
       "filename": "clip_035_vadeal_score60_subs.mp4",
@@ -15079,7 +15403,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "win de Vadeal noyée dans la promo",
+      "redacteur_description": "Vadeal gagne un 3v1 de fin de partie en cash cup puis fait la promotion de sa map Pro Free Build."
     },
     {
       "filename": "clip_041_leothecrack_score60.mp4",
@@ -15192,7 +15519,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "moquerie sur un viewer, action peu lisible",
+      "redacteur_description": "Leo regarde le niveau d'un joueur en 1v1, parle de prank, et le chat se moque."
     },
     {
       "filename": "clip_042_leothecrack_score60.mp4",
@@ -15304,7 +15634,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 18,
+      "note_jour_raison": "fin du 1v1 Zayki, 87 vues, chat choqué",
+      "redacteur_description": "Leo conclut le 1v1 contre Zayki sur un kill qui fait hurler le chat, puis négocie la revanche."
     },
     {
       "filename": "clip_043_stizo__score60.mp4",
@@ -15416,7 +15749,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 28,
+      "note_jour_raison": "double élimination et punchline de Stizo, streamer gardé",
+      "redacteur_description": "Stizo, en skin doré, fait une double élimination en montant sur un toit et crie qu'il est tellement primé."
     },
     {
       "filename": "clip_038_aussieantics_score60_subs.mp4",
@@ -15529,7 +15865,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 23,
+      "note_jour_raison": "Shxrk tue Peterbot en cast, mais clip du 03/12",
+      "redacteur_description": "En cast du pro-am, Shxrk élimine Peterbot avec 110 de ping et Aussie le déclare meilleur joueur du monde."
     },
     {
       "filename": "clip_044_stizo__score60.mp4",
@@ -15640,7 +15979,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 26,
+      "note_jour_raison": "kills de Tylio en Perf Cup, cast Stizo",
+      "redacteur_description": "Tylio enchaîne les kills en fin de game pendant que Stizo et le chat s'enflamment."
     },
     {
       "filename": "clip_045_stizo__score60.mp4",
@@ -15752,7 +16094,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 22,
+      "note_jour_raison": "trio GW élimine celui de Savage, peu de voix",
+      "redacteur_description": "Le trio casté par Stizo reprend la hauteur et élimine le trio de Savage en fin de zone."
     },
     {
       "filename": "clip_040_rezonfn_score60_subs.mp4",
@@ -15864,7 +16209,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "box fight contre Akiira, 1 vue",
+      "redacteur_description": "Rezon gagne un box fight contre Akiira et l'élimine."
     },
     {
       "filename": "clip_047_zetfartv_score60.mp4",
@@ -15977,7 +16325,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "ouverture de cadeaux, rien de jeu",
+      "redacteur_description": "Un viewer enchaîne les skins offerts à ZetFar, qui ouvre les cadeaux un par un et le remercie."
     },
     {
       "filename": "clip_046_zetfartv_score60.mp4",
@@ -16090,7 +16441,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "septième win de ZetFar en pub, VR jeté hier",
+      "redacteur_description": "ZetFar, en skin doré, gagne une Victoire immuable et fête sa septième win d'affilée."
     },
     {
       "filename": "clip_039_rezonfn_score60_subs.mp4",
@@ -16203,7 +16557,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 17,
+      "note_jour_raison": "Rezon élimine Shxrk, nom porteur, 30 s",
+      "redacteur_description": "Rezon et son équipe tombent sur Shxrk en partie et l'éliminent après un fight sur un toit."
     },
     {
       "filename": "clip_061_snayzy_score60.mp4",
@@ -16272,9 +16629,9 @@
       "drive_view_url": "https://drive.google.com/file/d/182Ta_sQpDHNuhXjsV_S1HEIM-zcAPg5n/view",
       "chat_clip_url": "",
       "size_mb": 39.6,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_2",
+      "arc_position": 3,
+      "arc_label": "Rax, Malibuca et Panzer jusqu'à la win en finale",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -16315,7 +16672,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 25,
+      "note_jour_raison": "kills de Rax en cast, pas de fin marquée",
+      "redacteur_description": "Rax enchaîne les kills en Eval Cup malgré des edits ratés, casté par Snayzy."
     },
     {
       "filename": "clip_067_snayzy_score60.mp4",
@@ -16384,9 +16744,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1c67BCmE1bSZKfqhljd_HjaJrvzTRPcZU/view",
       "chat_clip_url": "",
       "size_mb": 48.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_2",
+      "arc_position": 5,
+      "arc_label": "Rax, Malibuca et Panzer jusqu'à la win en finale",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -16427,7 +16787,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 22,
+      "note_jour_raison": "ghost de Rax en fin de game, sans victoire",
+      "redacteur_description": "Rax joue une fin de partie agressive en cast et Snayzy qualifie son action de parfaite."
     },
     {
       "filename": "clip_066_snayzy_score60.mp4",
@@ -16496,9 +16859,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1TB9ZmLWhAz_SQXwm98JEv6dKaLmub7Lo/view",
       "chat_clip_url": "",
       "size_mb": 36.6,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_2",
+      "arc_position": 4,
+      "arc_label": "Rax, Malibuca et Panzer jusqu'à la win en finale",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -16539,7 +16902,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 24,
+      "note_jour_raison": "action de Rax en cast, 30 s, peu de chat",
+      "redacteur_description": "Rax attrape un adversaire en plein fight et le finit ; Snayzy compare ça à une capture de Pokémon."
     },
     {
       "filename": "clip_063_aussieantics_score60_subs.mp4",
@@ -16651,7 +17017,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "react NA de nuit, joueurs inconnus du public FR",
+      "redacteur_description": "Aussie caste le 1v1 Laiys contre Veno, se fait chambrer sur son âge par Jeff, puis Laiys gagne contre toute attente."
     },
     {
       "filename": "clip_059_mrsavage_score60_subs.mp4",
@@ -16762,7 +17131,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "Savage tue Peterbot, 25 vues, mais en anglais",
+      "redacteur_description": "MrSavage élimine Peterbot en build fight puis réclame des soins à son trio."
     },
     {
       "filename": "clip_060_mrsavage_score60_subs.mp4",
@@ -16874,7 +17246,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "kill au pistolet, 47 s, peu de contexte",
+      "redacteur_description": "MrSavage rate une action, se reprend au pistolet et élimine son adversaire en criant."
     },
     {
       "filename": "clip_064_aussieantics_score60_subs.mp4",
@@ -16987,7 +17362,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "solo win d'un EU en cup NA, cast Aussie",
+      "redacteur_description": "VanGucci, seul depuis 30 joueurs en vie, termine l'endgame en hauteur et gagne en solo ; Aussie n'en revient pas."
     },
     {
       "filename": "clip_062_mrsavage_score60_subs.mp4",
@@ -17100,7 +17478,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "kills de Savage et Vampi, 1 vue",
+      "redacteur_description": "MrSavage et Vampi éliminent deux équipes au laser et au pompe en fin de game puis retour lobby."
     },
     {
       "filename": "clip_065_aussieantics_score60_subs.mp4",
@@ -17170,9 +17551,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1KVbKRautUSgn4yDn6zn_r0xWdtfbQZfq/view",
       "chat_clip_url": "",
       "size_mb": 71.7,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_5",
+      "arc_position": 2,
+      "arc_label": "Muz gagne deux fois au laser du Visor",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -17213,7 +17594,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 17,
+      "note_jour_raison": "double win de Muz au laser, cri d'Aussie",
+      "redacteur_description": "Muz touche ses adversaires au laser du Visor en fin de zone et gagne une deuxième game ; Aussie crie double win."
     },
     {
       "filename": "clip_069_snayzy_score60.mp4",
@@ -17282,9 +17666,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1Gp4hk2p83IyizostWjlqbW0onaGU2yJn/view",
       "chat_clip_url": "",
       "size_mb": 16.0,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_1",
+      "arc_position": 4,
+      "arc_label": "Le trio Kurama-Akiira-Werex casté par Snayzy",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -17325,7 +17709,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 18,
+      "note_jour_raison": "rage d'Akiira en finale, 14 s",
+      "redacteur_description": "En finale, Akiira meurt et rage violemment au micro pendant le cast de Snayzy."
     },
     {
       "filename": "clip_002_dentoz-6243_score55_community_own.mp4",
@@ -17434,7 +17821,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "clip commu de 6 s sans résumé ni contexte",
+      "redacteur_description": "Gameplay d'un abonné : six secondes de fight en build avec une élimination."
     },
     {
       "filename": "clip_001_dentoz-bq3c_score55_community_own.mp4",
@@ -17543,7 +17933,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "clip commu tryhard de 13 s, kills propres",
+      "redacteur_description": "Gameplay d'un abonné : edits rapides dans une box et élimination en build fight."
     },
     {
       "filename": "clip_002_noiagg_score50_twitter_2129710769629720636.mp4",
@@ -17650,7 +18043,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "clip Twitter Noia de 10 s, sans contexte",
+      "redacteur_description": "Extrait Twitter de Noia : quelques tirs à la lunette et un kill en dix secondes."
     },
     {
       "filename": "clip_001_fortnitefraactu_score50_twitter_2129607521505628308.mp4",
@@ -17757,7 +18153,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "vidéo d'annonce K13 reprise de Twitter, zéro gardé",
+      "redacteur_description": "Vidéo d'officialisation de Pruzen chez K13 : plans de nuit en jeu puis extraits de fights."
     },
     {
       "filename": "clip_049_kurama_203_score50.mp4",
@@ -17870,7 +18269,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 39,
+      "note_jour_raison": "fight gagné par Kurama en cup, streamer très gardé",
+      "redacteur_description": "Kurama remporte un fight en cup dans un bâtiment et ramasse le loot avec son trio."
     },
     {
       "filename": "clip_050_artskill_score50.mp4",
@@ -17982,7 +18384,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "talk de lobby, Artskill, 2 vues",
+      "redacteur_description": "Artskill finit un fight puis commente depuis le lobby le mercato français et le trio 2027 de Momsy."
     },
     {
       "filename": "clip_052_akiiral2_score50.mp4",
@@ -18093,7 +18498,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "Akiira peu gardé en funny, 30 s sans cam ni chat",
+      "redacteur_description": "Akiira se bat dans des bâtiments en créatif et crie que c'est son fake en reconnaissant le pseudo d'un adversaire."
     },
     {
       "filename": "clip_051_asianjeff_score50_subs.mp4",
@@ -18205,7 +18613,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 1,
+      "note_jour_raison": "talk AsianJeff, zéro gardé sur 14, lobby fixe",
+      "redacteur_description": "AsianJeff raconte face cam, dans le lobby, que deux trios l'ont lâché à la dernière minute et promet de montrer son niveau."
     },
     {
       "filename": "clip_048_khanada__score50_subs.mp4",
@@ -18318,7 +18729,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "kill de Khanada en 10 s, trop court seul",
+      "redacteur_description": "Khanada élimine un adversaire en build fight et demande s'il a bien eu le kill."
     },
     {
       "filename": "clip_070_leothecrack_score50.mp4",
@@ -18429,7 +18843,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "talk top 10 FR, 12 s",
+      "redacteur_description": "Leo égrène son classement de joueurs pendant un spectate, le chat propose d'autres noms."
     },
     {
       "filename": "clip_072_leothecrack_score50.mp4",
@@ -18541,7 +18958,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "Leo découvre le pompe, 55 vues, veine nouvelle saison",
+      "redacteur_description": "Leo se bat en ville sur la nouvelle carte et s'étonne de la puissance du nouveau pompe."
     },
     {
       "filename": "clip_073_leothecrack_score50.mp4",
@@ -18653,7 +19073,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "extrait du 1v1 Zayki, doublon",
+      "redacteur_description": "Leo découvre le niveau de son adversaire en 1v1 créatif et se demande s'il troll."
     },
     {
       "filename": "clip_071_aussieantics_score50_subs.mp4",
@@ -18766,7 +19189,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "petite blague de cast Aussie, chat qui rit, anglais",
+      "redacteur_description": "Aussie s'extasie devant une rotation très haute au-dessus de la carte avant de comprendre que le joueur saute du bus."
     },
     {
       "filename": "clip_078_leothecrack_score50.mp4",
@@ -18878,7 +19304,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 19,
+      "note_jour_raison": "fin de partie à la pioche, VR de pub",
+      "redacteur_description": "Leo traque le dernier adversaire caché, le finit et gagne la partie pendant que le chat lâche des W."
     },
     {
       "filename": "clip_074_aussieantics_score50_subs.mp4",
@@ -18991,7 +19420,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "react Aussie sur balles ratées, action peu lisible",
+      "redacteur_description": "Aussie revoit un fight où un joueur traverse une pluie de balles sans prendre de dégât et parle de mode Matrix."
     },
     {
       "filename": "clip_075_aussieantics_score50_subs.mp4",
@@ -19104,7 +19536,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "drama rumeur visa NA, anglais, rien à l'écran",
+      "redacteur_description": "Aussie commente la rumeur d'un pro qui ferait retirer le visa d'un autre, autour de Clix et Veno, pendant un spectate."
     },
     {
       "filename": "clip_076_aussieantics_score50_subs.mp4",
@@ -19216,7 +19651,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "talk stratégie de drop, 1 vue, multi-POV figé",
+      "redacteur_description": "Aussie explique devant un mur de POV pourquoi contester le spawn de Sky et Scroll ne sert à rien avec l'arrivée de Pollo chez M8."
     },
     {
       "filename": "clip_077_aussieantics_score50_subs.mp4",
@@ -19285,9 +19723,9 @@
       "drive_view_url": "https://drive.google.com/file/d/14O-P3e_ayu1_r5lB6qqxjIkYjSs_Iz9V/view",
       "chat_clip_url": "",
       "size_mb": 34.7,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-07_5",
+      "arc_position": 1,
+      "arc_label": "Muz gagne deux fois au laser du Visor",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -19328,7 +19766,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "VR NA de Muz castée, public FR peu concerné",
+      "redacteur_description": "Aussie encourage Muz, qui prend la hauteur au laser du Visor et gagne la game ; Victory Royale à l'écran."
     },
     {
       "filename": "clip_080_aussieantics_score50_subs.mp4",
@@ -19441,7 +19882,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "win de Shxrk du 03/12 vue par Aussie, doublon",
+      "redacteur_description": "Aussie caste la dernière game du pro-am : Shxrk gagne le 1v1 final, Rappin prend le tournoi, puis retour lobby."
     },
     {
       "filename": "clip_079_aussieantics_score50_subs.mp4",
@@ -19553,7 +19997,283 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "autodérision Aussie en pub, 19 s, peu de chat",
+      "redacteur_description": "Aussie dit qu'il est nul, annonce qu'il jette la partie et se fait éliminer dans la foulée."
     }
-  ]
+  ],
+  "redacteur": {
+    "sujet_du_jour": "Le retour gagnant de l'ancien trio M8 Kurama-Akiira-Werex en finale de la première cup du Chapitre 8, parce que c'est l'actu du brief et qu'elle est portée par des Victory Royale et des cris de cast, ce que Silixio garde.",
+    "titres": [
+      {
+        "titre": "L'ANCIEN TRIO M8 EST DE RETOUR 🥳 SHXRK ET PIXIE PERDENT UN 3V1 😱",
+        "accroche_1": {
+          "clip_id": "co_HealthyCovertFlamingoSaltBae-iIslPHpcxQ-_3hoF__kurama203_1207",
+          "pourquoi": "Kurama gagne la 1re game de la finale avec Akiira et Werex, le chat fête le retour du trio",
+          "existe": true,
+          "streamer": "kurama_203"
+        },
+        "accroche_2": {
+          "clip_id": "v6_cl_13361__wazz_1207",
+          "pourquoi": "Pixie, Shark et T3eny à trois contre un perdent le fight final, WaZz et Grimz avaient déjà crié victoire",
+          "existe": true,
+          "streamer": "wazz"
+        },
+        "angle": "actu"
+      },
+      {
+        "titre": "BUZZ VEUT RECRUTER KURAMA ? 🤣 SNAYZY CHOQUÉ PAR RAX 😱",
+        "accroche_1": {
+          "clip_id": "v6_cl_3550__buzzftn_1207",
+          "pourquoi": "Buzz parle de Kurama comme futur joueur de sa structure et le chambre à zéro kill avant le top 1",
+          "existe": true,
+          "streamer": "buzzftn"
+        },
+        "accroche_2": {
+          "clip_id": "co_EnchantingDepressedNigiriNerfRedBlaster-RcBq8xbVN3j5Inm5__snayzy_1207",
+          "pourquoi": "Snayzy hurle oh my god sur la win de Rax, Malibuca et Panzer en finale",
+          "existe": true,
+          "streamer": "snayzy"
+        },
+        "angle": "croustillant"
+      },
+      {
+        "titre": "SWIZZY ÉLIMINÉ À CAUSE D'UN RÉVEIL ? 😭 LE CLUTCH DE POLLO CHOQUE SNAYZY 🤯",
+        "accroche_1": {
+          "clip_id": "v6_cl_895__wazz_1207",
+          "pourquoi": "WaZz explique que Focus ne s'est pas réveillé, le trio de Swizzy part 25 minutes en retard et rate la qualif",
+          "existe": true,
+          "streamer": "wazz"
+        },
+        "accroche_2": {
+          "clip_id": "co_AbstruseCrunchyParrotJebaited-qpkb_-gOVDpmCNK3__snayzy_1207",
+          "pourquoi": "Pollo clutch seul au bord de la zone en cast chez Snayzy, le chat explose",
+          "existe": true,
+          "streamer": "snayzy"
+        },
+        "angle": "performance"
+      }
+    ],
+    "a_eviter": "Ne pas refaire un titre jeton ou découverte du Chapitre 8, ni ouvrir sur un clip talk ou drama : les accroches des 05 et 06/12 portées par ces clips ont été jetées.",
+    "modele": "claude-fable-5-2",
+    "genere_le": "2026-12-07T08:53:27",
+    "plan": {
+      "titre_index": 1,
+      "titre": "L'ANCIEN TRIO M8 EST DE RETOUR 🥳 SHXRK ET PIXIE PERDENT UN 3V1 😱",
+      "duree_cible_min": 15,
+      "ossature": [
+        {
+          "position": 1,
+          "clip_id": "co_HealthyCovertFlamingoSaltBae-iIslPHpcxQ-_3hoF__kurama203_1207",
+          "streamer": "kurama_203",
+          "existe": true,
+          "role": "ouverture",
+          "pourquoi": "Victoire Royale et cri de Kurama dès les premières secondes, se comprend sans contexte"
+        },
+        {
+          "position": 2,
+          "clip_id": "co_AuspiciousDiligentLouseOptimizePrime-sx_6M8feLw1H7Y8C__snayzy_1207",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "retour en arrière : premier top 1 du trio en open, Kurama finit le fight"
+        },
+        {
+          "position": 3,
+          "clip_id": "RelievedTastyFishKAPOW-VGAa-BC-T2qaDa1j",
+          "streamer": "kurama_203",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "fight court en POV Kurama pour rester sur lui"
+        },
+        {
+          "position": 4,
+          "clip_id": "co_SassyHardGuanacoAllenHuhu-WDXQsrUYvpw1zXhV__snayzy_1207",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "deuxième top 1 du trio, cette fois porté par Akiira"
+        },
+        {
+          "position": 5,
+          "clip_id": "v6_cl_3550__buzzftn_1207",
+          "streamer": "buzzftn",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Buzz reconnaît le trio et chambre Kurama, change de voix"
+        },
+        {
+          "position": 6,
+          "clip_id": "v6_cl_3386__wazz_1207",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "installe l'adversaire : Pixie et Shark valident la finale avec 14 kills"
+        },
+        {
+          "position": 7,
+          "clip_id": "co_KnottyDeterminedHornetThisIsSparta-BvnD5IDmzIBnqbko__snayzy_1207",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "l'autre trio du jour, Rax-Malibuca-Panzer, gagne aussi en open"
+        },
+        {
+          "position": 8,
+          "clip_id": "FantasticFriendlyLionShadyLulu-0UFeyzCGrr7enaUA",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "respiration avec Stizo et les kills de Tylio"
+        },
+        {
+          "position": 9,
+          "clip_id": "v6_cl_12853__leothecrack_1207",
+          "streamer": "leothecrack",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "top 1 du trio de Poda casté par Leo, dernier temps fort avant la finale"
+        },
+        {
+          "position": 10,
+          "clip_id": "v6_cl_13361__wazz_1207",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "reponse",
+          "pourquoi": "le 3v1 perdu par Shxrk et Pixie vu du cast HavoK, Grimz crie victoire trop tôt"
+        },
+        {
+          "position": 11,
+          "clip_id": "BumblingPiercingEagleNinjaGrumpy-gteU9BYinmreHjLn",
+          "streamer": "leothecrack",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Leo valide en 30 s le 1v3 d'Akiira à 1 HP"
+        },
+        {
+          "position": 12,
+          "clip_id": "co_EnchantingDepressedNigiriNerfRedBlaster-RcBq8xbVN3j5Inm5__snayzy_1207",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "suite de la finale : Rax-Malibuca gagnent, Snayzy hurle"
+        },
+        {
+          "position": 13,
+          "clip_id": "co_AbstruseCrunchyParrotJebaited-qpkb_-gOVDpmCNK3__snayzy_1207",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "clutch solo de Pollo, gros pic de chat"
+        },
+        {
+          "position": 14,
+          "clip_id": "co_VibrantDifferentHerbsPicoMause-TLQV6BWb5bbKyfNU__mrsavage_1207",
+          "streamer": "mrsavage",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "le fail tyrolienne de la finale pour souffler"
+        },
+        {
+          "position": 15,
+          "clip_id": "IronicEagerMinkSSSsss-yyOa_5NWSLp0djpp",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "double kill et punchline de Stizo"
+        },
+        {
+          "position": 16,
+          "clip_id": "v6_cl_713__buzzftn_1207",
+          "streamer": "buzzftn",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Buzz gagne en première personne, humour avant la fin"
+        },
+        {
+          "position": 17,
+          "clip_id": "co_PeacefulAgileScorpionPJSalt-nkOUxPzBEsv8EZuz__shxrkfnbr_1207",
+          "streamer": "shxrkfnbr",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Victory Royale de Shxrk à 1 000 $, sa revanche"
+        },
+        {
+          "position": 18,
+          "clip_id": "co_EnjoyableStrangePeafowlCorgiDerp-6luq4WqvVEjqcjGu__snayzy_1207",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "chute",
+          "pourquoi": "Werex frôle un nouveau top 1 et tombe, le non de Snayzy laisse sur l'émotion"
+        }
+      ],
+      "reponse_du_titre": {
+        "clip_id": "v6_cl_13361__wazz_1207",
+        "streamer": "wazz",
+        "existe": true,
+        "minute_cible": 9.0
+      },
+      "remplissage": "Les autres meilleures notes de Snayzy sur Rax et Veno, puis le fou rire de Buzz et les kills de Stizo."
+    },
+    "miniature": {
+      "source": "fable",
+      "titre": "L'ANCIEN TRIO M8 EST DE RETOUR 🥳 SHXRK ET PIXIE PERDENT UN 3V1 😱",
+      "gauche": {
+        "clip_id": "co_HealthyCovertFlamingoSaltBae-iIslPHpcxQ-_3hoF__kurama203_1207",
+        "streamer": "kurama_203",
+        "texte": "L'ANCIEN TRIO M8 EST DE RETOUR",
+        "punchline": "ON EST DE RETOUR !",
+        "emoji": "🥳",
+        "expression": "shouting with joy, mouth open, eyes wide, one fist raised near the chin",
+        "scene": "Fortnite endgame build fight in a purple storm, Victory Royale banner visible above wooden ramps",
+        "palette": [
+          "magenta pink",
+          "mint green",
+          "white"
+        ],
+        "planche_case": 9,
+        "seconde": 37.82,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Bannière Victoire Royale, petite webcam de Kurama en haut à gauche"
+      },
+      "droite": {
+        "clip_id": "v6_cl_13361__wazz_1207",
+        "streamer": "wazz",
+        "texte": "SHXRK ET PIXIE PERDENT UN 3V1",
+        "punchline": "EN 3V1 ?!",
+        "emoji": "😱",
+        "expression": "stunned disbelief, eyebrows raised, mouth slightly open, staring at the screen",
+        "scene": "three Fortnite players on a low wooden layer with empty health bars, one opponent standing above them on a build",
+        "palette": [
+          "golden yellow",
+          "charcoal black",
+          "white"
+        ],
+        "planche_case": 5,
+        "seconde": 123.32,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Écran de cast HavoK avec les portraits ronds de WaZz et Grimz, petits"
+      },
+      "element_jeu": {
+        "clip_id": "co_HealthyCovertFlamingoSaltBae-iIslPHpcxQ-_3hoF__kurama203_1207",
+        "streamer": "kurama_203",
+        "planche_case": 10,
+        "seconde": 42.54,
+        "description": "écran Victoire Royale du trio Kurama-Akiira-Werex"
+      },
+      "idee_creative": "Le côté droit n'a pas de visage net dans les clips du jour : utiliser la photo de Shxrk, nommé dans le titre, l'air sonné. Derrière lui, trois joueurs à terre face à un seul adversaire debout sur un build.",
+      "visage_manquant": "shxrk",
+      "idees_de_repli": [
+        "À droite, Snayzy bouche ouverte (cam du clip c102) à la place de Shxrk",
+        "À gauche, les trois skins du trio côte à côte dans le lobby sous la bannière Victory Royale"
+      ],
+      "ambiance": "Lumière violette de tempête, joie éclatante à gauche contre stupeur froide à droite",
+      "a_eviter": "Pas d'écran de lobby, pas de tableur de classement, pas deux bouches ouvertes identiques",
+      "assets_demandes": [
+        "Bannière Victory Royale (actuelle)",
+        "Couronne de la victoire"
+      ]
+    }
+  }
 }
