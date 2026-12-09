@@ -234,7 +234,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 52,
+      "note_jour_raison": "Léo sur le top 1 Rax-Chap, sujet du jour",
+      "redacteur_description": "Léo découvre le duo Rax-Chap, doute de l'absence d'IGL puis les regarde enchaîner les top 1 ; Chap clutch seul et ils finissent premiers."
     },
     {
       "filename": "clip_001_02-40-18_score84_v6_vr.mp4",
@@ -303,9 +306,9 @@
       "drive_view_url": "https://drive.google.com/file/d/17wFIzzAfCTiNKxo3jGppbrHV3W3F22oZ/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1yk82zhVUftBqXvtjkyg66TrWZ5yOHujc&export=download&confirm=t",
       "size_mb": 270.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_4",
+      "arc_position": 3,
+      "arc_label": "HAVOK EN DUO RELOAD : DE LA CURSE AU PODIUM",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -435,7 +438,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 44,
+      "note_jour_raison": "top 1 à 10 kills de Tjino-Pablo, podium HavoK",
+      "redacteur_description": "Pixie et Swizzy ratent leur dernière game, puis Tjino et Pablo font top 1 à 10 kills et montent à 576 points ; WaZz les annonce troisièmes."
     },
     {
       "filename": "clip_009_02-31-08_score79_v6_talk.mp4",
@@ -598,7 +604,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "spéculation salaires M8 et Chap, talk",
+      "redacteur_description": "Léo explique pourquoi M8 ne pourrait pas ajouter Chap à sa masse salariale et juge le recrutement de Pollo inutile."
     },
     {
       "filename": "clip_011_01-35-00_score75_v6_talk.mp4",
@@ -748,7 +757,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "pronostic Rax racheté, talk même sur le sujet",
+      "redacteur_description": "Devant un nouveau top 1 de Rax et Chap, Léo estime que le duo ira en LAN et que Rax finira racheté à M8."
     },
     {
       "filename": "clip_012_02-30-49_score74_v6_talk_subs.mp4",
@@ -880,7 +892,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "critique du format et du kill cap, talk",
+      "redacteur_description": "MrSavage salue les prize pools mais démonte le cap de kills et le format en un seul round."
     },
     {
       "filename": "clip_020_02-48-17_score70_v6_talk.mp4",
@@ -1043,7 +1058,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "spéculation trio Shark-Teny-Chap, talk",
+      "redacteur_description": "Léo ne comprend pas pourquoi Shark et Teny ne prennent pas Chap et pense que ce sera leur prochaine option."
     },
     {
       "filename": "clip_070_snayzy_score50.mp4",
@@ -1112,9 +1130,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1nN_OJfU9BMvURSIebFa5dYBNmCWhK87n/view",
       "chat_clip_url": "",
       "size_mb": 36.2,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_1",
+      "arc_position": 6,
+      "arc_label": "RAX & CHAP ENCHAINENT LES TOP 1 EN DUO RELOAD",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1155,7 +1173,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 24,
+      "note_jour_raison": "kill de Rax sur Demus, action isolée",
+      "redacteur_description": "Rax élimine Demus en build fight ; le chat répète le nom du joueur éliminé."
     },
     {
       "filename": "clip_002_02-20-52_score91_v6_vr.mp4",
@@ -1224,9 +1245,9 @@
       "drive_view_url": "https://drive.google.com/file/d/15KXh9h150Ctkeab6SlikZafmhBCVHwmd/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1lWFcjgWCCK2aKMyy_0j1t4abcbGSCF2J&export=download&confirm=t",
       "size_mb": 342.6,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_2",
+      "arc_position": 7,
+      "arc_label": "LA DUO CASH CUP RELOAD DE BUZZ & FLOKI",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1327,7 +1348,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 45,
+      "note_jour_raison": "top 1 final de Buzz, explosion de W",
+      "redacteur_description": "Buzz meurt au spawn, le duo remonte à coups de kills et gagne la game ; le chat explose en W, ils sont à 20 points du cash."
     },
     {
       "filename": "clip_001_mrsavage_score90_subs.mp4",
@@ -1438,7 +1462,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "victoire du 6 décembre, déjà vue et jetée",
+      "redacteur_description": "MrSavage remporte une Victory Royale en trio pendant l'Eval Cup ; le chat spamme W."
     },
     {
       "filename": "clip_002_01-55-14_score86_v6_vr_subs.mp4",
@@ -1507,9 +1534,9 @@
       "drive_view_url": "https://drive.google.com/file/d/17BnroTodFM0LzFe9qJHcr5KZWKcR7HYA/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1ysTcnelFxp-DIItexqKCwkLJUzWN_rdQ&export=download&confirm=t",
       "size_mb": 61.8,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_3",
+      "arc_position": 5,
+      "arc_label": "LA CASH CUP RELOAD DE MRSAVAGE",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1565,7 +1592,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 19,
+      "note_jour_raison": "win en cup, gros pic de chat, ton calme",
+      "redacteur_description": "MrSavage et son duo tiennent la hauteur et gagnent la game ; le chat inonde de WW WIN et ils passent top 15."
     },
     {
       "filename": "clip_003_02-15-06_score85_v6_drama_subs.mp4",
@@ -1634,9 +1664,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1jxXtTdQb-sskNZoDCIsxxq394qLCTw62/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1ik0TTdjoXMhls-0pE69wHxQF44OtOEcF&export=download&confirm=t",
       "size_mb": 265.4,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_3",
+      "arc_position": 6,
+      "arc_label": "LA CASH CUP RELOAD DE MRSAVAGE",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1733,7 +1763,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "élimination et soupçon de cheat, long drama",
+      "redacteur_description": "Sur la dernière game, MrSavage se fait éliminer par l'équipe première qu'il accuse de tricher, puis voit que le joueur regardait son stream."
     },
     {
       "filename": "clip_005_01-06-44_score85_v6_vr.mp4",
@@ -1801,9 +1834,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1GQegCVH4q6RpT--_pnJ_WFIuFErqHM7m/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=15H30JWu2CMK9Dy6rRyic_ZVPpVFdAAdU&export=download&confirm=t",
       "size_mb": 179.0,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_2",
+      "arc_position": 3,
+      "arc_label": "LA DUO CASH CUP RELOAD DE BUZZ & FLOKI",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1880,7 +1913,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 42,
+      "note_jour_raison": "deuxième top 1 de Buzz, délire d'ego derrière",
+      "redacteur_description": "Le duo tient le high ground malgré un crashpad raté et prend le top 1 ; Buzz se proclame meilleur joueur français de l'histoire."
     },
     {
       "filename": "clip_007_01-59-38_score85_v6_drama.mp4",
@@ -1949,9 +1985,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1W4dHZDhTaYIa1oEtHe1636Wujb2Hbq0H/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1VBDuv8w30q2uBAxD0RhiWPVRv9FLYU8z&export=download&confirm=t",
       "size_mb": 277.4,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_2",
+      "arc_position": 6,
+      "arc_label": "LA DUO CASH CUP RELOAD DE BUZZ & FLOKI",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -2048,7 +2084,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 23,
+      "note_jour_raison": "grosse embrouille Buzz-Floki, mais 7 minutes d'insultes",
+      "redacteur_description": "Buzz explose sur Floki qui ne reste pas collé : insultes en boucle dans le lobby puis en game, jusqu'à un crashpad mortel."
     },
     {
       "filename": "clip_010_00-29-27_score83_v6_vr.mp4",
@@ -2117,9 +2156,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1V4NN6w6b5ENEU94JAK8yrVVy9oXbk-DK/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1u16VhvDQyq6o1PcyEkNtHGu3YoiwFMa6&export=download&confirm=t",
       "size_mb": 304.3,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_2",
+      "arc_position": 1,
+      "arc_label": "LA DUO CASH CUP RELOAD DE BUZZ & FLOKI",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -2224,7 +2263,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 47,
+      "note_jour_raison": "top 1 à 16 kills de Buzz, chat en GG",
+      "redacteur_description": "Buzz et Floki meurent à l'atterrissage puis Buzz enchaîne snipes et kills jusqu'au top 1 à 16 kills ; il se compare à Peterbot."
     },
     {
       "filename": "clip_005_02-00-23_score82_v6_funny.mp4",
@@ -2293,9 +2335,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1M3AEMnmFZtkdKqYEL8gJBw5I321ZKj0O/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1tYUsulTHcDQr_dQ7oWZQ20K_NCT_c4H0&export=download&confirm=t",
       "size_mb": 103.8,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_4",
+      "arc_position": 2,
+      "arc_label": "HAVOK EN DUO RELOAD : DE LA CURSE AU PODIUM",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -2373,7 +2415,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 23,
+      "note_jour_raison": "top 1 d'iDrop puis curse de WaZz, chat en L",
+      "redacteur_description": "iDrop prend un top 1, puis WaZz annonce déjà Tjino et Pablo premiers : ils meurent dans la seconde et le chat écrit L WAZZ."
     },
     {
       "filename": "clip_007_01-17-46_score82_v6_drama.mp4",
@@ -2537,7 +2582,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "débat vie privée de 9 minutes, hors Fortnite",
+      "redacteur_description": "Léo explique en jouant qu'il préfère que sa femme ne travaille pas avec des hommes ; le chat se divise entre possessif et il a raison."
     },
     {
       "filename": "clip_006_01-37-21_score81_v6_talk.mp4",
@@ -2721,7 +2769,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "discussion avenir de HavoK, 7 minutes de talk",
+      "redacteur_description": "WaZz demande au chat comment il réagirait si HavoK fermait, rassure sur des contrats de deux ans et parle d'esprit familial."
     },
     {
       "filename": "clip_008_01-46-26_score80_v6_funny.mp4",
@@ -2877,7 +2928,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "gag de la régie en espagnol, 6 minutes",
+      "redacteur_description": "WaZz comprend que la copine de Polo, hispanophone, tient la régie ; il tente l'espagnol et le chat écrit L Polo."
     },
     {
       "filename": "clip_005_mrsavage_score80_subs.mp4",
@@ -2989,7 +3043,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 22,
+      "note_jour_raison": "Victory Royale face à Pollo, chat en W",
+      "redacteur_description": "MrSavage et ses mates nettoient les derniers ennemis en hauteur face à l'équipe de Pollo et la Victory Royale s'affiche."
     },
     {
       "filename": "clip_002_stizo__score80.mp4",
@@ -3101,7 +3158,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 46,
+      "note_jour_raison": "top 1 et passage Unreal de Stizo, streamer gardé",
+      "redacteur_description": "Stizo prend un top 1 en classé, crie vamos et l'écran passe de Champion III à Unreal."
     },
     {
       "filename": "clip_003_snayzy_score80.mp4",
@@ -3169,9 +3229,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1a8Q4l5NruynJDGAXzVxex5M7vi1QjcYL/view",
       "chat_clip_url": "",
       "size_mb": 56.9,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_1",
+      "arc_position": 1,
+      "arc_label": "RAX & CHAP ENCHAINENT LES TOP 1 EN DUO RELOAD",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -3212,7 +3272,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 79,
+      "note_jour_raison": "5e top 1 de Rax-Chap, Snayzy très gardé, 58 vues",
+      "redacteur_description": "Snayzy caste Rax et Chap qui signent leur cinquième top 1 en six games et passent à 411 points ; le chat réclame M8 Chap."
     },
     {
       "filename": "clip_004_buzzftn_score80.mp4",
@@ -3324,7 +3387,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 26,
+      "note_jour_raison": "même top 1 côté clip, surtout du classement",
+      "redacteur_description": "Juste après la victoire de Buzz et Floki, le chat spamme W et Buzz parcourt le classement en comparant ses points à Momsy."
     },
     {
       "filename": "clip_007_02-33-55_score80_v6_funny_subs.mp4",
@@ -3451,7 +3517,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "mème de chat dans le lobby, contexte obscur",
+      "redacteur_description": "Dans le lobby, MrSavage lit les réponses sous ses tweets et jure n'avoir jamais dit la phrase qu'on lui prête ; le chat écrit CAP."
     },
     {
       "filename": "clip_006_00-41-52_score80_v6_funny_subs.mp4",
@@ -3520,9 +3589,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1x222Gdc3RmGz9TV3kylmty0CEqbGkgDL/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1LK_qjLNxB3O8obg8V4JZSmoWBcpLSyf2&export=download&confirm=t",
       "size_mb": 171.5,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_3",
+      "arc_position": 3,
+      "arc_label": "LA CASH CUP RELOAD DE MRSAVAGE",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -3603,7 +3672,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "laser puis erreur, long, en anglais",
+      "redacteur_description": "MrSavage fait un gros laser, traite ses adversaires de nuls, puis saute dans une box piégée et meurt en ayant oublié son arme."
     },
     {
       "filename": "clip_008_00-02-01_score79_v6_funny_subs.mp4",
@@ -3734,7 +3806,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "même bug du bus que le clip court, plus long",
+      "redacteur_description": "MrSavage arrive en retard dans la cup et montre l'enregistrement du bug : coincé, il reste accroché au bus ; le chat rit."
     },
     {
       "filename": "clip_009_01-36-12_score79_v6_drama_subs.mp4",
@@ -3803,9 +3878,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1O9NL4iBOv1d9-fOzeUEKw1BSBhIDQcpa/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1__cA3gOZZZOeMb-gZC0_zGforgvslM1_&export=download&confirm=t",
       "size_mb": 75.9,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_3",
+      "arc_position": 4,
+      "arc_label": "LA CASH CUP RELOAD DE MRSAVAGE",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -3878,7 +3953,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "mort sur crashpad, version longue avec explication",
+      "redacteur_description": "MrSavage meurt dans la zone parce que son crashpad ne se déclenche pas, s'énerve puis explique qu'il lui manquait 1 PV."
     },
     {
       "filename": "clip_010_00-37-15_score77_v6_talk.mp4",
@@ -4029,7 +4107,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "discussion buyout et objectifs, talk",
+      "redacteur_description": "En vocal pendant une partie, Léo parle du buyout de Tylio et Nocif affirme qu'il ne gagnera pas de FNCS avec Poda et Lovero."
     },
     {
       "filename": "clip_010_00-04-19_score77_v6_funny_subs.mp4",
@@ -4098,9 +4179,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1sRVMlmTlVRDuDNpu1Kzsq-au-jPYyx6L/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1JyNutva7pFIwmNtLbGas3IMeYzz7jq9V&export=download&confirm=t",
       "size_mb": 158.6,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_3",
+      "arc_position": 1,
+      "arc_label": "LA CASH CUP RELOAD DE MRSAVAGE",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -4193,7 +4274,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "frags puis mort bête, MrSavage rarement gardé",
+      "redacteur_description": "MrSavage enchaîne les kills au sniper dans un lobby faible, puis un ennemi caché laisse son mate réapparaître et les élimine."
     },
     {
       "filename": "clip_009_00-33-47_score76_v6_talk.mp4",
@@ -4350,7 +4434,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 5,
+      "note_jour_raison": "projet de tapis de souris, talk produit",
+      "redacteur_description": "WaZz évoque un tapis de souris conçu avec un joueur HavoK ; le chat vote et Pixie meurt en game au même moment."
     },
     {
       "filename": "clip_014_00-44-10_score76_v6_funny.mp4",
@@ -4419,9 +4506,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1Dp3P-CUEuFHG80lC6IfTLRfPrOvBQEob/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1P1arBjnQVhrf47mNICxBMyI0QWowftkw&export=download&confirm=t",
       "size_mb": 165.6,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_2",
+      "arc_position": 2,
+      "arc_label": "LA DUO CASH CUP RELOAD DE BUZZ & FLOKI",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -4502,7 +4589,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 19,
+      "note_jour_raison": "même fail crashpad que le clip court, 4 minutes",
+      "redacteur_description": "Floki meurt au spawn, le duo s'engueule, puis Buzz rate son crashpad et finit hors zone sous les moqueries du chat."
     },
     {
       "filename": "clip_016_01-27-48_score75_v6_drama.mp4",
@@ -4571,9 +4661,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1Ok2FUuJ3efjXhk3Dci9gqz0Btzur9qzw/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1Nowhxcx0ipBN1h5iPK0vi20p8AB-SRPZ&export=download&confirm=t",
       "size_mb": 227.9,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_2",
+      "arc_position": 4,
+      "arc_label": "LA DUO CASH CUP RELOAD DE BUZZ & FLOKI",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -4666,7 +4756,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "dispute longue après une mort, drama peu gardé",
+      "redacteur_description": "Buzz et Floki poussent hors zone et meurent ; Buzz hurle puis les deux se renvoient la faute pendant deux minutes."
     },
     {
       "filename": "clip_001_mrsavage_score75_fan.mp4",
@@ -4795,7 +4888,10 @@
       "teaser_offset_sec": null,
       "seq_long_mode": "",
       "seq_span_sec": null,
-      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1hZvA8EYQ0pXRAqpaG-G6ghqR5hesd6j0"
+      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1hZvA8EYQ0pXRAqpaG-G6ghqR5hesd6j0",
+      "note_jour": 3,
+      "note_jour_raison": "TikTok fan, MrSavage écoute Clix parler de lui",
+      "redacteur_description": "Devant le classement, MrSavage écoute Clix dire qu'il peut faire une grosse année 2027 s'il reste sérieux."
     },
     {
       "filename": "clip_002_mrsavage_score75_fan.mp4",
@@ -4912,7 +5008,10 @@
       "teaser_offset_sec": null,
       "seq_long_mode": "",
       "seq_span_sec": null,
-      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1TuSdyzsZ27d_ROpTSLYbuGNhaiEo68dL"
+      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1TuSdyzsZ27d_ROpTSLYbuGNhaiEo68dL",
+      "note_jour": 4,
+      "note_jour_raison": "TikTok fan d'un fight du 6 décembre",
+      "redacteur_description": "Extrait posté par un fan : MrSavage, Vampi et Calle tiennent un fight en builds en finale de cup."
     },
     {
       "filename": "clip_010_01-29-43_score74_v6_funny.mp4",
@@ -5076,7 +5175,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "récap Twitch de 7 minutes pendant le cast",
+      "redacteur_description": "WaZz ouvre sa rétrospective Twitch, découvre son plus grand fan et follow des viewers en les traitant de détraqués."
     },
     {
       "filename": "clip_012_00-43-47_score74_v6_funny.mp4",
@@ -5199,7 +5301,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "vanne sur les maths de Nocif, peu visuel",
+      "redacteur_description": "Dans le lobby, Nocif s'embrouille dans ses calculs et conclut qu'avec 900 cups à 1000 euros il serait millionnaire ; Léo l'arrête."
     },
     {
       "filename": "clip_019_00-26-48_score74_v6_funny.mp4",
@@ -5317,7 +5422,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "sondage vulgaire dans le lobby, peu d'image",
+      "redacteur_description": "Buzz demande au chat qui gagnerait une bagarre entre ses viewers et ceux de Floki ; le chat spamme RATATA."
     },
     {
       "filename": "clip_020_01-42-19_score74_v6_hype.mp4",
@@ -5386,9 +5494,9 @@
       "drive_view_url": "https://drive.google.com/file/d/14QSYYGlZRuTXpWe_Bk_rTlyd0qLfXtqK/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1xhAEqqC0nMMRIyNPQRZyBWA3dYrB0Wfg&export=download&confirm=t",
       "size_mb": 154.0,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_2",
+      "arc_position": 5,
+      "arc_label": "LA DUO CASH CUP RELOAD DE BUZZ & FLOKI",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -5465,7 +5573,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 18,
+      "note_jour_raison": "Floki seul en top 3, pas de victoire",
+      "redacteur_description": "Buzz meurt en fin de partie et encourage Floki, seul, jusqu'au top 3 ; Floki dit qu'il joue comme Peterbot à côté de lui."
     },
     {
       "filename": "clip_013_00-03-44_score73_v6_talk.mp4",
@@ -5608,7 +5719,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "lecture de récaps Twitch, 7 minutes de talk",
+      "redacteur_description": "Léo fait défiler les rétrospectives Twitch de ses viewers, se découvre premier presque partout et calcule ses heures de stream."
     },
     {
       "filename": "clip_014_03-26-11_score73_v6_drama.mp4",
@@ -5748,7 +5862,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 17,
+      "note_jour_raison": "cash raté à un cheveu, mais surtout de l'attente",
+      "redacteur_description": "Seyyto et Tylio jouent la sécurité en fin de cup ; Léo attend une nouvelle game qui ne se lance pas et voit le top 3 s'envoler."
     },
     {
       "filename": "clip_011_01-43-25_score72_v6_hype.mp4",
@@ -5817,9 +5934,9 @@
       "drive_view_url": "https://drive.google.com/file/d/18C0DX0MJXStwpvvF2x1H6uw2kAPvz3bL/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1xGHRPSO4YDpwys6Yw0WjNjZ7OlYmAt8u&export=download&confirm=t",
       "size_mb": 124.3,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_4",
+      "arc_position": 1,
+      "arc_label": "HAVOK EN DUO RELOAD : DE LA CURSE AU PODIUM",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -5921,7 +6038,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 15,
+      "note_jour_raison": "échanges de kills Wox-Zarbe, récit éclaté",
+      "redacteur_description": "Wox élimine Zarbe, puis Zarbe et Wolvax tuent Pixie et Wox ; Pixie et Swizzy se vengent et reprennent la hauteur."
     },
     {
       "filename": "clip_015_01-06-17_score72_v6_talk.mp4",
@@ -6073,7 +6193,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "spéculation sur les contrats M8, talk",
+      "redacteur_description": "En jouant, Léo commente la signature de Pollo et Skyscroll pour deux ans chez M8 et se demande combien ça coûte."
     },
     {
       "filename": "clip_016_03-32-01_score72_v6_funny.mp4",
@@ -6191,7 +6314,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "blague graveleuse, rien à monter",
+      "redacteur_description": "En pleine partie, Léo explique qu'il se remet en place parce que ça lui fait mal ; le chat le trouve bizarre."
     },
     {
       "filename": "clip_013_00-16-00_score72_v6_hype_subs.mp4",
@@ -6260,9 +6386,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1XaTv14J4d9GfRu33UbnymO4WyZL73VUq/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1qfTpJzZml-yEAGwGGR-oHeax_B6fUnLP&export=download&confirm=t",
       "size_mb": 222.5,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_3",
+      "arc_position": 2,
+      "arc_label": "LA CASH CUP RELOAD DE MRSAVAGE",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -6359,7 +6485,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "4 kills en 20 secondes mais 5 minutes, anglais",
+      "redacteur_description": "MrSavage prend quatre kills en vingt secondes, puis meurt sur un grappin raté quand on casse son sol."
     },
     {
       "filename": "clip_015_00-12-11_score71_v6_talk.mp4",
@@ -6496,7 +6625,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 4,
+      "note_jour_raison": "lancement de cast devant l'écran d'attente, talk",
+      "redacteur_description": "WaZz lance le cast de la Duo Reload Cash Cup, annonce le retour de Pixie et Swizzy et plaisante sur un rachat d'iDrop."
     },
     {
       "filename": "clip_017_02-05-41_score71_v6_talk.mp4",
@@ -6644,7 +6776,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "débat sur 500k et l'investissement, talk",
+      "redacteur_description": "Léo débat avec le chat de la LAN la plus prestigieuse et de ce qu'on peut faire avec 500 000 dollars de gains."
     },
     {
       "filename": "clip_018_03-52-18_score71_v6_funny.mp4",
@@ -6775,7 +6910,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "achat d'un pass sur un autre jeu, hors Fortnite",
+      "redacteur_description": "Face caméra puis devant une page de paiement, Léo galère à acheter un pass à 20 euros, guidé en vocal par Izzi et Akiira."
     },
     {
       "filename": "clip_022_00-04-57_score71_v6_funny.mp4",
@@ -6911,7 +7049,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "récap Twitch sur écran fixe, long, peu visuel",
+      "redacteur_description": "Buzz ouvre sa rétrospective Twitch 2026, se trouve radin avec 8 subs offerts et promet 50 balles à son plus gros viewer."
     },
     {
       "filename": "clip_010_kurama_203_score70.mp4",
@@ -7023,7 +7164,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 28,
+      "note_jour_raison": "cri de rage de Kurama, le chat sursaute",
+      "redacteur_description": "Kurama se fait éliminer en Reload et hurle ; le chat écrit qu'il a sursauté et rigole."
     },
     {
       "filename": "clip_013_snayzy_score70.mp4",
@@ -7091,9 +7235,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1wjBugI43YVQiqWq2EJczD8Sz-lOHkL75/view",
       "chat_clip_url": "",
       "size_mb": 36.2,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_1",
+      "arc_position": 3,
+      "arc_label": "RAX & CHAP ENCHAINENT LES TOP 1 EN DUO RELOAD",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -7134,7 +7278,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 49,
+      "note_jour_raison": "1v2 de Rax casté par Snayzy, chat en feu",
+      "redacteur_description": "Rax gagne un 1v2 en Duo Cash Cup Reload ; le chat explose puis reprend Snayzy sur une phrase maladroite."
     },
     {
       "filename": "clip_007_buzzftn_score70.mp4",
@@ -7245,7 +7392,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 31,
+      "note_jour_raison": "fail crashpad court, chat hilare, version clip du moment",
+      "redacteur_description": "En pleine cup Reload, Buzz pose un crashpad qui l'envoie hors zone puis dans une box ; il meurt et le chat se moque en rafale."
     },
     {
       "filename": "clip_011_k1ng_score70_subs.mp4",
@@ -7357,7 +7507,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 40,
+      "note_jour_raison": "Victory Royale de K1ng, streamer gardé, 97 vues",
+      "redacteur_description": "K1ng enchaîne les kills en Duo Reload avec son mate et termine sur l'écran Victory Royale."
     },
     {
       "filename": "clip_009_asianjeff_score70_subs.mp4",
@@ -7469,7 +7622,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "kill sur Khanada et Muzz mais streamer jamais gardé",
+      "redacteur_description": "AsianJeff et Skater éliminent Khanada et Muzz une deuxième fois sur un double edit suivi d'un kill par le haut ; Jeff exulte."
     },
     {
       "filename": "clip_008_artskill_score70.mp4",
@@ -7580,7 +7736,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 25,
+      "note_jour_raison": "top 1 en endgame, vr, mais streamer peu gardé",
+      "redacteur_description": "Artskill gère une fin de zone en 2v2v1, élimine le dernier adversaire et décroche le top 1 ; le chat écrit GG."
     },
     {
       "filename": "clip_012_mrsavage_score70_subs.mp4",
@@ -7691,7 +7850,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 27,
+      "note_jour_raison": "bug du bus, 113 vues, court et visuel",
+      "redacteur_description": "MrSavage montre l'enregistrement d'un bug : bloqué dans l'eau, il se retrouve accroché au bus de combat sans pouvoir sauter."
     },
     {
       "filename": "clip_006_snayzy_score70.mp4",
@@ -7759,9 +7921,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1p6z2NE9EP_-ojLh7cnjO0YSKh4SUSn3U/view",
       "chat_clip_url": "",
       "size_mb": 33.0,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_1",
+      "arc_position": 2,
+      "arc_label": "RAX & CHAP ENCHAINENT LES TOP 1 EN DUO RELOAD",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -7802,7 +7964,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 67,
+      "note_jour_raison": "4e top 1 de Rax-Chap casté par Snayzy",
+      "redacteur_description": "Rax et Chap enchaînent un nouveau top 1 et montent à 331 points, premiers de la Duo Cash Cup Reload ; le chat spamme GG."
     },
     {
       "filename": "clip_019_01-22-40_score70_v6_drama.mp4",
@@ -7925,7 +8090,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "récit d'une embrouille de la veille, raconté",
+      "redacteur_description": "Léo raconte que Nocif a arrêté la cup de la veille en croyant qu'il trollait en anglais, juste après un top 1 à 45 kills."
     },
     {
       "filename": "clip_021_02-59-53_score70_v6_funny.mp4",
@@ -8056,7 +8224,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "petite panique sur un message d'IA, anecdotique",
+      "redacteur_description": "En pleine game, Léo lit un message de son IA sur sa chaîne YouTube et se persuade qu'elle l'a piraté."
     },
     {
       "filename": "clip_022_03-04-19_score70_v6_funny.mp4",
@@ -8174,7 +8345,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "anecdote Akiira racontée, pas d'image forte",
+      "redacteur_description": "Léo rapporte l'excuse d'Akiira pour ne pas jouer la cup : il aurait trop d'argent et laisserait le cash aux autres."
     },
     {
       "filename": "clip_016_01-00-06_score70_v6_talk_subs.mp4",
@@ -8310,7 +8484,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "coup de gueule format, talk",
+      "redacteur_description": "Après une mort contre un joueur caché dans un buisson, MrSavage juge le format Reload ennuyeux."
     },
     {
       "filename": "clip_024_00-24-31_score70_v6_funny.mp4",
@@ -8428,7 +8605,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "blague TTS dans le lobby, vulgaire, peu montable",
+      "redacteur_description": "Pendant la pause de Buzz, un message vocal très solennel l'interroge sur les sous-vêtements de sa mère ; il joue le jeu à son retour."
     },
     {
       "filename": "clip_021_alibaba_rcm_score60.mp4",
@@ -8540,7 +8720,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 20,
+      "note_jour_raison": "petit streamer parfois gardé, cri face cam, 8 vues",
+      "redacteur_description": "Après un box fight, l'adversaire d'Alibaba meurt de dégâts de chute. Alibaba hurle « what a loser » face caméra."
     },
     {
       "filename": "clip_014_wazz_score60.mp4",
@@ -8651,7 +8834,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "contrats de deux ans HavoK, talk malgré 331 vues",
+      "redacteur_description": "Pendant la POV de Wox, WaZz rassure le chat sur l'avenir de HavoK ; le chat spamme l'emote de leak."
     },
     {
       "filename": "clip_016_snayzy_score60.mp4",
@@ -8763,7 +8949,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 63,
+      "note_jour_raison": "top 1 d'Akiira et Focus à 1 HP, Snayzy vr",
+      "redacteur_description": "Akiira et Focus gagnent un dernier fight serré à 1 HP et la Victory Royale s'affiche ; Snayzy enchaîne sur une autre POV."
     },
     {
       "filename": "clip_020_talmo_score60.mp4",
@@ -8874,7 +9063,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "râle contre l'annonce de tempête, sans transcription",
+      "redacteur_description": "Talmo s'énerve contre la voix qui annonce la tempête et lui demande de se calmer en jouant."
     },
     {
       "filename": "clip_018_buzzftn_score60.mp4",
@@ -8986,7 +9178,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "doublon court de l'embrouille, lobby fixe",
+      "redacteur_description": "Dans le lobby de la cup, Buzz reproche à Floki de ne jamais rester collé ; le chat donne raison à Floki."
     },
     {
       "filename": "clip_019_khanada__score60_subs.mp4",
@@ -9098,7 +9293,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "mort surprise sans vrai pic",
+      "redacteur_description": "Khanada se fait surprendre par des adversaires qui ouvrent sa porte et se demande comment ils ont fait."
     },
     {
       "filename": "clip_015_vadeal_score60_subs.mp4",
@@ -9210,7 +9408,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 21,
+      "note_jour_raison": "tir propre de Vadeal, 68 vues, court",
+      "redacteur_description": "Vadeal élimine un adversaire d'une visée nette ; son duo crie que c'est insane et le chat écrit goat."
     },
     {
       "filename": "clip_017_talmo_score60.mp4",
@@ -9322,7 +9523,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 18,
+      "note_jour_raison": "gag du hamburger, Talmo peu gardé",
+      "redacteur_description": "En vue première personne, Talmo vise ce qu'il prend pour une tête et réalise que c'est un hamburger flottant ; il éclate de rire."
     },
     {
       "filename": "clip_023_artskill_score60.mp4",
@@ -9434,7 +9638,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "fight de nuit peu lisible, pas de pic",
+      "redacteur_description": "Artskill perd de vue un adversaire, le retrouve et l'élimine, puis annonce viser le top 1 ; image très sombre."
     },
     {
       "filename": "clip_022_aussieantics_score60_subs.mp4",
@@ -9545,7 +9752,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "kill malin en pub, anglais, enjeu faible",
+      "redacteur_description": "Campé près d'un coffre-fort, AussieAntics tire au pompe dans une bulle et élimine le campeur en le chambrant."
     },
     {
       "filename": "clip_025_leothecrack_score60.mp4",
@@ -9657,7 +9867,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 20,
+      "note_jour_raison": "réaction aux 65 kills, sujet déjà traité hier",
+      "redacteur_description": "Léo voit une game à 130 points et les 65 kills du trio de Poda ; il répète qu'il est choqué et le chat s'emballe sur Tylio."
     },
     {
       "filename": "clip_026_stizo__score60.mp4",
@@ -9768,7 +9981,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 33,
+      "note_jour_raison": "top 1 à 62 kills casté, mais cup d'avant-hier",
+      "redacteur_description": "Stizo caste le trio de Tylio qui gagne un 2v3 et finit la game en top 1 à 62 kills ; le chat spamme W."
     },
     {
       "filename": "clip_024_asianjeff_score60_subs.mp4",
@@ -9880,7 +10096,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "mort en endgame, streamer à zéro garde",
+      "redacteur_description": "AsianJeff meurt en fin de partie et crie de dépit en constatant un nouveau top 3."
     },
     {
       "filename": "clip_027_wazz_score60.mp4",
@@ -9991,7 +10210,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "cast mêlé d'une discussion cuisine, flou",
+      "redacteur_description": "WaZz suit iDrop en fin de partie tout en répondant au chat sur son plat préféré."
     },
     {
       "filename": "clip_031_alibaba_rcm_score60.mp4",
@@ -10102,7 +10324,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "rage face cam sur un bug, peu de jeu",
+      "redacteur_description": "Alibaba perd un fight en builds puis hurle face caméra devant une fenêtre de bureau : le bug lui arrive pour la deuxième fois."
     },
     {
       "filename": "clip_028_snayzy_score60.mp4",
@@ -10170,9 +10395,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1WdeBy6L4thPMCLkUi89tU2vt7Ei9brii/view",
       "chat_clip_url": "",
       "size_mb": 32.4,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_1",
+      "arc_position": 4,
+      "arc_label": "RAX & CHAP ENCHAINENT LES TOP 1 EN DUO RELOAD",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -10213,7 +10438,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 61,
+      "note_jour_raison": "top 1 Rax-Chap avec bannière Victory Royale visible",
+      "redacteur_description": "Snayzy caste un top 1 de Rax et Chap : bannière Victory Royale à l'écran puis 274 points au compteur."
     },
     {
       "filename": "clip_029_alibaba_rcm_score60.mp4",
@@ -10325,7 +10553,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "box fight créatif propre mais anonyme, 1 vue",
+      "redacteur_description": "Alibaba enchaîne les edits en box fight créatif et élimine son adversaire en annonçant qu'il va l'écraser."
     },
     {
       "filename": "clip_030_alibaba_rcm_score60.mp4",
@@ -10436,7 +10667,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "crise après freeze, écran noir une partie du clip",
+      "redacteur_description": "Alibaba élimine des ennemis puis l'image se fige et l'écran passe au noir ; il s'agite devant sa cam et le chat rit."
     },
     {
       "filename": "clip_036_leothecrack_score60.mp4",
@@ -10548,7 +10782,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 30,
+      "note_jour_raison": "1v2 gagné par Nocif, chat en W, cup de la veille",
+      "redacteur_description": "En Cash Cup Trio, Nocif gagne le 1v2 final avec Léo pendant que leur troisième coupe son casque ; le chat spamme W."
     },
     {
       "filename": "clip_033_asianjeff_score60_subs.mp4",
@@ -10659,7 +10896,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "kill sur Khanada, chambrage, streamer jamais gardé",
+      "redacteur_description": "Poursuivi dans la zone, AsianJeff survit, élimine Khanada et le chambre ; le chat écrit Aura."
     },
     {
       "filename": "clip_034_asianjeff_score60_subs.mp4",
@@ -10771,7 +11011,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "fight confus, transcription en boucle",
+      "redacteur_description": "AsianJeff et son duo enchaînent un fight sur des rampes dans la zone ; le chat demande de clipper."
     },
     {
       "filename": "clip_032_aussieantics_score60_subs.mp4",
@@ -10882,7 +11125,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 21,
+      "note_jour_raison": "victoire en mode Infinite, chat en W, hors compétition",
+      "redacteur_description": "En vue première personne, AussieAntics élimine le dernier joueur et l'écran Infinite Royale s'affiche ; le chat spamme W."
     },
     {
       "filename": "clip_035_asianjeff_score60_subs.mp4",
@@ -10994,7 +11240,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "mort et rage brève, rien à monter",
+      "redacteur_description": "AsianJeff rate un tir décisif, meurt et annonce qu'il coupe son stream."
     },
     {
       "filename": "clip_064_snayzy_score60.mp4",
@@ -11063,9 +11312,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1wPkyHABAp7Js-ggkG2iEs43pRuCGKFxx/view",
       "chat_clip_url": "",
       "size_mb": 71.2,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-09_1",
+      "arc_position": 5,
+      "arc_label": "RAX & CHAP ENCHAINENT LES TOP 1 EN DUO RELOAD",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -11106,7 +11355,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 39,
+      "note_jour_raison": "Rax reprend la hauteur en 2v1, 547 points",
+      "redacteur_description": "Rax reprend le high en 2v1 et le duo monte à 547 points ; Snayzy bascule sur Vanyak, qui perd son 1v2."
     },
     {
       "filename": "clip_065_snayzy_score60.mp4",
@@ -11217,7 +11469,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 37,
+      "note_jour_raison": "snipe de Vanyak, chat retourné contre un viewer",
+      "redacteur_description": "Vanyak place un tir de sniper de très loin juste après qu'un viewer l'a dit rouillé ; le chat se moque du viewer."
     },
     {
       "filename": "clip_037_wazz_score50.mp4",
@@ -11329,7 +11584,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 36,
+      "note_jour_raison": "top 1 HavoK casté par WaZz, pic net",
+      "redacteur_description": "WaZz caste Tjino et Pablo, s'extasie sur les edits de Tjino et le duo prend le top 1 ; le chat spamme W."
     },
     {
       "filename": "clip_038_stizo__score50.mp4",
@@ -11441,7 +11699,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 38,
+      "note_jour_raison": "Stizo nettoie une équipe, 121 vues",
+      "redacteur_description": "Stizo saute sur une équipe en bord de ville et la nettoie en box fight."
     },
     {
       "filename": "clip_039_mrsavage_score50_subs.mp4",
@@ -11554,7 +11815,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "même mort crashpad en court, rage sobre",
+      "redacteur_description": "MrSavage meurt dans la tempête sur un crashpad qui ne le propulse pas et lâche no fucking way."
     },
     {
       "filename": "clip_043_talmo_score50.mp4",
@@ -11666,7 +11930,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "célébration face cam sur un kill banal",
+      "redacteur_description": "Talmo prend un kill en vue première personne et célèbre face caméra en parlant de phénomène."
     },
     {
       "filename": "clip_045_alibaba_rcm_score50.mp4",
@@ -11779,7 +12046,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "kill banal en créatif, chat hors sujet",
+      "redacteur_description": "Alibaba surprend un joueur en build fight et l'élimine ; le chat parle d'autre chose."
     },
     {
       "filename": "clip_048_kurama_203_score50.mp4",
@@ -11891,7 +12161,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 29,
+      "note_jour_raison": "1v2 gagné par Kurama, chat admiratif mais discret",
+      "redacteur_description": "Kurama gagne un 1v2 dans une ville face à l'équipe de Vanyak ; le chat salue la perf."
     },
     {
       "filename": "clip_047_artskill_score50.mp4",
@@ -12003,7 +12276,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "enchaînement de kills sans enjeu, 1 vue",
+      "redacteur_description": "Artskill enchaîne les combats en duo dans une ville ensoleillée et prend plusieurs éliminations en chambrant son mate."
     },
     {
       "filename": "clip_040_rezonfn_score50_subs.mp4",
@@ -12116,7 +12392,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "la mère de Rezon en plein tournoi, en allemand",
+      "redacteur_description": "Juste après une game gagnée, la mère de Rezon lui apporte à manger ; il la remercie et le chat écrit W mom."
     },
     {
       "filename": "clip_041_vadeal_score50_subs.mp4",
@@ -12229,7 +12508,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "fin de game gagnée avec Rezon, micro coupé",
+      "redacteur_description": "Vadeal et Rezon nettoient deux solos en fin de partie de Reload Cup et prennent la victoire ; le chat signale son micro coupé."
     },
     {
       "filename": "clip_042_risezd_score50_subs.mp4",
@@ -12342,7 +12624,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 1,
+      "note_jour_raison": "anecdote Drake en anglais, talk",
+      "redacteur_description": "En s'entraînant au piece control, Risezd raconte une conversation entre Drake et Fran sur Dallas."
     },
     {
       "filename": "clip_049_momsyfnv2_score50.mp4",
@@ -12454,7 +12739,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "survie brève de Momsy, streamer jamais gardé",
+      "redacteur_description": "Momsy survit de justesse à un fight dans les builds en appelant son mate ; clip de 17 secondes."
     },
     {
       "filename": "clip_044_khanada__score50_subs.mp4",
@@ -12566,7 +12854,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "explication de roster en anglais, talk",
+      "redacteur_description": "Khanada explique pourquoi il prend Scare dans son trio plutôt que Jayse, en jouant en créatif."
     },
     {
       "filename": "clip_046_aussieantics_score50_subs.mp4",
@@ -12678,7 +12969,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "débat parlé sur les titres FNCS, talk",
+      "redacteur_description": "AussieAntics discute avec le chat des joueurs capables de battre le record de titres FNCS pendant une partie en fond."
     },
     {
       "filename": "clip_050_revenja_score50.mp4",
@@ -12790,7 +13084,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "anecdote d'amende de métro, talk",
+      "redacteur_description": "En jouant en créatif, Revenja raconte qu'il a pris 70 euros d'amende dans le métro pour un ticket non validé."
     },
     {
       "filename": "clip_051_artskill_score50.mp4",
@@ -12902,7 +13199,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "clash parlé en courant, drama rarement gardé",
+      "redacteur_description": "En courant sur la map, Artskill s'en prend aux joueurs de cup inconnus qui y croient depuis dix ans sans rien gagner."
     },
     {
       "filename": "clip_052_kurama_203_score50.mp4",
@@ -13014,7 +13314,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "mort incomprise, pas de transcription, 2 vues",
+      "redacteur_description": "Kurama prend 200 de dégâts d'un coup et meurt, puis regarde le classement sans comprendre."
     },
     {
       "filename": "clip_058_artskill_score50.mp4",
@@ -13126,7 +13429,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "auto-célébration après kills, peu d'action",
+      "redacteur_description": "Artskill élimine plusieurs adversaires puis répète qu'il est extrêmement bouillant en traversant la map."
     },
     {
       "filename": "clip_059_revenja_score50.mp4",
@@ -13238,7 +13544,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "kill sur Minori en cast, 15 secondes",
+      "redacteur_description": "Revenja caste une cup : le joueur suivi élimine Minori et le chat écrit Minori au lobby."
     },
     {
       "filename": "clip_060_revenja_score50.mp4",
@@ -13351,7 +13660,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "mort absurde en cast, chat hilare, sans son utile",
+      "redacteur_description": "En cast, Revenja voit un joueur mourir dans la zone avec six splash dans l'inventaire ; le chat rit et parle d'un bug de molette."
     },
     {
       "filename": "clip_053_k1ng_score50_subs.mp4",
@@ -13462,7 +13774,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 17,
+      "note_jour_raison": "fin perdue par K1ng, 77 vues, pas de victoire",
+      "redacteur_description": "En Reload, le duo de K1ng tombe dans le fight final en builds et la victoire leur échappe."
     },
     {
       "filename": "clip_054_rezonfn_score50_subs.mp4",
@@ -13574,7 +13889,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "dispute en allemand dans le lobby, obscur",
+      "redacteur_description": "Dans le lobby, Rezon et Sophia se disputent en vocal sur un vieux message privé."
     },
     {
       "filename": "clip_055_rezonfn_score50_subs.mp4",
@@ -13686,7 +14004,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "suite de la dispute, 92 vues mais hors sujet",
+      "redacteur_description": "Rezon fouille ses messages à l'écran et accuse Sophia de lui avoir écrit qu'elle était la plus belle ; elle nie."
     },
     {
       "filename": "clip_056_vadeal_score50_subs.mp4",
@@ -13799,7 +14120,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "monologue énervé en allemand sur une replay",
+      "redacteur_description": "Vadeal revoit son fight contre des joueurs qu'il accuse de tricher et exige le respect de son chat."
     },
     {
       "filename": "clip_057_aussieantics_score50_subs.mp4",
@@ -13911,7 +14235,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 1,
+      "note_jour_raison": "talk théorique en anglais, rien à l'écran",
+      "redacteur_description": "AussieAntics compose son trio idéal et explique que tout se joue sur la chimie entre joueurs."
     },
     {
       "filename": "clip_061_revenja_score50.mp4",
@@ -14024,7 +14351,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "avis sur Rax en parlant, talk",
+      "redacteur_description": "En jouant, Revenja estime que Rax n'est pas surcoté : début d'année moyen, seconde partie solide."
     },
     {
       "filename": "clip_062_revenja_score50.mp4",
@@ -14136,7 +14466,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "histoire d'agent racontée, drama parlé",
+      "redacteur_description": "Revenja raconte qu'une personne a tenté de démarcher ses joueurs asiatiques en se présentant comme agent."
     },
     {
       "filename": "clip_066_snayzy_score50.mp4",
@@ -14248,7 +14581,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 35,
+      "note_jour_raison": "l'oeil de Snayzy, chat hilare, funny de cast",
+      "redacteur_description": "Snayzy annonce un joueur bien parti, qui meurt aussitôt ; le chat spamme le mème de l'oeil et lui demande de se taire."
     },
     {
       "filename": "clip_068_snayzy_score50.mp4",
@@ -14361,7 +14697,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 32,
+      "note_jour_raison": "clutch de Vanyak raté de peu, top 2",
+      "redacteur_description": "Vanyak tente le clutch en fin de partie et finit top 2 ; le chat écrit dommage et Snayzy passe au lobby."
     },
     {
       "filename": "clip_069_snayzy_score50.mp4",
@@ -14474,7 +14813,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 34,
+      "note_jour_raison": "1v2 de Sky en cast, pic modeste",
+      "redacteur_description": "Snayzy caste Sky, qui gagne un 1v2 en builds en Duo Cash Cup Reload ; le chat écrit GG."
     },
     {
       "filename": "clip_071_alibaba_rcm_score50.mp4",
@@ -14586,7 +14928,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "talk face cam, catégorie quasi jamais gardée",
+      "redacteur_description": "Face caméra, Alibaba explique que le gaming l'amuse moins qu'avant et qu'il ne tient plus deux heures de jeu."
     },
     {
       "filename": "clip_072_alibaba_rcm_score50.mp4",
@@ -14699,7 +15044,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "discussion face cam sans jeu, en anglais",
+      "redacteur_description": "Un viewer reproche à Alibaba de trop parler ; il répond face caméra qu'il stream et qu'il est censé parler."
     },
     {
       "filename": "clip_073_artskill_score50.mp4",
@@ -14811,7 +15159,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "clip de 5 secondes, inutilisable seul",
+      "redacteur_description": "Cinq secondes de build fight : Artskill réussit une action et crie Oh my god."
     },
     {
       "filename": "clip_067_asianjeff_score50_subs.mp4",
@@ -14924,7 +15275,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "situation drôle mais longue et streamer jamais gardé",
+      "redacteur_description": "À terre dans une box, AsianJeff regarde un adversaire danser sur lui sans l'achever pendant qu'il se vide de sa vie."
     },
     {
       "filename": "clip_074_artskill_score50.mp4",
@@ -15037,7 +15391,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "fight gagné en 12 secondes, cri net mais court",
+      "redacteur_description": "Artskill gagne un fight en builds, annonce 200 de dégâts et crie Oh my god."
     },
     {
       "filename": "clip_075_revenja_score50.mp4",
@@ -15149,7 +15506,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 24,
+      "note_jour_raison": "top 1 casté par Revenja, chat quasi muet",
+      "redacteur_description": "Revenja caste la fin de partie de Xzeevit en Duo Reload ; la Victory Royale s'affiche à la dernière seconde."
     },
     {
       "filename": "clip_076_revenja_score50.mp4",
@@ -15262,7 +15622,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 2,
+      "note_jour_raison": "avis Pixie et question perso, talk",
+      "redacteur_description": "Revenja juge Pixie sous-coté puis répond au chat sur sa copine en disant que son travail est sur le PC."
     },
     {
       "filename": "clip_063_rezonfn_score40_subs.mp4",
@@ -15374,7 +15737,284 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "fight de nuit en allemand, image sombre",
+      "redacteur_description": "Rezon répète Oh mein Gott pendant un fight de nuit contre un adversaire qui campe."
     }
-  ]
+  ],
+  "redacteur": {
+    "sujet_du_jour": "Le top 1 de Rax et Chap en Duo Cash Cup Reload vu par les casters (Léo, Snayzy), parce que c'est l'actu confirmée du brief et qu'elle est portée par des Victory Royale castées, ce que Silixio garde le plus.",
+    "titres": [
+      {
+        "titre": "LE NOUVEAU DUO RAX / CHAP CHOQUE LEO 🤯 BUZZ SE PREND POUR PETERBOT 🤣",
+        "accroche_1": {
+          "clip_id": "v6_cl_3297__leothecrack_1209",
+          "pourquoi": "Léo découvre le duo, doute, puis le voit finir premier : il parle d'un niveau effrayant.",
+          "existe": true,
+          "streamer": "leothecrack"
+        },
+        "accroche_2": {
+          "clip_id": "v6_cl_1768__buzzftn_1209",
+          "pourquoi": "Après son top 1 à 16 kills, Buzz demande au chat de le compter comme Peterbot.",
+          "existe": true,
+          "streamer": "buzzftn"
+        },
+        "angle": "actu"
+      },
+      {
+        "titre": "LEO : LA FIN DE RAX CHEZ M8 ? 😱 LE RETOUR DE PIXIE & SWIZZY 🥳",
+        "accroche_1": {
+          "clip_id": "v6_cl_5700__leothecrack_1209",
+          "pourquoi": "Léo dit que si le duo se qualifie en LAN, Rax sera racheté : c'est son avis, d'où la question.",
+          "existe": true,
+          "streamer": "leothecrack"
+        },
+        "accroche_2": {
+          "clip_id": "v6_cl_731__wazz_1209",
+          "pourquoi": "WaZz ouvre le cast sur le retour du duo Pixie-Swizzy, le chat s'enflamme.",
+          "existe": true,
+          "streamer": "wazz"
+        },
+        "angle": "croustillant"
+      },
+      {
+        "titre": "HAVOK SAUVÉ PAR TJINO & PABLO 🏆 AKIIRA & FOCUS GAGNENT À 1 HP 😱",
+        "accroche_1": {
+          "clip_id": "v6_cl_9618__wazz_1209",
+          "pourquoi": "Pixie-Swizzy hors cash, Tjino et Pablo font top 1 à 10 kills et montent sur le podium.",
+          "existe": true,
+          "streamer": "wazz"
+        },
+        "accroche_2": {
+          "clip_id": "co_PerfectDullHeronBabyRage-IaifM7zbT7dtE2bB__snayzy_1209",
+          "pourquoi": "Akiira et Focus remportent le dernier fight à 1 HP, Victory Royale à l'écran.",
+          "existe": true,
+          "streamer": "snayzy"
+        },
+        "angle": "performance"
+      }
+    ],
+    "a_eviter": "Ne pas refaire un titre mercato ou FNCS générique ni un énième Buzz en accroche 1 : les derniers titres saturent sur M8, Buzz et le jeton, et le titre du 08/12 ouvrait déjà sur Léo choqué.",
+    "modele": "claude-fable-5-2",
+    "genere_le": "2026-12-09T08:01:33",
+    "plan": {
+      "titre_index": 1,
+      "titre": "LE NOUVEAU DUO RAX / CHAP CHOQUE LEO 🤯 BUZZ SE PREND POUR PETERBOT 🤣",
+      "duree_cible_min": 15,
+      "ossature": [
+        {
+          "position": 1,
+          "clip_id": "v6_cl_3297__leothecrack_1209",
+          "streamer": "leothecrack",
+          "existe": true,
+          "role": "ouverture",
+          "pourquoi": "Léo pose tout seul l'histoire : qui est ce duo, son doute, puis les top 1 et la première place."
+        },
+        {
+          "position": 2,
+          "clip_id": "co_LachrymoseUglyWaterBudBlast-_iVQ7XiGUw9L94d3__snayzy_1209",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Premier top 1 casté par Snayzy, bannière Victory Royale visible, 274 points."
+        },
+        {
+          "position": 3,
+          "clip_id": "co_TrappedShortClipzCoolStoryBob-S7wwRFSHZTYcG9cX__snayzy_1209",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Le top 1 suivant : 331 points, le duo passe premier, le chat s'emballe."
+        },
+        {
+          "position": 4,
+          "clip_id": "co_PerfectDullHeronBabyRage-IaifM7zbT7dtE2bB__snayzy_1209",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "La concurrence répond : Akiira et Focus gagnent à 1 HP."
+        },
+        {
+          "position": 5,
+          "clip_id": "co_AdventurousSingleNeanderthalCopyThis-QguiNG2h1ywPFGt0__snayzy_1209",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Rax seul en 1v2 : la démonstration individuelle qui justifie le choc."
+        },
+        {
+          "position": 6,
+          "clip_id": "co_CuriousSingleOwlVoHiYo-oz5x9oy84a8L61IA__snayzy_1209",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Respiration courte : le snipe de Vanyak qui fait taire un viewer."
+        },
+        {
+          "position": 7,
+          "clip_id": "co_KitschyMildSlothPoooound-zWKOA0twVKTf82Sh__k1ng_1209",
+          "streamer": "k1ng",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Une Victory Royale d'un autre streamer dans le même mode pour varier les POV."
+        },
+        {
+          "position": 8,
+          "clip_id": "v6_cl_9618__wazz_1209",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Le camp HavoK : Pixie-Swizzy ratent, Tjino-Pablo prennent le podium."
+        },
+        {
+          "position": 9,
+          "clip_id": "v6_cl_7223__wazz_1209",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "WaZz porte la poisse à ses joueurs, rire avant la réponse."
+        },
+        {
+          "position": 10,
+          "clip_id": "co_HelpfulRudeTermiteCmonBruh-38fXPMEcinoQr7n4__snayzy_1209",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "reponse",
+          "pourquoi": "La preuve du titre : cinquième top 1 en six games, 411 points, premiers."
+        },
+        {
+          "position": 11,
+          "clip_id": "v6_cl_1768__buzzftn_1209",
+          "streamer": "buzzftn",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Bascule sur l'accroche 2 : Buzz, top 1 à 16 kills, se compare à Peterbot."
+        },
+        {
+          "position": 12,
+          "clip_id": "v6_cl_4005__buzzftn_1209",
+          "streamer": "buzzftn",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Deuxième top 1 et délire d'ego : meilleur joueur français de l'histoire."
+        },
+        {
+          "position": 13,
+          "clip_id": "co_WrongBoredBaguettePJSalt-DY1Alk303cXcVqlY__buzzftn_1209",
+          "streamer": "buzzftn",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Le retour sur terre : crashpad raté, le chat le traite de nul."
+        },
+        {
+          "position": 14,
+          "clip_id": "co_AltruisticFlaccidConsoleShadyLulu-FvjojWaxayBmrGDc__stizo_1209",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Stizo passe Unreal sur un top 1, change de décor et de voix."
+        },
+        {
+          "position": 15,
+          "clip_id": "FurryPrettyFlamingoOhMyDog-vnl9ai9dKnNs5U5F",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Stizo nettoie une équipe, action courte et lisible."
+        },
+        {
+          "position": 16,
+          "clip_id": "co_DelightfulStylishGrouseTTours-A3-Ul5sn9ZL3GlO1__mrsavage_1209",
+          "streamer": "mrsavage",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Le bug du bus de MrSavage, gag visuel de 36 secondes."
+        },
+        {
+          "position": 17,
+          "clip_id": "co_BeautifulShyKoalaResidentSleeper-WsMfYacqsFrd5Xjd__kurama203_1209",
+          "streamer": "kurama_203",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Le cri de rage de Kurama qui fait sursauter le chat."
+        },
+        {
+          "position": 18,
+          "clip_id": "v6_cl_8453__buzzftn_1209",
+          "streamer": "buzzftn",
+          "existe": true,
+          "role": "chute",
+          "pourquoi": "Buzz finit sur un top 1 et une explosion de W, à 20 points du cash : joie et frustration."
+        }
+      ],
+      "reponse_du_titre": {
+        "clip_id": "co_HelpfulRudeTermiteCmonBruh-38fXPMEcinoQr7n4__snayzy_1209",
+        "streamer": "snayzy",
+        "existe": true,
+        "minute_cible": 9.0
+      },
+      "remplissage": "Compléter avec les autres actions de Rax castées par Snayzy (retake en 2v1, kill sur Demus), le 1v2 de Sky, l'oeil de Snayzy et le top 1 HavoK casté par WaZz."
+    },
+    "miniature": {
+      "source": "fable",
+      "titre": "LE NOUVEAU DUO RAX / CHAP CHOQUE LEO 🤯 BUZZ SE PREND POUR PETERBOT 🤣",
+      "gauche": {
+        "clip_id": "v6_cl_13938__leothecrack_1209",
+        "streamer": "leothecrack",
+        "texte": "LE NOUVEAU DUO RAX / CHAP CHOQUE LEO",
+        "punchline": "IL EST EFFRAYANT !!",
+        "emoji": "🤯",
+        "expression": "stunned disbelief, eyes wide, mouth slightly open, eyebrows raised",
+        "scene": "Fortnite Reload endgame on a desert island, two players standing on a wooden high ground, Victory Royale banner visible",
+        "palette": [
+          "ice blue",
+          "white",
+          "magenta"
+        ],
+        "planche_case": 3,
+        "seconde": 34.23,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Léo de face en cam plein écran, casque sur la tête, t-shirt blanc, lit bleu derrière lui"
+      },
+      "droite": {
+        "clip_id": "co_WrongBoredBaguettePJSalt-DY1Alk303cXcVqlY__buzzftn_1209",
+        "streamer": "buzzftn",
+        "texte": "BUZZ SE PREND POUR PETERBOT",
+        "punchline": "JE SUIS PETERBOT",
+        "emoji": "🤣",
+        "expression": "cocky self-satisfied grin, chin slightly up, one eyebrow raised",
+        "scene": "Fortnite Reload desert town at sunset, a player in an all-white skin aiming a sniper rifle from a rooftop",
+        "palette": [
+          "burnt orange",
+          "deep purple",
+          "gold"
+        ],
+        "planche_case": 3,
+        "seconde": 3.64,
+        "seconde_source": "planche",
+        "ce_quon_voit": "skin blanc de Buzz en fight sur la hauteur, petite vignette cam en haut de l'écran, visage trop petit pour être lisible"
+      },
+      "element_jeu": {
+        "clip_id": "co_LachrymoseUglyWaterBudBlast-_iVQ7XiGUw9L94d3__snayzy_1209",
+        "streamer": "snayzy",
+        "planche_case": 5,
+        "seconde": 7.03,
+        "description": "bannière Victory Royale du duo Rax-Chap en fin de game"
+      },
+      "idee_creative": "Côté droit, aucun clip du jour ne montre le visage de Buzz en grand : il faut une photo de lui, posée devant son skin blanc sniper en main sur un toit du désert. Une médaille d'élimination dorée à côté de lui rappelle les 16 kills sans illustrer Peterbot.",
+      "visage_manquant": "buzz",
+      "idees_de_repli": [
+        "Gauche Snayzy (petite cam de son cast du cinquième top 1) avec le texte 5 TOP 1 SUR 6, droite inchangée.",
+        "Droite sans visage : le skin blanc de Buzz propulsé hors zone par un crashpad, texte T'ES TROP NUL repris du chat."
+      ],
+      "ambiance": "Lumière chaude de fin de journée sur le désert côté droit, froide et nette côté gauche ; émotion dominante : stupeur contre vantardise.",
+      "a_eviter": "Pas d'écran de lobby ni de classement, pas deux bouches ouvertes identiques, pas de visage de Peterbot, pas de logo M8 sur Chap.",
+      "assets_demandes": [
+        "Bannière Victory Royale (actuelle)",
+        "Médaille d'élimination (or)",
+        "Fusil de précision lourd (sniper)"
+      ]
+    }
+  }
 }
