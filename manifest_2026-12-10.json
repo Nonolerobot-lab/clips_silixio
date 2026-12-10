@@ -214,7 +214,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "talk de 5 minutes, malgré le sujet Momsy",
+      "redacteur_description": "Leo liste les trios qui peuvent choquer en 2027 et défend Momsy puis Panzer face au chat."
     },
     {
       "filename": "clip_020_02-28-00_score78_v6_talk.mp4",
@@ -337,7 +340,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "talk Solary, sujet du jour mais rien à l'écran",
+      "redacteur_description": "Leo glisse que Darkos, toujours sous le tag Solary, ne serait pas encore prévenu, puis lance le débat Minori ou Darkos."
     },
     {
       "filename": "clip_004_00-38-22_score85_v6_funny.mp4",
@@ -485,7 +491,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 34,
+      "note_jour_raison": "fausse embrouille Teny-Shark, gros pic de chat, 3 minutes",
+      "redacteur_description": "Leo invente une bagarre entre Teny et Shark et le chat s'emballe ; il assiste au 1v3 de Kaan puis avoue la blague."
     },
     {
       "filename": "clip_006_03-05-10_score84_v6_funny.mp4",
@@ -632,7 +641,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "sketch anglais drôle mais 5 min 40",
+      "redacteur_description": "Leo se dit bilingue et répond en anglais aux questions trolls du chat, qui finit par lui mettre 8 sur 10."
     },
     {
       "filename": "clip_005_00-23-30_score84_v6_talk.mp4",
@@ -759,7 +771,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "talk salaire Vanyak, spéculation assumée sans source",
+      "redacteur_description": "Leo estime, sans aucune source, que Vanyak serait tombé à environ 1500 par mois chez M8 ; le chat débat du chiffre."
     },
     {
       "filename": "clip_009_00-09-22_score83_v6_drama.mp4",
@@ -907,7 +922,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 38,
+      "note_jour_raison": "info croustillante M8-Leo, mais drama de 4 minutes",
+      "redacteur_description": "Leo lit le DM d'un membre de M8 qui lui interdit de restream Rax et les joueurs M8, puis calme le chat : ce sont des directives."
     },
     {
       "filename": "clip_012_00-21-48_score82_v6_talk.mp4",
@@ -1034,7 +1052,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "talk, anecdote Queasy sans image forte",
+      "redacteur_description": "Leo raconte avoir proposé Seyyto et Tylio à Queasy, qui a refusé avant de poster un LFT avec Finek."
     },
     {
       "filename": "clip_013_02-01-44_score82_v6_drama.mp4",
@@ -1103,9 +1124,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1OJbwaIEvmqCy6gQJG0dV4ipdoSdNLFob/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1P-v4OK3M0_LkDgsQUON8N3IhTBFzS-sy&export=download&confirm=t",
       "size_mb": 164.5,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-10_2",
+      "arc_position": 2,
+      "arc_label": "LA RUN ROB RUN MAUDITE DE LEO",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1161,7 +1182,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "engueulade vocale confuse, drama peu gardé",
+      "redacteur_description": "Astral rate le camion et le vocal s'accuse en criant, jusqu'aux accusations d'arnaque à 25 euros et aux menaces de tweet."
     },
     {
       "filename": "clip_018_02-49-37_score80_v6_talk.mp4",
@@ -1292,7 +1316,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "talk analyse du rôle d'IGL",
+      "redacteur_description": "Leo décrit la pression des IGL en finale et juge le rôle ingrat face aux fraggers."
     },
     {
       "filename": "clip_015_00-56-37_score80_v6_funny.mp4",
@@ -1361,9 +1388,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1heJk4oZ8DxDOMvd3Z1d8AYJVcS7fT8lr/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1yW63IaVeK7mDtVDARleREUJbGnUKPCvk&export=download&confirm=t",
       "size_mb": 159.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-10_2",
+      "arc_position": 1,
+      "arc_label": "LA RUN ROB RUN MAUDITE DE LEO",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1431,7 +1458,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "Rob Run hors Fortnite, 4 minutes, chat faible",
+      "redacteur_description": "Sur Rob Run, le trio de Leo perd sa clé gold face à la police ; Leo meurt sans savoir se soigner et insulte le policier en anglais."
     },
     {
       "filename": "clip_014_00-28-14_score80_v6_drama.mp4",
@@ -1549,7 +1579,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 29,
+      "note_jour_raison": "révélation Lyost-Momsy, court, mais drama parlé",
+      "redacteur_description": "Leo affirme que Lyost a écrit à son agent pour le faire bannir de Twitch s'il restreamait Momsy, sans donner ses autres griefs."
     },
     {
       "filename": "clip_021_02-44-46_score78_v6_talk.mp4",
@@ -1676,7 +1709,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk EWC Arabie contre Paris",
+      "redacteur_description": "Leo voudrait l'EWC en Arabie saoudite et critique l'organisation de l'édition parisienne."
     },
     {
       "filename": "clip_022_03-15-52_score78_v6_funny.mp4",
@@ -1745,9 +1781,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1DEjvF50mwxe4qy_ICwbllYb-or1cuGPh/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1chkpQeVX6fBpY0wEpf4yAsRemLPm4VZj&export=download&confirm=t",
       "size_mb": 94.4,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-10_2",
+      "arc_position": 3,
+      "arc_label": "LA RUN ROB RUN MAUDITE DE LEO",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1810,7 +1846,10 @@
           "views": 319,
           "caption": "« Touche à nos enfants, touche pas à notre argent » #jolavanille #faitdivers #fyp"
         }
-      ]
+      ],
+      "note_jour": 9,
+      "note_jour_raison": "récit Rob Run hors Fortnite, rien à l'écran",
+      "redacteur_description": "Le vocal raconte qu'un inconnu a poussé à l'eau leur camion plein de butin sur Rob Run ; Astral a coulé en voulant le récupérer."
     },
     {
       "filename": "clip_019_02-18-29_score78_v6_talk.mp4",
@@ -1946,7 +1985,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "talk salaire Chap et rumeur Momsy",
+      "redacteur_description": "Leo estime le salaire de Chap, doute qu'il signe chez M8 et juge Momsy trop cher pour XP42."
     },
     {
       "filename": "clip_023_00-39-18_score76_v6_hype.mp4",
@@ -2069,7 +2111,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 52,
+      "note_jour_raison": "1v3 de Kaan en Noble, cri de Leo, format court",
+      "redacteur_description": "En pleine Noble, Kaan élimine seul Setchi, Sobi et Turtle ; Leo hurle au 1v3 et annonce le scoop dans la foulée."
     },
     {
       "filename": "clip_024_02-05-17_score76_v6_hype.mp4",
@@ -2233,7 +2278,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "hype train de subs, 6 minutes sans jeu",
+      "redacteur_description": "Un train de subs démarre : Leo chambre Soso, puis deux Tier 3 font monter le train sous une pluie de W."
     },
     {
       "filename": "clip_027_00-31-15_score75_v6_funny.mp4",
@@ -2377,7 +2425,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "anecdote hors jeu, funny Leo rarement gardé",
+      "redacteur_description": "Leo raconte l'homme ivre du fast-food qui fouille sa poche : il s'attendait à un couteau, c'était un billet de 5 euros."
     },
     {
       "filename": "clip_002_wazz_score75_fan.mp4",
@@ -2494,7 +2545,10 @@
       "teaser_offset_sec": null,
       "seq_long_mode": "",
       "seq_span_sec": null,
-      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1YOmPq5Mf-P3q_cPsPhQE148UDWbSUdJA"
+      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1YOmPq5Mf-P3q_cPsPhQE148UDWbSUdJA",
+      "note_jour": 12,
+      "note_jour_raison": "tiktok_fan du 07/12, action de Swizzy déjà passée",
+      "redacteur_description": "Clip TikTok d'un fan : WaZz et le vocal s'enflamment sur un move de Swizzy qui finit à 2 HP."
     },
     {
       "filename": "clip_003_leothecrack_score75_fan.mp4",
@@ -2611,7 +2665,10 @@
       "teaser_offset_sec": null,
       "seq_long_mode": "",
       "seq_span_sec": null,
-      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=11-piHesCCOUeUEL0NMDU_s6C3-Y7lqad"
+      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=11-piHesCCOUeUEL0NMDU_s6C3-Y7lqad",
+      "note_jour": 3,
+      "note_jour_raison": "tiktok_fan Rob Run du 07/12",
+      "redacteur_description": "Clip TikTok d'un fan : Leo et son vocal foncent en van vers une banque sur Rob Run en s'excitant."
     },
     {
       "filename": "clip_001_buzzftn_score75_fan.mp4",
@@ -2728,7 +2785,10 @@
       "teaser_offset_sec": null,
       "seq_long_mode": "",
       "seq_span_sec": null,
-      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1qPq8yGRUyvhHOSGAfU4Sf4qUnzZwyijs"
+      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1qPq8yGRUyvhHOSGAfU4Sf4qUnzZwyijs",
+      "note_jour": 5,
+      "note_jour_raison": "tiktok_fan, moment du 06/12 déjà passé",
+      "redacteur_description": "Clip TikTok d'un fan : au cast, Buzz s'emballe sur un joueur à 9 kills sur 14 et sur Rax qui vaut deux fraggers."
     },
     {
       "filename": "clip_029_03-54-41_score74_v6_funny.mp4",
@@ -2797,9 +2857,9 @@
       "drive_view_url": "https://drive.google.com/file/d/13tpp4pqG3ScP7O1_7-TrIGHE8JgxuV9j/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1ATgeQEKdVqlJdW01ttiPS4vYqthRuNVC&export=download&confirm=t",
       "size_mb": 48.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-10_2",
+      "arc_position": 4,
+      "arc_label": "LA RUN ROB RUN MAUDITE DE LEO",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -2846,7 +2906,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "Rob Run, chat plat",
+      "redacteur_description": "Sur Rob Run, un joueur inconnu offre 2 millions au trio de Leo, qui partage le butin."
     },
     {
       "filename": "clip_028_02-19-18_score74_v6_talk.mp4",
@@ -2977,7 +3040,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk budget XP42, comparaison foot",
+      "redacteur_description": "Leo compare le budget d'XP42 à celui de Dortmund et situe les annonces du roster début janvier."
     },
     {
       "filename": "clip_030_00-36-17_score73_v6_talk.mp4",
@@ -3095,7 +3161,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "talk, info Pollo-Focus sans moment",
+      "redacteur_description": "Leo répond à un viewer anglophone que Pollo jouera l'EWC avec Focus et se dit hype pour les Français en 2027."
     },
     {
       "filename": "clip_031_02-26-15_score73_v6_talk.mp4",
@@ -3227,7 +3296,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "talk, liste d'IGL lue à voix haute",
+      "redacteur_description": "Leo démonte un tweet qui sort Sky du top 15 des IGL fighters et y place Predage ; l'auteur plaide le ragebait."
     },
     {
       "filename": "clip_032_02-29-49_score72_v6_hype.mp4",
@@ -3350,7 +3422,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 44,
+      "note_jour_raison": "Victory Royale à l'écran, Leo crie he is back",
+      "redacteur_description": "Artskill gagne la game de Noble, sa deuxième d'affilée selon le chat ; Leo n'en revient pas et crie au retour."
     },
     {
       "filename": "clip_033_00-18-12_score71_v6_talk.mp4",
@@ -3477,7 +3552,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk mercato EWC, catégorie quasi jamais gardée",
+      "redacteur_description": "Leo imagine Kurama partir avec Werex pour l'EWC, ce qui laisserait Akiira sans duo, et cite Skyjump ou Poda."
     },
     {
       "filename": "clip_034_00-47-04_score70_v6_funny.mp4",
@@ -3604,7 +3682,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "débat bitcoin hors Fortnite",
+      "redacteur_description": "Leo demande au chat s'il doit acheter du Bitcoin ; un viewer qui se dit expert se fait chambrer en direct."
     },
     {
       "filename": "clip_005_stizo__score70.mp4",
@@ -3716,7 +3797,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 46,
+      "note_jour_raison": "Stizo survit à 1 HP, cri net, chat réclame le clip",
+      "redacteur_description": "Stizo survit à 1 HP dans une maison, écran rouge de dégâts, et demande qui l'a touché à la pioche ; le chat crie de clipper."
     },
     {
       "filename": "clip_001_stizo__score70.mp4",
@@ -3827,7 +3911,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 36,
+      "note_jour_raison": "Stizo 40 % de garde, punchline, 150 vues",
+      "redacteur_description": "Sur un écran de Victoire, Stizo tranche le débat Isa ou le jeton : il choisit le jeton, et le chat approuve."
     },
     {
       "filename": "clip_004_khanada__score70_subs.mp4",
@@ -3938,7 +4025,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 21,
+      "note_jour_raison": "win scrims à 1 PV mais planche incomplète, chat calme",
+      "redacteur_description": "Khanada et son trio tiennent la fin de zone à 1 PV en scrims, dans un échange de calls tendu."
     },
     {
       "filename": "clip_003_revenja_score70.mp4",
@@ -4050,7 +4140,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk classement de trios, 1 vue",
+      "redacteur_description": "Revenja classe les meilleurs trios FR devant sa carte de drops ; le chat propose ses noms."
     },
     {
       "filename": "clip_002_khanada__score70_subs.mp4",
@@ -4161,7 +4254,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 41,
+      "note_jour_raison": "top 1 game 7, chat en mur de W",
+      "redacteur_description": "Khanada monte en hauteur en fin de zone, élimine le dernier adversaire et gagne la game 7 ; le chat spamme des W."
     },
     {
       "filename": "clip_010_momsyfnv2_score60.mp4",
@@ -4229,9 +4325,9 @@
       "drive_view_url": "https://drive.google.com/file/d/187-dwNXkcvL-BI_1IIKev21mbzsFotB9/view",
       "chat_clip_url": "",
       "size_mb": 35.9,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-10_1",
+      "arc_position": 1,
+      "arc_label": "MOMSY ET SKYJUMP PIÉGÉS PAR LE CAMPEUR DU BUISSON",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -4272,7 +4368,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 23,
+      "note_jour_raison": "Momsy priorisé, suite du campeur, sans voix transcrite",
+      "redacteur_description": "Momsy se moque de SkyJump, tué par un joueur en skin de superhéros gris qui campait dans un buisson."
     },
     {
       "filename": "clip_014_vadeal_score60_subs.mp4",
@@ -4384,7 +4483,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "Vadeal en Reload, deux kills, 1 vue",
+      "redacteur_description": "Vadeal annonce deux éliminations en Reload après avoir pris une équipe dans sa box."
     },
     {
       "filename": "clip_012_revenja_score60.mp4",
@@ -4496,7 +4598,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "soupçon de cheat sur un viewer, 1 vue",
+      "redacteur_description": "Revenja trouve un peu surhumain le niveau d'un viewer en 1v1 ; le chat réclame son ban."
     },
     {
       "filename": "clip_006_stizo__score60.mp4",
@@ -4607,7 +4712,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 33,
+      "note_jour_raison": "crash en direct de Stizo, chat hilare, 62 vues",
+      "redacteur_description": "Le jeu de Stizo plante en pleine anecdote et le stream reste figé sur une photo de tournage ; le chat explose de rire."
     },
     {
       "filename": "clip_015_peterbot_score60_subs.mp4",
@@ -4719,7 +4827,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "moment insolite, mais écran de replay peu lisible",
+      "redacteur_description": "Peterbot se repasse en boucle un clip où l'on entend un chuchotement et se persuade qu'un fantôme parle."
     },
     {
       "filename": "clip_008_kurama_203_score60.mp4",
@@ -4831,7 +4942,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 27,
+      "note_jour_raison": "Kurama 33 % de garde, fight gagné, 65 vues",
+      "redacteur_description": "Kurama et son duo gagnent un fight en hauteur et éliminent le duo adverse dans les builds, avec des calls criés."
     },
     {
       "filename": "clip_013_artskill_score60.mp4",
@@ -4942,7 +5056,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "Artskill peu gardé, mort en zone, 9 vues, sans voix",
+      "redacteur_description": "Artskill rate sa rotation en trio et meurt dans la zone ; le chat éclate de rire."
     },
     {
       "filename": "clip_019_revenja_score60.mp4",
@@ -5053,7 +5170,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "cast de la Victory Cup du jour, sans voix, 1 vue",
+      "redacteur_description": "En cast de sa Trio Victory Cup, Revenja suit une élimination à la balle de pompe."
     },
     {
       "filename": "clip_007_leothecrack_score60.mp4",
@@ -5165,7 +5285,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "doublon du 1v3 de Kaan, version viewer",
+      "redacteur_description": "Clip viewer du même passage : Leo annonce le 1v3 de Kaan sur Setchi, Sobi et Turtle, et le chat réagit."
     },
     {
       "filename": "clip_018_talmo_score60.mp4",
@@ -5277,7 +5400,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "Talmo, simple discussion en jeu",
+      "redacteur_description": "Talmo répond franchement à un viewer fier de son rang Or 1 que ce niveau est mauvais."
     },
     {
       "filename": "clip_016_leothecrack_score60.mp4",
@@ -5389,7 +5515,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "talk, remerciements de subs, planche tronquée",
+      "redacteur_description": "Leo remercie des subs offerts pendant qu'un viewer lui demande de confirmer le duo Focus-Pollo."
     },
     {
       "filename": "clip_011_talmo_score60.mp4",
@@ -5500,7 +5629,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "Talmo 5 % de garde, rage sans action",
+      "redacteur_description": "Talmo s'énerve contre un campeur après son élimination et lui reproche de jouer avec l'essence à 3,60 euros."
     },
     {
       "filename": "clip_009_khanada__score60_subs.mp4",
@@ -5611,7 +5743,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 31,
+      "note_jour_raison": "Victory Royale de scrims, écran de fin visible",
+      "redacteur_description": "Khanada débusque le dernier joueur caché dans une box en métal et remporte la première game de scrims en six minutes."
     },
     {
       "filename": "clip_017_khanada__score60_subs.mp4",
@@ -5722,7 +5857,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "mort sur misclick, réaction courte, chat muet",
+      "redacteur_description": "Khanada perd un 1v2 en fin de partie après avoir posé un mur par erreur et s'en veut à voix haute."
     },
     {
       "filename": "clip_021_peterbot_score60_subs.mp4",
@@ -5833,7 +5971,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "fight banal, 8 vues",
+      "redacteur_description": "Peterbot élimine un adversaire puis poursuit le fight en construisant."
     },
     {
       "filename": "clip_020_peterbot_score60_subs.mp4",
@@ -5945,7 +6086,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 18,
+      "note_jour_raison": "cri de Peterbot, mais action surtout hors champ",
+      "redacteur_description": "Peterbot s'exclame quand son coéquipier élimine deux joueurs d'un coup, puis commente depuis le lobby."
     },
     {
       "filename": "clip_024_momsyfnv2_score50.mp4",
@@ -6013,9 +6157,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1dH-wL2OE7dy_gEyxCQrl4jm_veAXYzp-/view",
       "chat_clip_url": "",
       "size_mb": 34.5,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-10_1",
+      "arc_position": 2,
+      "arc_label": "MOMSY ET SKYJUMP PIÉGÉS PAR LE CAMPEUR DU BUISSON",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -6056,7 +6200,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 26,
+      "note_jour_raison": "Momsy surpris par un campeur, court et lisible",
+      "redacteur_description": "Momsy se fait éliminer par un joueur caché dans un buisson depuis le début de partie et râle."
     },
     {
       "filename": "clip_023_khanada__score50_subs.mp4",
@@ -6168,7 +6315,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "petit moment funny NA, 2 vues",
+      "redacteur_description": "Des adversaires ouvrent la porte de Khanada sous son nez ; il n'en revient pas."
     },
     {
       "filename": "clip_025_wazz_score50.mp4",
@@ -6279,7 +6429,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "débat couscous hors jeu en plein cast",
+      "redacteur_description": "WaZz débat des merguez dans le couscous avec le vocal et le chat pendant le cast."
     },
     {
       "filename": "clip_027_talmo_score50.mp4",
@@ -6390,7 +6543,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "Talmo éliminé, écran de fin de partie",
+      "redacteur_description": "Talmo se fait éliminer par un joueur caché dans la végétation et râle pendant l'écran d'expérience."
     },
     {
       "filename": "clip_022_mrsavage_score50_subs.mp4",
@@ -6502,7 +6658,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "discussion Savage-Vampi, type de clip toujours jeté",
+      "redacteur_description": "MrSavage parle avec Vampi des araignées et serpents d'Australie ; le chat rit de la naïveté de Vampi."
     },
     {
       "filename": "clip_029_revenja_score50.mp4",
@@ -6614,7 +6773,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "1v1 viewer sans conclusion",
+      "redacteur_description": "Revenja encourage le viewer Kuki, qui inflige 130 de dégâts d'entrée en 1v1."
     },
     {
       "filename": "clip_026_risezd_score50_subs.mp4",
@@ -6725,7 +6887,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "Risezd 7 % de garde, kill anodin",
+      "redacteur_description": "Risezd cherche un adversaire caché dans un buisson, puis l'élimine dans un fight construit."
     },
     {
       "filename": "clip_031_peterbot_score50.mp4",
@@ -6836,7 +7001,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 19,
+      "note_jour_raison": "Peterbot bat Sultan, 90 vues, sans voix",
+      "redacteur_description": "Peterbot prend le dessus sur Sultan en realistics et l'élimine dans un build fight rapide."
     },
     {
       "filename": "clip_032_wazz_score50.mp4",
@@ -6948,7 +7116,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Audience demande pablo (6 mentions YouTube)"
+      "editorial_context": "Audience demande pablo (6 mentions YouTube)",
+      "note_jour": 22,
+      "note_jour_raison": "résultat HavoK annoncé sur classement, peu d'action",
+      "redacteur_description": "WaZz voit iDrop finir top 4 sans cash, puis annonce Tjino et Pablo troisièmes provisoires pour 1000 de cash, à 576 points."
     },
     {
       "filename": "clip_033_revenja_score50.mp4",
@@ -7060,7 +7231,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "réaction en boucle sans action derrière",
+      "redacteur_description": "Revenja découvre que Kuki mène 1-0 en 1v1 et répète Quoi en boucle."
     },
     {
       "filename": "clip_028_asianjeff_score50_subs.mp4",
@@ -7172,7 +7346,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "AsianJeff jamais gardé sur 30 jours",
+      "redacteur_description": "AsianJeff mise 50 subs offerts sur un 1v2, perd le fight et doit payer ; le chat rit."
     },
     {
       "filename": "clip_036_revenja_score50.mp4",
@@ -7283,7 +7460,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "anecdote viewer, écran Discord",
+      "redacteur_description": "Revenja félicite Steban, viewer qualifié né en 1972 ; le chat l'accuse d'avoir campé dans les buissons."
     },
     {
       "filename": "clip_030_aussieantics_score50_subs.mp4",
@@ -7395,7 +7575,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 28,
+      "note_jour_raison": "même veine que le clip Aussie gardé le 08/12",
+      "redacteur_description": "AussieAntics regarde un joueur caché que ses adversaires dépassent deux fois sans le voir, et s'en étonne en direct."
     },
     {
       "filename": "clip_037_revenja_score50.mp4",
@@ -7507,7 +7690,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "top 2 de viewers en Victory Cup, 1 vue",
+      "redacteur_description": "Revenja suit un trio de viewers en 3v3 final de sa Trio Victory Cup ; ils finissent top 2."
     },
     {
       "filename": "clip_038_revenja_score50.mp4",
@@ -7619,7 +7805,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "talk idées de streams en couple",
+      "redacteur_description": "Revenja détaille ses idées de streams avec sa compagne, dont un quiz couple avec prédictions du chat."
     },
     {
       "filename": "clip_034_peterbot_score50_subs.mp4",
@@ -7731,7 +7920,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "mécanique pure en créatif, 56 vues",
+      "redacteur_description": "Peterbot enchaîne piece control et constructions rapides en 1v1 créatif."
     },
     {
       "filename": "clip_035_khanada__score50_subs.mp4",
@@ -7842,7 +8034,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "one-pump en realistics, planche tronquée, rien de net",
+      "redacteur_description": "Khanada se fait éliminer d'une balle de pompe en realistics et constate qu'il n'avait presque plus de matériaux."
     },
     {
       "filename": "clip_042_peterbot_score50_subs.mp4",
@@ -7954,7 +8149,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "accusation de cheat racontée, sans image",
+      "redacteur_description": "Peterbot raconte qu'on lui a envoyé une capture montrant que le joueur qui l'a battu en realistics serait un tricheur."
     },
     {
       "filename": "clip_043_peterbot_score50.mp4",
@@ -8066,7 +8264,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "mécanique de build originale mais muette",
+      "redacteur_description": "Peterbot réalise une mécanique de build inhabituelle en 1v1 créatif, entre edits et rampes."
     },
     {
       "filename": "clip_039_khanada__score50_subs.mp4",
@@ -8177,7 +8378,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "drama NA parlé dans le lobby, 70 s",
+      "redacteur_description": "Dans le lobby, Khanada reconnaît avoir lâché Queasy en duo sur de mauvais conseils et s'attend à subir la même chose."
     },
     {
       "filename": "clip_040_khanada__score50_subs.mp4",
@@ -8289,7 +8493,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "fight sans conclusion, adversaire qui survit",
+      "redacteur_description": "Khanada laisse un adversaire à 1 PV qui s'échappe et commente, incrédule, avec son coéquipier."
     },
     {
       "filename": "clip_045_peterbot_score50_subs.mp4",
@@ -8401,7 +8608,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "Peterbot éliminé en cup, kill attribué à Bugha",
+      "redacteur_description": "Peterbot se fait éliminer en fin de partie de cup ; l'écran de points s'affiche."
     },
     {
       "filename": "clip_044_peterbot_score50_subs.mp4",
@@ -8513,7 +8723,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "fight sans conclusion, 8 vues",
+      "redacteur_description": "Peterbot se bat dans des builds et se fait surprendre par un joueur qu'il n'avait pas vu arriver."
     },
     {
       "filename": "clip_041_peterbot_score50_subs.mp4",
@@ -8625,7 +8838,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk visite de chambre",
+      "redacteur_description": "Peterbot montre son setup chez Fifty et le matelas posé au sol où il dort en attendant son cadre de lit."
     },
     {
       "filename": "clip_046_peterbot_score40_subs.mp4",
@@ -8737,7 +8953,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "mort sous focus, peu spectaculaire",
+      "redacteur_description": "Peterbot atterrit, se fait tirer dessus par plusieurs équipes et finit éliminé."
     },
     {
       "filename": "clip_047_khanada__score40_subs.mp4",
@@ -8848,7 +9067,283 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "talk de lobby en anglais",
+      "redacteur_description": "Khanada raconte dans le lobby qu'Epic a ajouté des LAN et déplacé celle d'Anvers ; le chat répond qu'il le savait déjà."
     }
-  ]
+  ],
+  "redacteur": {
+    "sujet_du_jour": "Les structures ferment leurs POV à Leo (M8 pour Rax, Lyost pour Momsy) : c'est l'info croustillante du jour, reliée à Momsy et à M8, alors qu'aucun clip ne montre la Trio Cash Cup de Momsy ni un temps fort de la cup de Revenja.",
+    "titres": [
+      {
+        "titre": "M8 INTERDIT A LEO DE CAST RAX ? 😡 STIZO SURVIT A 1 HP 😱",
+        "accroche_1": {
+          "clip_id": "v6_cl_562__leothecrack_1210",
+          "pourquoi": "Leo lit le DM d'un membre de M8 qui lui interdit de restream Rax ; en question car l'info ne vient que de lui.",
+          "existe": true,
+          "streamer": "leothecrack"
+        },
+        "accroche_2": {
+          "clip_id": "co_CreativeJollyDillFunRun-FQW_jZDu8JpIPET0__stizo_1210",
+          "pourquoi": "Stizo survit à 1 HP et crie que c'est improbable, le chat demande de clipper.",
+          "existe": true,
+          "streamer": "stizo_"
+        },
+        "angle": "croustillant"
+      },
+      {
+        "titre": "LYOST VEUT FAIRE BANNIR LEO ? 😱 MOMSY PIÉGÉ PAR UN CAMPEUR 🤣",
+        "accroche_1": {
+          "clip_id": "v6_cl_1694__leothecrack_1210",
+          "pourquoi": "Leo affirme que Lyost a menacé, via son agent, de le faire bannir de Twitch s'il restreamait Momsy.",
+          "existe": true,
+          "streamer": "leothecrack"
+        },
+        "accroche_2": {
+          "clip_id": "co_AltruisticVibrantMacaroniChefFrank-p0QrGNapCpwXmzch__momsyfnv2_1210",
+          "pourquoi": "Momsy, tête de l'actu du brief, se fait tuer par un joueur caché dans un buisson.",
+          "existe": true,
+          "streamer": "momsyfnv2"
+        },
+        "angle": "actu"
+      },
+      {
+        "titre": "LE 1V3 DE KAAN CHOQUE LEO 🤯 KHANADA ARRACHE LE TOP 1 🏆",
+        "accroche_1": {
+          "clip_id": "v6_cl_2358__leothecrack_1210",
+          "pourquoi": "Kaan élimine seul Setchi, Sobi et Turtle en Noble et Leo hurle au 1v3.",
+          "existe": true,
+          "streamer": "leothecrack"
+        },
+        "accroche_2": {
+          "clip_id": "co_BusyJoyousTapirArgieB8-RXxB9hZ5DQ1PjTE5__khanada_1210",
+          "pourquoi": "Khanada prend la hauteur et gagne la game 7, le chat spamme des W.",
+          "existe": true,
+          "streamer": "khanada_"
+        },
+        "angle": "performance"
+      }
+    ],
+    "a_eviter": "Ne pas refaire le mercato ni le duo Rax-Chap du 09/12, ni les formules LE PIRE ou LE MEILLEUR TRIO, et ne pas présenter comme sûre une info qui ne vient que de Leo.",
+    "modele": "claude-fable-5-2",
+    "genere_le": "2026-12-10T07:04:24",
+    "plan": {
+      "titre_index": 1,
+      "titre": "M8 INTERDIT A LEO DE CAST RAX ? 😡 STIZO SURVIT A 1 HP 😱",
+      "duree_cible_min": 15,
+      "ossature": [
+        {
+          "position": 1,
+          "clip_id": "v6_cl_562__leothecrack_1210",
+          "streamer": "leothecrack",
+          "existe": true,
+          "role": "ouverture",
+          "pourquoi": "Leo annonce et lit le DM de M8 dès les premières secondes : l'accroche 1, compréhensible sans contexte."
+        },
+        {
+          "position": 2,
+          "clip_id": "v6_cl_2358__leothecrack_1210",
+          "streamer": "leothecrack",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Meilleure note du jour : le 1v3 de Kaan relance tout de suite avec du jeu et un cri."
+        },
+        {
+          "position": 3,
+          "clip_id": "v6_cl_8989__leothecrack_1210",
+          "streamer": "leothecrack",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "On reste dans la Noble de Leo avec la Victory Royale d'Artskill."
+        },
+        {
+          "position": 4,
+          "clip_id": "co_CreativeJollyDillFunRun-FQW_jZDu8JpIPET0__stizo_1210",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Accroche 2 du titre : Stizo survit à 1 HP, changement de streamer et pic net."
+        },
+        {
+          "position": 5,
+          "clip_id": "co_GlamorousMagnificentStapleAMPEnergyCherry-UzrieyJoliepeKrJ__stizo_1210",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Punchline courte de Stizo sur le jeton, pour respirer."
+        },
+        {
+          "position": 6,
+          "clip_id": "co_StupidSuspiciousLobsterFunRun-EchbbuMiLIkdnKQ9__khanada_1210",
+          "streamer": "khanada_",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Victoire rapide de Khanada en scrims, on revient à la performance."
+        },
+        {
+          "position": 7,
+          "clip_id": "co_SuccessfulDignifiedPastaBCouch-9FOgzk3Z1vDG21rH__khanada_1210",
+          "streamer": "khanada_",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Même streamer : la fin de zone à 1 PV fait écho au 1 HP de Stizo."
+        },
+        {
+          "position": 8,
+          "clip_id": "co_SmilingHumbleFriseeNononoCat-tKduq934kzY-TKE___aussieantics_1210",
+          "streamer": "aussieantics",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Séquence drôle d'Aussie sur le joueur caché, un type de clip déjà gardé."
+        },
+        {
+          "position": 9,
+          "clip_id": "co_CrispyVivaciousDeerFutureMan-0fCTe7Bjc6Nmf0UB__kurama203_1210",
+          "streamer": "kurama_203",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Fight gagné par Kurama en duo, voix française qui crie."
+        },
+        {
+          "position": 10,
+          "clip_id": "co_AltruisticVibrantMacaroniChefFrank-p0QrGNapCpwXmzch__momsyfnv2_1210",
+          "streamer": "momsyfnv2",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Momsy tué par le campeur : il entre juste avant la révélation Lyost."
+        },
+        {
+          "position": 11,
+          "clip_id": "co_BrightCourteousTubersDoubleRainbow-mRSHyW03EJf1ye7f__momsyfnv2_1210",
+          "streamer": "momsyfnv2",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Suite immédiate : Momsy se moque de SkyJump, tué par le même campeur."
+        },
+        {
+          "position": 12,
+          "clip_id": "v6_cl_1694__leothecrack_1210",
+          "streamer": "leothecrack",
+          "existe": true,
+          "role": "reponse",
+          "pourquoi": "Leo confirme que M8 l'a seulement prévenu, et ajoute que Lyost a menacé de le faire bannir pour Momsy."
+        },
+        {
+          "position": 13,
+          "clip_id": "v6_cl_2302__leothecrack_1210",
+          "streamer": "leothecrack",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Après le sérieux, la fausse bagarre Teny-Shark fait retomber en rire."
+        },
+        {
+          "position": 14,
+          "clip_id": "co_AmazingSmoothWerewolfBIRB-TjmtinSFcXb8c8uu__stizo_1210",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Le crash de Stizo figé sur une photo, gag visuel court."
+        },
+        {
+          "position": 15,
+          "clip_id": "co_BelovedAffluentLegBCouch-7ArY7W5gYeeS_Onb__wazz_1210",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "WaZz et le cash de Tjino-Pablo : le seul résultat de cup du jour."
+        },
+        {
+          "position": 16,
+          "clip_id": "co_AliveBadTildeNerfRedBlaster-NYPldTRqeEetayj7__peterbot_1210",
+          "streamer": "peterbot",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Peterbot bat Sultan en realistics, action rapide sans parole."
+        },
+        {
+          "position": 17,
+          "clip_id": "co_StupidDependableZebraKeepo-DGVczdhA1XjH2f_1__peterbot_1210",
+          "streamer": "peterbot",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Cri de Peterbot sur le double kill de son coéquipier, pour relancer avant la fin."
+        },
+        {
+          "position": 18,
+          "clip_id": "co_BusyJoyousTapirArgieB8-RXxB9hZ5DQ1PjTE5__khanada_1210",
+          "streamer": "khanada_",
+          "existe": true,
+          "role": "chute",
+          "pourquoi": "Top 1 de Khanada en game 7 avec le mur de W : on finit sur une victoire."
+        }
+      ],
+      "reponse_du_titre": {
+        "clip_id": "v6_cl_1694__leothecrack_1210",
+        "streamer": "leothecrack",
+        "existe": true,
+        "minute_cible": 9.0
+      },
+      "remplissage": "Compléter avec les kills de Peterbot en créatif (c050, c053) et, s'il manque du français, le sketch d'anglais de Leo (c038) coupé court."
+    },
+    "miniature": {
+      "source": "fable",
+      "titre": "M8 INTERDIT A LEO DE CAST RAX ? 😡 STIZO SURVIT A 1 HP 😱",
+      "gauche": {
+        "clip_id": "v6_cl_1875__leothecrack_1210",
+        "streamer": "leothecrack",
+        "texte": "M8 INTERDIT A LEO DE CAST RAX ?",
+        "punchline": "J'AI PLUS LE DROIT",
+        "emoji": "😡",
+        "expression": "frustrated and disbelieving, eyebrows raised, lips pressed, looking straight at the camera",
+        "scene": "Fortnite spectator view of a build fight, slightly blurred, with a small crossed-out eye icon suggesting a blocked stream",
+        "palette": [
+          "emerald green",
+          "black",
+          "white"
+        ],
+        "planche_case": 2,
+        "seconde": 7.28,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Leo en cam plein écran, maillot vert, de face, les doigts posés sous les yeux"
+      },
+      "droite": {
+        "clip_id": "co_CreativeJollyDillFunRun-FQW_jZDu8JpIPET0__stizo_1210",
+        "streamer": "stizo_",
+        "texte": "STIZO SURVIT A 1 HP",
+        "punchline": "1 HP ?!",
+        "emoji": "😱",
+        "expression": "wide-eyed relief, mouth open in a shocked half-laugh",
+        "scene": "inside a wooden Fortnite house, red damage vignette on the screen edges, health bar almost empty",
+        "palette": [
+          "crimson red",
+          "warm orange",
+          "cream"
+        ],
+        "planche_case": 7,
+        "seconde": 10.91,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Stizo en petite webcam en haut à gauche, dans une maison en bois après avoir survécu"
+      },
+      "element_jeu": {
+        "clip_id": "co_CreativeJollyDillFunRun-FQW_jZDu8JpIPET0__stizo_1210",
+        "streamer": "stizo_",
+        "planche_case": 3,
+        "seconde": 3.64,
+        "description": "écran bordé de rouge au moment où Stizo tombe à 1 HP"
+      },
+      "idee_creative": "Côté Stizo, le visage n'existe qu'en très petite webcam : il faut une photo nette de lui devant une barre de vie presque vide et un bord d'écran rouge. Côté Leo, un petit œil barré sur une vue spectateur floue suffit à dire le POV interdit.",
+      "visage_manquant": "stizo",
+      "idees_de_repli": [
+        "Leo à gauche en c021 case 1 et, à droite, l'écran Victory Royale d'Artskill en c034 case 7 avec HE IS BACK.",
+        "Leo à gauche et, à droite, la vue du 1v3 de Kaan en c024 case 5 avec 1V3 ?!, sans second visage."
+      ],
+      "ambiance": "Contraste froid à gauche (vert et noir, agacement), chaud à droite (rouge orangé, frayeur soulagée).",
+      "a_eviter": "Pas d'écran de lobby ni de casier, pas de logo M8 déformé, pas deux fois la même expression, pas de mains sur la tête.",
+      "assets_demandes": [
+        "Trousse de soins",
+        "Pioche"
+      ]
+    }
+  }
 }
