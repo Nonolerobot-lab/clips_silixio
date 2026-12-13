@@ -3,7 +3,7 @@
     {
       "date": "BACKLOG",
       "label": "⏳ Clips en retard",
-      "total_clips": 350,
+      "total_clips": 332,
       "streamers": [
         "akiiral2",
         "alibaba_rcm",
@@ -11,10 +11,13 @@
         "asianjeff",
         "aussieantics",
         "buzzftn",
-        "k1ng",
+        "community",
+        "fortnitefraactu",
+        "izziftn",
         "khanada_",
         "kurama_203",
         "leothecrack",
+        "leothecrack_",
         "malibuca",
         "momsyfnv2",
         "mrsavage",
@@ -23,12 +26,38 @@
         "revenja",
         "rezonfn",
         "risezd",
+        "shxrkfnbr",
         "snayzy",
         "stizo_",
         "talmo",
         "vadeal",
         "venofn",
-        "wazz"
+        "wazz",
+        "zetfartv"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "total_clips": 130,
+      "streamers": [
+        "akiiral2",
+        "alibaba_rcm",
+        "aussieantics",
+        "buzzftn",
+        "leothecrack",
+        "momsyfnv2",
+        "mrsavage",
+        "noahreyli",
+        "peterbot",
+        "podasai",
+        "revenja",
+        "rezonfn",
+        "risezd",
+        "snayzy",
+        "stizo_",
+        "talmo",
+        "venofn",
+        "zetfartv"
       ]
     },
     {
@@ -179,30 +208,7 @@
         "wazz",
         "zetfartv"
       ]
-    },
-    {
-      "date": "2026-12-06",
-      "total_clips": 112,
-      "streamers": [
-        "asianjeff",
-        "aussieantics",
-        "buzzftn",
-        "community",
-        "k1ng",
-        "khanada_",
-        "leothecrack",
-        "mrsavage",
-        "revenja",
-        "rezonfn",
-        "risezd",
-        "skyjumpftn",
-        "snayzy",
-        "stizo_",
-        "venofn",
-        "wazz",
-        "zetfartv"
-      ]
     }
   ],
-  "latest": "2026-12-12"
+  "latest": "2026-12-13"
 }
