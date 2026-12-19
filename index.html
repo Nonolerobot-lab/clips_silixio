@@ -1254,6 +1254,16 @@
         }
         .date-btn.backlog:hover { border-color: #f39c12; color: #ffbf57; }
         .date-btn.backlog.active { background: #f39c12; color: #1a1005; border-color: #f39c12; }
+        /* GO PO 19/12/2026 : fenetres de clips (« Clips de l'annee »…), onglets permanents dores
+           poses hors run (tools/fenetre_clips.py, cle FENETRE_…). */
+        .date-btn.fenetre {
+            background: #2e2708;
+            color: #f1c40f;
+            border-color: #8a7313;
+            font-weight: 600;
+        }
+        .date-btn.fenetre:hover { border-color: #f1c40f; color: #ffe066; }
+        .date-btn.fenetre.active { background: #f1c40f; color: #1a1505; border-color: #f1c40f; }
 
         /* === SESSION TIMER (Sprint 58) === */
         /* 2026-08-26, decision PO : le chronometre de session n'est plus
@@ -1654,6 +1664,9 @@
 
         // Sprint 60 : formatte une date ISO "YYYY-MM-DD" en francais lisible
         // "2026-04-08" -> "8 avril 2026"
+        // GO PO 19/12/2026 : cle d'un onglet « fenetre de clips » (config FENETRE_MANIFEST_PREFIX)
+        const FENETRE_PREFIX = 'FENETRE_';
+        function isFenetreKey(k) { return typeof k === 'string' && k.indexOf(FENETRE_PREFIX) === 0; }
         function formatDateFR(isoDate) {
             if (!isoDate) return '?';
             // Phase 3 gold (2026-04-14) : mode benchmark — affichage dédié
@@ -1663,6 +1676,10 @@
             // Sprint 69 : BACKLOG = clips orphelins en retard (todo-queue permanente)
             if (isoDate === 'BACKLOG') {
                 return 'Clips en retard';
+            }
+            // GO PO 19/12/2026 : fenetre de clips — son libelle vient du manifest charge
+            if (isFenetreKey(isoDate)) {
+                return (MANIFEST && MANIFEST.date === isoDate && MANIFEST.label) || 'Fenêtre de clips';
             }
             try {
                 const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(isoDate);
@@ -1901,6 +1918,10 @@
                     const n = (day.total_clips !== undefined && day.total_clips !== null)
                         ? day.total_clips : '?';
                     label = '\u23F3 En retard (' + n + ')'; // ⏳
+                } else if (isFenetreKey(day.date)) {
+                    // GO PO 19/12/2026 : fenetre de clips (libelle pose par tools/fenetre_clips.py)
+                    cls += ' fenetre';
+                    label = (day.label || 'Fenêtre de clips') + ' (' + (day.total_clips || '?') + ')';
                 } else {
                     const d = new Date(day.date + 'T12:00:00');
                     label = d.toLocaleDateString('fr-FR', { day: '2-digit', month: 'short' })
@@ -2040,6 +2061,8 @@
             const titleEl = document.getElementById('pageTitle');
             if (MANIFEST.date === 'BACKLOG') {
                 titleEl.textContent = '\u23F3 Clips en retard'; // ⏳
+            } else if (isFenetreKey(MANIFEST.date)) {
+                titleEl.textContent = MANIFEST.label || 'Fenêtre de clips';
             } else {
                 titleEl.textContent = 'Clips du ' + formatDateFR(MANIFEST.date);
             }
@@ -2805,6 +2828,12 @@
                     + ' (' + noteJourLibelle(nj) + ' ; ancienne note : ' + Math.round(clip.score || 0) + ')';
                 noteHtml = '<span class="score" title="' + escHtml(njTip).replace(/"/g, '&quot;') + '" style="color:' + noteJourColor(nj) + ';cursor:help;margin-left:0;">' + nj + '<span style="font-size:0.7em;font-weight:normal;"> %</span></span>';
                 detailsHtml += '<div style="' + DET_GRIS + '">Ancienne note (lane) : ' + Math.round(clip.score || 0) + '</div>';
+            } else if (clip.lane === 'fenetre') {
+                // GO PO 19/12/2026 : fenetre de clips = triee par vues Twitch, seul critere
+                const vues = Math.round(clip.fenetre_vues || clip.co_view_count || 0);
+                const vuesTxt = vues >= 1000 ? (Math.round(vues / 100) / 10).toLocaleString('fr-FR') + ' k' : String(vues);
+                noteHtml = '<span class="score" title="' + escHtml('N° ' + (clip.fenetre_rang || '?') + ' · ' + vues.toLocaleString('fr-FR') + ' vues sur Twitch').replace(/"/g, '&quot;')
+                    + '" style="color:#f1c40f;margin-left:0;cursor:help;">\uD83D\uDC41 ' + vuesTxt + '<span style="font-size:0.7em;font-weight:normal;"> vues</span></span>';
             } else {
                 noteHtml = '<span class="score" style="color:' + scoreColor + ';margin-left:0;">' + Math.round(clip.score || 0) + '</span>';
             }
@@ -4832,7 +4861,8 @@
 
             // Auto-ouverture si pas encore fermée aujourd'hui
             try {
-                if (!localStorage.getItem('brief_dismissed_' + (MANIFEST.date || ''))) {
+                // GO PO 19/12/2026 : pas d'ouverture auto sur une fenetre de clips (pas de brief du jour)
+                if (!isFenetreKey(MANIFEST.date) && !localStorage.getItem('brief_dismissed_' + (MANIFEST.date || ''))) {
                     openBriefModal();
                 }
             } catch(e) {
