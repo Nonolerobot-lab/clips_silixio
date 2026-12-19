@@ -242,7 +242,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "Talk mercato de six minutes, catégorie quasi jamais gardée",
+      "redacteur_description": "En jouant, Léo demande à Akiira s'il testerait Seyyto et s'il remplacerait Kurama ou Werex, puis explique qu'un IGL comme Poda peut être remplacé."
     },
     {
       "filename": "clip_001_03-14-26_score86_v6_react.mp4",
@@ -389,7 +392,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "React à un date IRL de You, hors Fortnite, 6 min",
+      "redacteur_description": "Léo regarde le date en live de You avec Shanna : You offre un matcha qu'il dit adorer, avoue n'en avoir jamais bu et manque de le recracher."
     },
     {
       "filename": "clip_004_01-52-57_score84_v6_funny.mp4",
@@ -545,7 +551,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 21,
+      "note_jour_raison": "Aveu de la cuvette bouchée, vrai sketch Léo, mais longue attente",
+      "redacteur_description": "Léo quitte sa game en urgence et laisse Izzi seul ; il revient en avouant avoir bouché la cuvette et l'avoir débouchée à la ventouse."
     },
     {
       "filename": "clip_002_02-43-29_score80_v6_talk.mp4",
@@ -689,7 +698,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "Talk de six minutes, info neuve mais catégorie jetée",
+      "redacteur_description": "ZetFar annonce un arc no build avec coachs pour viser la Coupe du monde, lance un sondage et promet son face reveal s'il se qualifie en LAN."
     },
     {
       "filename": "clip_003_vadeal_score80_subs.mp4",
@@ -801,7 +813,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 17,
+      "note_jour_raison": "VR de Vadeal en cup, chat en W, streamer allemand peu gardé",
+      "redacteur_description": "Vadeal gagne une partie de cup à 8 kills ; l'écran Sieg s'affiche et le chat spamme les W."
     },
     {
       "filename": "clip_001_peterbot_score80_subs.mp4",
@@ -870,9 +885,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1RovWm8e8m49FV17D5EFiWZn7Zqo5QcBb/view",
       "chat_clip_url": "",
       "size_mb": 34.2,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_2",
+      "arc_position": 1,
+      "arc_label": "Peterbot règle ses comptes avec Zenn en token",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -913,7 +928,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 45,
+      "note_jour_raison": "Peterbot réussit le mantle défié par Zenn, chat explose",
+      "redacteur_description": "Zenn défie Peterbot de tenter un mantle ; Peterbot le réussit, élimine Zenn et le chat part en LMAO."
     },
     {
       "filename": "clip_002_asianjeff_score80_subs.mp4",
@@ -1024,7 +1042,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 31,
+      "note_jour_raison": "Victory Royale en cup, cris et chat en feu, mais AsianJeff",
+      "redacteur_description": "AsianJeff, éliminé, coache son mate à la voix jusqu'à la Victory Royale en Chani Cup, puis enchaîne les oh my god ; le chat explose en OMG JEFF."
     },
     {
       "filename": "clip_004_00-12-09_score78_v6_vr.mp4",
@@ -1093,9 +1114,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1t9YVemgw_QxUn5zxkYsgPg5Of9jTS5Kj/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1yDUQhySgX8UzS7EtZvEA-ZyRervZz9db&export=download&confirm=t",
       "size_mb": 238.4,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_1",
+      "arc_position": 1,
+      "arc_label": "La cup skin de ZetFar : du top 1 à 16 kills au craquage",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1188,7 +1209,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 30,
+      "note_jour_raison": "Top 1 à 16 kills en cup skin, VR Zetfar déjà gardées",
+      "redacteur_description": "ZetFar et VicVic enchaînent les fights en zéro build, ZetFar se traite de nul après une erreur, puis le duo finit sur un top 1 à 16 kills."
     },
     {
       "filename": "clip_005_03-00-29_score77_v6_funny.mp4",
@@ -1323,7 +1347,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "Casier et pioche géante pour Po, funny Zetfar jeté d'habitude",
+      "redacteur_description": "Dans le casier, ZetFar cherche avec le chat la plus grosse pioche pour son skin Po, ajoute une cape rouge et juge le résultat très moche."
     },
     {
       "filename": "clip_006_02-11-34_score76_v6_hype.mp4",
@@ -1392,9 +1419,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1UiVO4nNu-oCk54vvFfsYQcrBlc3r5nge/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1uQCXkkW1Vc0zUD4Qx1xcllkrXmMwWTqv&export=download&confirm=t",
       "size_mb": 384.5,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_1",
+      "arc_position": 4,
+      "arc_label": "La cup skin de ZetFar : du top 1 à 16 kills au craquage",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1491,7 +1518,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "Neuf minutes pour un top 2, viewers gagnants en face",
+      "redacteur_description": "ZetFar traverse son matelas sur un bug, le duo gagne un fight à deux fronts, puis VicVic tombe en 1v2 ; le top 1 revient à un duo de viewers."
     },
     {
       "filename": "clip_008_03-51-59_score76_v6_hype.mp4",
@@ -1683,7 +1713,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "Tokens à 20 each, mort ridicule au milieu, 7 min à couper",
+      "redacteur_description": "En 2v2 avec Nociff, Léo découvre qu'il jouait sans crosshair, meurt de façon ridicule puis guide Nociff mat par mat jusqu'à la victoire, +40 chacun."
     },
     {
       "filename": "clip_007_01-43-10_score75_v6_drama.mp4",
@@ -1752,9 +1785,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1j8x0iGxfb6U6k9-WxmtxFwinO15URG1J/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=13qSCn1pH3RtzEqN6cGxGRJx3U2MNi198&export=download&confirm=t",
       "size_mb": 170.3,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_1",
+      "arc_position": 2,
+      "arc_label": "La cup skin de ZetFar : du top 1 à 16 kills au craquage",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1831,7 +1864,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "Rage de Zetfar après une mort bête, drama rarement gardé",
+      "redacteur_description": "VicVic entre dans un bâtiment occupé et meurt ; resté seul, ZetFar se fait éliminer et hurle qu'il en a marre de cette cup."
     },
     {
       "filename": "clip_002_buzzftn_score75_fan.mp4",
@@ -1949,7 +1985,10 @@
       "seq_long_mode": "",
       "seq_span_sec": null,
       "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1UBvecgmsZTsBbsZmWWQ1-X1UqRRZFr3d",
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 2,
+      "note_jour_raison": "TikTok fan, écran OBS et noir, rien à monter",
+      "redacteur_description": "Début de live de Buzz : musique, écran OBS puis écran noir, il salue son chat et bannit un viewer insultant."
     },
     {
       "filename": "clip_001_leothecrack_score75_fan.mp4",
@@ -2066,7 +2105,10 @@
       "teaser_offset_sec": null,
       "seq_long_mode": "",
       "seq_span_sec": null,
-      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=17pjZFAy9K6q0nLozjBDoyHAILGbL6UVW"
+      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=17pjZFAy9K6q0nLozjBDoyHAILGbL6UVW",
+      "note_jour": 8,
+      "note_jour_raison": "TikTok fan de tokens du 17/12, lane gardée à 5 %",
+      "redacteur_description": "Léo et Izzi enchaînent les défaites en tokens ; Léo se plaint de s'être trop rempli le ventre et de jouer sans crosshair."
     },
     {
       "filename": "clip_008_01-58-08_score73_v6_drama.mp4",
@@ -2135,9 +2177,9 @@
       "drive_view_url": "https://drive.google.com/file/d/14Ujz3f9v1e1jCf3UX5boOcwJs1b3pIi-/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1G3huvWYflpNBYq_BL66l3akyL7OyyYoL&export=download&confirm=t",
       "size_mb": 223.4,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_1",
+      "arc_position": 3,
+      "arc_label": "La cup skin de ZetFar : du top 1 à 16 kills au craquage",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -2218,7 +2260,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "Mort puis longue plainte et calcul de points, ça traîne",
+      "redacteur_description": "Après plusieurs kills, le duo de ZetFar se fait push et meurt ; il se dit honteux puis calcule qu'il faut deux top 1 à 15 kills."
     },
     {
       "filename": "clip_013_02-23-23_score73_v6_funny.mp4",
@@ -2287,9 +2332,9 @@
       "drive_view_url": "https://drive.google.com/file/d/14w2mh1yk7-ztz6Mn2qyEH6VXC5hzLIFS/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1zOUsDX2vJ30XVKlerJ28d6DBKNcAxIx2&export=download&confirm=t",
       "size_mb": 239.6,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_5",
+      "arc_position": 1,
+      "arc_label": "Léo supplie les braqueurs sur Rob Run",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -2345,7 +2390,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "Rob Run, hors Fortnite, toujours jeté les jours précédents",
+      "redacteur_description": "Sur Rob Run, Léo supplie en anglais des joueurs armés de l'épargner, meurt avec 130 000 sur lui et traite Izzi de profiteur."
     },
     {
       "filename": "clip_014_00-48-04_score72_v6_funny.mp4",
@@ -2521,7 +2569,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 17,
+      "note_jour_raison": "Wagers avec Izzi, mort de chute drôle, mais 5 min décousues",
+      "redacteur_description": "Léo joue des wagers contre Izzi, clutch en hurlant puis meurt de chute en suivant un conseil d'Akiira ; il propose 50 € de V-Bucks à Izzi pour la cup."
     },
     {
       "filename": "clip_009_03-20-27_score71_v6_vr.mp4",
@@ -2665,7 +2716,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 27,
+      "note_jour_raison": "Top 1 avec Po et cape rouge, VR, pic chat fort",
+      "redacteur_description": "Caché dans un arbre avec le skin Po et sa cape rouge, ZetFar gagne le 1v1 final, prend le top 1 et monte à 79 % d'Élite 3."
     },
     {
       "filename": "clip_019_04-40-53_score71_v6_drama.mp4",
@@ -2801,7 +2855,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "Embrouille Discord en anglais approximatif, lobby figé, drama peu gardé",
+      "redacteur_description": "Léo reproche à Zleo de toujours foncer sur lui plutôt que sur les pros, le traite d'omelette et le défie contre Nociff ; le token s'arrête."
     },
     {
       "filename": "clip_018_00-07-07_score71_v6_funny.mp4",
@@ -2932,7 +2989,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 23,
+      "note_jour_raison": "Reveal de coupe, gros pic chat, cam plein écran, mais long",
+      "redacteur_description": "Léo lance un compte à rebours pour dévoiler sa permanente en cam plein écran ; le chat le traite de vieux mouton et il sort une vieille photo pour se défendre."
     },
     {
       "filename": "clip_007_stizo__score70.mp4",
@@ -3043,7 +3103,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 66,
+      "note_jour_raison": "Victory Royale de Stizo, clip communautaire Dentoz, streamer très gardé",
+      "redacteur_description": "Stizo gagne le fight final en build et la bannière Victory Royale s'affiche ; pas de voix transcrite."
     },
     {
       "filename": "clip_005_vadeal_score70_subs.mp4",
@@ -3155,7 +3218,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "Victoire en special round, joie en allemand, action peu lisible",
+      "redacteur_description": "Vadeal et son équipe gagnent leur premier special round et crient de joie ; le chat spamme les W."
     },
     {
       "filename": "clip_004_shxrkfnbr_score70_subs.mp4",
@@ -3224,9 +3290,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1MeHN37Vn-quFOtSyrPyZ0F9rTnI0YZRV/view",
       "chat_clip_url": "",
       "size_mb": 68.5,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_4",
+      "arc_position": 1,
+      "arc_label": "Shxrk fait le ménage dans ses customs viewers",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -3267,7 +3333,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 41,
+      "note_jour_raison": "Shxrk gagne l'endgame custom presque seul, VR, streamer très gardé",
+      "redacteur_description": "Shxrk enchaîne les éliminations dans un endgame custom et décroche la Victory Royale, puis explique qu'il a juste tué tout le monde."
     },
     {
       "filename": "clip_006_aussieantics_score70_subs.mp4",
@@ -3379,7 +3448,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 34,
+      "note_jour_raison": "Pump quasi 1v4 sur le trio de Peterbot, cast Aussie emballé",
+      "redacteur_description": "AussieAntics caste Pump qui met quatre joueurs au sol en solo off-spawn face à l'équipe de Peterbot et Tjino ; le chat hallucine."
     },
     {
       "filename": "clip_021_02-27-15_score70_v6_funny.mp4",
@@ -3448,9 +3520,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1idv1Pvgqspel6lSF6PPTA0JDY_55IC1I/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1JAa5czawPFOEmVn4P_ap3wOQvksz_BR0&export=download&confirm=t",
       "size_mb": 55.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_5",
+      "arc_position": 2,
+      "arc_label": "Léo supplie les braqueurs sur Rob Run",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -3497,7 +3569,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "Rob Run encore, gag cru, hors Fortnite",
+      "redacteur_description": "Sur Rob Run, Léo tente de négocier, se fait piéger et les joueurs miment des gestes obscènes sur son personnage ; le chat explose de rire."
     },
     {
       "filename": "clip_020_00-27-31_score70_v6_talk.mp4",
@@ -3628,7 +3703,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "Théorie de format EWC sans info, talk plat, chat éteint",
+      "redacteur_description": "Léo expose sa théorie sur la LAN studio qualificative pour l'EWC, en précisant n'avoir aucune info officielle."
     },
     {
       "filename": "clip_011_leothecrack_score60.mp4",
@@ -3739,7 +3817,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "Même moment que la cuvette en version longue, extrait tronqué",
+      "redacteur_description": "Extrait de fin de l'histoire de la cuvette : Léo et Izzi parlent rez et kebab en pleine game, le chat évoque la ventouse."
     },
     {
       "filename": "clip_021_aussieantics_score60_subs.mp4",
@@ -3851,7 +3932,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 20,
+      "note_jour_raison": "VR à 22 kills en Girlies Cup, clip du 16/12 déjà ancien",
+      "redacteur_description": "AussieAntics caste la Victory Royale à 22 kills de Lucka en Girlies Cup et la compare à Thanos ; le chat parle de Peterbot au féminin."
     },
     {
       "filename": "clip_019_zetfartv_score60.mp4",
@@ -3963,7 +4047,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "Talk, extrait du projet no build déjà couvert en long",
+      "redacteur_description": "Avec le skin Po à l'écran, ZetFar explique comment il veut s'entraîner chaque jour pour viser la Coupe du monde no build."
     },
     {
       "filename": "clip_008_shxrkfnbr_score60_subs.mp4",
@@ -4031,9 +4118,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1w7qBUFk6ESkosVG2ChDkDePw4oPs5RZz/view",
       "chat_clip_url": "",
       "size_mb": 36.2,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_4",
+      "arc_position": 2,
+      "arc_label": "Shxrk fait le ménage dans ses customs viewers",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -4074,7 +4161,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 22,
+      "note_jour_raison": "Kills en endgame custom, bonne énergie mais sans conclusion",
+      "redacteur_description": "Shxrk enchaîne les éliminations en endgame custom avec ses viewers et commente sa rotation en direct."
     },
     {
       "filename": "clip_015_aussieantics_score60_subs.mp4",
@@ -4186,7 +4276,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 18,
+      "note_jour_raison": "Endgame chaotique gagné par Podasai, mais cast anglais, 2 vues",
+      "redacteur_description": "AussieAntics commente un endgame brouillon qu'il compare à un château gonflable ; Podasai et son mate français prennent la victoire."
     },
     {
       "filename": "clip_010_zetfartv_score60.mp4",
@@ -4297,7 +4390,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "Même fin de game que la version longue, top 2 seulement",
+      "redacteur_description": "Fin de partie dans la tempête : le duo de ZetFar termine top 2 et il fixe l'objectif d'un top 1 à 25 kills."
     },
     {
       "filename": "clip_012_kurama_203_score60.mp4",
@@ -4409,7 +4505,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "Kurama très gardé mais moment flou, résumé contredit par la voix",
+      "redacteur_description": "Kurama court sur la neige en partie et s'étonne des dégâts encaissés, avant de croire à tort avoir récupéré quelque chose."
     },
     {
       "filename": "clip_018_peterbot_score60_subs.mp4",
@@ -4477,9 +4576,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1DpcBcr_YK_mwnXdnOd00MXpoITNNxEIZ/view",
       "chat_clip_url": "",
       "size_mb": 33.8,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_3",
+      "arc_position": 3,
+      "arc_label": "Peterbot injouable en zone wars",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -4520,7 +4619,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 22,
+      "note_jour_raison": "Fight propre, chat crie AI, mais action peu lisible, 9 vues",
+      "redacteur_description": "Peterbot enchaîne builds et tirs dans un fight serré de zone wars ; le chat spamme AI tant l'action est propre."
     },
     {
       "filename": "clip_009_peterbot_score60_subs.mp4",
@@ -4632,7 +4734,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 18,
+      "note_jour_raison": "Peterbot spectateur d'un tir de Bugha, réaction sans action à lui",
+      "redacteur_description": "Peterbot regarde un 1v1 et hurle sur un tir à 200 de Bugha, puis commente le niveau des joueurs en tokens."
     },
     {
       "filename": "clip_013_khanada__score60_subs.mp4",
@@ -4743,7 +4848,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "Khanada clippé par JefeBob, chat moqueur, streamer peu gardé",
+      "redacteur_description": "Khanada se fait éliminer depuis le low ground par JefeBob qui le clippe ; le chat lui conseille de quitter la cup."
     },
     {
       "filename": "clip_017_peterbot_score60_subs.mp4",
@@ -4811,9 +4919,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1lS9asKhB9ZHIVdQjVilyUWOoil40p_Eu/view",
       "chat_clip_url": "",
       "size_mb": 32.6,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_3",
+      "arc_position": 2,
+      "arc_label": "Peterbot injouable en zone wars",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -4854,7 +4962,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 36,
+      "note_jour_raison": "3v1 gagné en zone wars, chat en holy shit, chambrage derrière",
+      "redacteur_description": "Peterbot gagne un 3v1 en zone wars ; l'adversaire parle de coup de chance pendant que Peterbot se vante de ses 400 de dégâts."
     },
     {
       "filename": "clip_014_leothecrack_score60.mp4",
@@ -4967,7 +5078,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 52,
+      "note_jour_raison": "Top 1 du trio FR Tylio-Seyyto-Poda casté par Léo, 30 s nettes",
+      "redacteur_description": "Léo caste le dernier fight de Tylio et Seyyto jusqu'à la Victory Royale, puis passe en revue les trios français au classement ; le chat salue Tylio."
     },
     {
       "filename": "clip_020_zetfartv_score60.mp4",
@@ -5079,7 +5193,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "Annonce de live 24 h, talk, 1 vue, écran statique",
+      "redacteur_description": "ZetFar annonce un live de 24 heures en janvier sans donner la date, skin Po immobile à l'écran."
     },
     {
       "filename": "clip_016_peterbot_score60_subs.mp4",
@@ -5147,9 +5264,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1vyy1jwJ513jPlqH4dnfXB5CXHwu81ij0/view",
       "chat_clip_url": "",
       "size_mb": 31.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_3",
+      "arc_position": 1,
+      "arc_label": "Peterbot injouable en zone wars",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -5190,7 +5307,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 39,
+      "note_jour_raison": "Double kill coup sur coup en zone wars, chat what a shot",
+      "redacteur_description": "Peterbot élimine deux adversaires d'affilée en zone wars ; son mate n'en revient pas et le chat crie what a shot."
     },
     {
       "filename": "clip_040_peterbot_score60.mp4",
@@ -5302,7 +5422,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 26,
+      "note_jour_raison": "Cinq pompes à 30 sans tuer, gag visuel, 136 vues",
+      "redacteur_description": "Peterbot touche cinq tirs de pompe à faibles dégâts sans éliminer son adversaire et perd la manche."
     },
     {
       "filename": "clip_037_peterbot_score60_subs.mp4",
@@ -5370,9 +5493,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1NFElAR_mY9zpCgjUrsm5wDDsSh18ykT1/view",
       "chat_clip_url": "",
       "size_mb": 31.8,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_3",
+      "arc_position": 4,
+      "arc_label": "Peterbot injouable en zone wars",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -5413,7 +5536,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 29,
+      "note_jour_raison": "Headshot sur edit reset, mate crie human aimbot, 71 vues",
+      "redacteur_description": "Peterbot place un headshot sur un edit reset ; son coéquipier le traite d'aimbot humain et le duo relance la manche."
     },
     {
       "filename": "clip_038_peterbot_score60_subs.mp4",
@@ -5481,9 +5607,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1XnzOSvzNaYo1vrYBFv0w3akz6Qwg4dbr/view",
       "chat_clip_url": "",
       "size_mb": 12.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_2",
+      "arc_position": 2,
+      "arc_label": "Peterbot règle ses comptes avec Zenn en token",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -5524,7 +5650,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "Discussion de lobby, drama anglophone, rien à l'écran",
+      "redacteur_description": "Au lobby, Peterbot dit à Zenn que jouer contre lui ne vaut plus son temps, puis apprend qu'un joueur a perdu 120k au casino."
     },
     {
       "filename": "clip_041_peterbot_score60_subs.mp4",
@@ -5635,7 +5764,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "Pique sur Zenn et Tarit, 272 vues mais écran d'entraînement",
+      "redacteur_description": "Sur une map d'entraînement, Peterbot accuse Zenn de jouer lâche et refuse de rejouer Tarit, qu'il juge inutile pour progresser."
     },
     {
       "filename": "clip_042_peterbot_score60_subs.mp4",
@@ -5746,7 +5878,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 28,
+      "note_jour_raison": "Triple spray en token, 234 vues, action confuse",
+      "redacteur_description": "Dans un token chaotique, Peterbot encaisse et rend les tirs de trois adversaires réunis dans la même box."
     },
     {
       "filename": "clip_028_asianjeff_score50_subs.mp4",
@@ -5857,7 +5992,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "Lecture de classement à l'écran, aucune action de jeu",
+      "redacteur_description": "AsianJeff vérifie le classement de la Chani Cup, constate qu'il est qualifié à 348 points et fête ses 500 viewers."
     },
     {
       "filename": "clip_024_alibaba_rcm_score50.mp4",
@@ -5969,7 +6107,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "Alibaba au lobby, spoil de film, 1 vue, hors Fortnite",
+      "redacteur_description": "Au lobby Reload, Alibaba se prend la tête parce que le chat lui spoile le film Doomsday ; il dit sourire mais être vraiment énervé."
     },
     {
       "filename": "clip_025_leothecrack_score50.mp4",
@@ -6081,7 +6222,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "Mort ridicule de Léo isolée en 34 s, même moment que le long",
+      "redacteur_description": "Léo meurt bêtement en token, dit vouloir demander une IRM à son père et le chat éclate de rire."
     },
     {
       "filename": "clip_022_shxrkfnbr_score50_subs.mp4",
@@ -6150,9 +6294,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1U8NJyLcOERtVp1J8tMb9ZEuaSni4PHTo/view",
       "chat_clip_url": "",
       "size_mb": 14.3,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_4",
+      "arc_position": 3,
+      "arc_label": "Shxrk fait le ménage dans ses customs viewers",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -6193,7 +6337,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "Shxrk meurt en box fight custom, clip incomplet",
+      "redacteur_description": "Shxrk se fait éliminer dans une box fight serrée en custom avec ses viewers ; un tiers de la planche est noir."
     },
     {
       "filename": "clip_026_vadeal_score50_subs.mp4",
@@ -6304,7 +6451,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "Victoire après 1v2, surtout du débrief en allemand",
+      "redacteur_description": "Vadeal gagne une partie de cup après un 1v2, félicite son IGL et reçoit un raid de 265 viewers."
     },
     {
       "filename": "clip_023_k1ng_score50_subs.mp4",
@@ -6415,7 +6565,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "Clash en espagnol, sous-titres obligatoires, K1ng funny rarement gardé",
+      "redacteur_description": "En pleine partie, K1ng et son coéquipier se chambrent en espagnol : pas de FNCS cette année contre photo en tanga ; le chat rit."
     },
     {
       "filename": "clip_029_talmo_score50.mp4",
@@ -6526,7 +6679,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "Sketch Père Noël au lobby, 1 vue, Talmo gardé à 8 %",
+      "redacteur_description": "Au lobby puis en partie, Talmo fait un numéro sur le Père Noël et ses cadeaux, en cam plein écran."
     },
     {
       "filename": "clip_027_kurama_203_score50.mp4",
@@ -6638,7 +6794,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "Sursaut de Kurama, gag court, chat presque vide",
+      "redacteur_description": "Kurama sursaute en jeu et répète que son coéquipier lui a fait peur et mal au doigt ; deux rires dans le chat."
     },
     {
       "filename": "clip_030_venofn_score50_subs.mp4",
@@ -6749,7 +6908,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "Veno meurt sur un mantle raté, gardé à 6 %",
+      "redacteur_description": "Veno met deux adversaires au sol en box fight puis meurt sur un mantle qui ne part pas et s'énerve."
     },
     {
       "filename": "clip_033_alibaba_rcm_score50.mp4",
@@ -6860,7 +7022,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "Build fight Alibaba, chat en W, mais streamer gardé à 6 %",
+      "redacteur_description": "Alibaba rush un joueur en build fight et conclut le combat ; le chat enchaîne les W. La moitié de la planche est noire."
     },
     {
       "filename": "clip_031_shxrkfnbr_score50_subs.mp4",
@@ -6971,7 +7136,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "Talk, transcription cassée, planche presque vide",
+      "redacteur_description": "Un viewer demande à Shxrk son top des fighters EU ; le chat propose Chap, Rax, Pixie et Vico."
     },
     {
       "filename": "clip_034_alibaba_rcm_score50.mp4",
@@ -7083,7 +7251,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "Fuite devant le boss Doom, gag répétitif, Alibaba peu gardé",
+      "redacteur_description": "Alibaba attaque le boss Dr Doom à 600 PV puis s'enfuit en criant Run en boucle, visage collé à la webcam."
     },
     {
       "filename": "clip_036_alibaba_rcm_score50.mp4",
@@ -7195,7 +7366,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "Kill banal en partie publique, 1 vue, chat qui le provoque",
+      "redacteur_description": "À 12 kills, Alibaba vise un 20 bomb, gagne un build fight et lâche Dead, easy ; le chat le traite de clipfarmer."
     },
     {
       "filename": "clip_035_alibaba_rcm_score50.mp4",
@@ -7306,7 +7480,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "Crash PC, écran noir et fenêtres d'erreur, 1 vue",
+      "redacteur_description": "Le jeu d'Alibaba plante en pleine partie : écran noir, fenêtres d'erreur, il gesticule face caméra pendant que le chat demande si c'est encore Fortnite."
     },
     {
       "filename": "clip_032_shxrkfnbr_score50_subs.mp4",
@@ -7375,9 +7552,9 @@
       "drive_view_url": "https://drive.google.com/file/d/17PpqXSW1C7QWNubmzvRVbW6Mtv8jhUF6/view",
       "chat_clip_url": "",
       "size_mb": 15.8,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_4",
+      "arc_position": 4,
+      "arc_label": "Shxrk fait le ménage dans ses customs viewers",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -7418,7 +7595,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "Boop meurt bêtement, très court, planche presque vide",
+      "redacteur_description": "En endgame custom, Boop, le mate de Shxrk, meurt et s'excuse ; le chat se moque de lui."
     },
     {
       "filename": "clip_043_peterbot_score50_subs.mp4",
@@ -7530,7 +7710,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "Débat sur ses coachs en free build, talk déguisé",
+      "redacteur_description": "En free build, Peterbot compare ses anciens coachs BloodX et Raz ; le chat réagit à une action en fin de clip."
     },
     {
       "filename": "clip_045_shxrkfnbr_score50_subs.mp4",
@@ -7598,9 +7781,9 @@
       "drive_view_url": "https://drive.google.com/file/d/18SiwXewLMjTajwIbsrrthlsUcDGCKcuJ/view",
       "chat_clip_url": "",
       "size_mb": 37.5,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_4",
+      "arc_position": 6,
+      "arc_label": "Shxrk fait le ménage dans ses customs viewers",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -7641,7 +7824,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "Blague du block Twitter, amusante mais sans action",
+      "redacteur_description": "Avant la dernière custom, Shxrk annonce que le vainqueur se fera bloquer par lui sur Twitter."
     },
     {
       "filename": "clip_044_shxrkfnbr_score50_subs.mp4",
@@ -7710,9 +7896,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1slYeJbEg72L-QTxNTBegB5qs-6H_WCXa/view",
       "chat_clip_url": "",
       "size_mb": 36.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_4",
+      "arc_position": 5,
+      "arc_label": "Shxrk fait le ménage dans ses customs viewers",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -7753,7 +7939,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 18,
+      "note_jour_raison": "Shxrk boxe un viewer, kill propre, chat vide",
+      "redacteur_description": "Shxrk enferme un viewer dans sa box et l'élimine en endgame custom ; le clip vient de la victime."
     },
     {
       "filename": "clip_047_peterbot_score50_subs.mp4",
@@ -7864,7 +8053,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "Vannes crues au lobby, écran fixe, immontable",
+      "redacteur_description": "Au lobby Realistics, Peterbot et Fax échangent des vannes crues sur Zenn ; le chat répond par des points d'interrogation."
     },
     {
       "filename": "clip_046_peterbot_score50_subs.mp4",
@@ -7975,7 +8167,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 21,
+      "note_jour_raison": "Peterbot arnaque Fax de 500 dollars, drôle mais tout au vocal",
+      "redacteur_description": "Peterbot annonce à Fax qu'il vient de lui prendre 500 dollars sur un pari de token ; Fax réalise et le chat éclate de rire."
     },
     {
       "filename": "clip_050_peterbot_score50_subs.mp4",
@@ -8043,9 +8238,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1xt7uRHLzLKG6-2UGZPlGtn2csGPGL1rV/view",
       "chat_clip_url": "",
       "size_mb": 72.3,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_2",
+      "arc_position": 4,
+      "arc_label": "Peterbot règle ses comptes avec Zenn en token",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -8086,7 +8281,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "Refus de rejouer Zenn en free build, 70 s de parole",
+      "redacteur_description": "Peterbot explique à Zenn qu'il ne veut plus jouer contre lui tant qu'il n'a pas zéro ping, car il n'apprend rien."
     },
     {
       "filename": "clip_053_alibaba_rcm_score50.mp4",
@@ -8197,7 +8395,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "Pouvoir de Doom récupéré, visuel mais contenu casu, 1 vue",
+      "redacteur_description": "Alibaba élimine le boss Doom, récupère son pouvoir et s'envole au-dessus de la carte ; le chat spamme les W."
     },
     {
       "filename": "clip_054_alibaba_rcm_score50.mp4",
@@ -8309,7 +8510,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "Fin de partie sans conclusion visible, Alibaba peu gardé",
+      "redacteur_description": "Alibaba annonce un 1v1v1 de fin de partie avec deux joueurs restants ; le clip s'arrête avant la victoire."
     },
     {
       "filename": "clip_049_peterbot_score50_subs.mp4",
@@ -8377,9 +8581,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1tkhXTrMbcKexL5U-DEnQkAYbb-78z81F/view",
       "chat_clip_url": "",
       "size_mb": 29.9,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_2",
+      "arc_position": 3,
+      "arc_label": "Peterbot règle ses comptes avec Zenn en token",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -8420,7 +8624,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "Zenn cherche des excuses, moquerie du chat, peu d'action",
+      "redacteur_description": "Zenn se plaint de perdre dès qu'il est en vocal ; Peterbot lui dit d'éteindre son PC puis gagne la manche."
     },
     {
       "filename": "clip_051_peterbot_score50_subs.mp4",
@@ -8532,7 +8739,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "Tier list dictée, transcription en boucle, écrans de score",
+      "redacteur_description": "Entre deux manches, Peterbot classe les joueurs de créatif et place Zenn tout en bas ; le chat se moque."
     },
     {
       "filename": "clip_048_peterbot_score50_subs.mp4",
@@ -8600,9 +8810,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1A9MDrC4mVMdCqNKNB1-sL5Es-9iuFCGG/view",
       "chat_clip_url": "",
       "size_mb": 31.0,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_3",
+      "arc_position": 5,
+      "arc_label": "Peterbot injouable en zone wars",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -8643,7 +8853,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 24,
+      "note_jour_raison": "Round décisif gagné contre Reet, correct sans pic fort",
+      "redacteur_description": "Peterbot remporte un round face à Reet, qui reconnaît en vocal qu'il n'a rien à redire."
     },
     {
       "filename": "clip_052_peterbot_score50_subs.mp4",
@@ -8712,9 +8925,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1ZsrmcH6jmDb6v-Tl5cw4nzRXEwUrOGqz/view",
       "chat_clip_url": "",
       "size_mb": 17.7,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-19_2",
+      "arc_position": 5,
+      "arc_label": "Peterbot règle ses comptes avec Zenn en token",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -8767,7 +8980,276 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "Zenn forcé de se dire fini, 21 s, drama anglophone",
+      "redacteur_description": "Peterbot exige que Zenn dise qu'il est moins fort et fini avant de rejoindre l'équipe ; Zenn s'exécute et Peterbot répond bon garçon."
     }
-  ]
+  ],
+  "redacteur": {
+    "sujet_du_jour": "Le sketch de Léo qui abandonne Izzi en pleine game et le craquage de ZetFar en cup skin, parce que l'actu du brief (annonce Revenja, finale trio) n'a aucun clip ce matin et que ces deux moments sont inédits.",
+    "titres": [
+      {
+        "titre": "POURQUOI LEO ABANDONNE IZZI EN PLEINE GAME ? 🤣 ZETFAR CRAQUE EN CUP SKIN 😡",
+        "accroche_1": {
+          "clip_id": "v6_cl_6778__leothecrack_1219",
+          "pourquoi": "Léo quitte la game en urgence puis avoue avoir bouché la cuvette : la question a sa réponse dans le clip.",
+          "existe": true,
+          "streamer": "leothecrack"
+        },
+        "accroche_2": {
+          "clip_id": "v6_cl_6190__zetfartv_1219",
+          "pourquoi": "ZetFar meurt seul et hurle qu'il en a marre de cette cup, phrase traçable dans la transcription.",
+          "existe": true,
+          "streamer": "zetfartv"
+        },
+        "angle": "croustillant"
+      },
+      {
+        "titre": "ZETFAR PROMET SON FACE REVEAL ? 🤔 SHXRK BLOQUE LE VAINQUEUR SUR TWITTER 🤣",
+        "accroche_1": {
+          "clip_id": "v6_cl_9809__zetfartv_1219",
+          "pourquoi": "Il dit qu'il fera son face reveal s'il se qualifie pour la LAN no build : info que personne n'a encore reprise.",
+          "existe": true,
+          "streamer": "zetfartv"
+        },
+        "accroche_2": {
+          "clip_id": "co_DifferentHealthyPlumBloodTrail-a74IfXec_EGhKH3Q__shxrkfnbr_1219",
+          "pourquoi": "Shxrk annonce que le gagnant de la dernière custom sera bloqué par lui sur Twitter.",
+          "existe": true,
+          "streamer": "shxrkfnbr"
+        },
+        "angle": "croustillant"
+      },
+      {
+        "titre": "SHXRK ÉLIMINE TOUT LE LOBBY SEUL 🤯 PETERBOT FORCE ZENN À SE DIRE FINI 😱",
+        "accroche_1": {
+          "clip_id": "co_TentativeDreamyKangarooDoggo-_71eieuKZJNTmFw-__shxrkfnbr_1219",
+          "pourquoi": "Victory Royale en endgame custom où il dit lui-même avoir juste tué tout le monde.",
+          "existe": true,
+          "streamer": "shxrkfnbr"
+        },
+        "accroche_2": {
+          "clip_id": "AntsyWittyBeaverHeyGuys-6wtiM5uyXJCxgQua",
+          "pourquoi": "Peterbot exige que Zenn dise qu'il est fini avant de jouer avec lui, et Zenn le dit.",
+          "existe": true,
+          "streamer": "peterbot"
+        },
+        "angle": "performance"
+      }
+    ],
+    "a_eviter": "Ne pas refaire les accroches génériques du type LE PIRE JOUEUR ou LE PIRE TRIO, ni l'angle Leo choqué par Tylio déjà proposé le 18/12, et ne pas titrer sur l'annonce Revenja sans clip pour la porter.",
+    "modele": "claude-fable-5-2",
+    "genere_le": "2026-12-19T14:26:33",
+    "plan": {
+      "titre_index": 1,
+      "titre": "POURQUOI LEO ABANDONNE IZZI EN PLEINE GAME ? 🤣 ZETFAR CRAQUE EN CUP SKIN 😡",
+      "duree_cible_min": 15,
+      "ossature": [
+        {
+          "position": 1,
+          "clip_id": "v6_cl_427__leothecrack_1219",
+          "streamer": "leothecrack",
+          "existe": true,
+          "role": "ouverture",
+          "pourquoi": "Léo en cam plein écran, compte à rebours et chat qui le démolit : se comprend seul et installe le personnage du titre."
+        },
+        {
+          "position": 2,
+          "clip_id": "co_community_dentoz-hrkd__stizo_1219",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Meilleure note du jour, une Victory Royale de Stizo pour lancer le gameplay."
+        },
+        {
+          "position": 3,
+          "clip_id": "OutstandingFrozenCougarRlyTho-sD6R79qAuc90z3GU",
+          "streamer": "leothecrack",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Top 1 du trio français casté par Léo, court et net, veille de finale trio."
+        },
+        {
+          "position": 4,
+          "clip_id": "co_FineTemperedLapwingPicoMause-Md_ETUE3h7ilEScv__peterbot_1219",
+          "streamer": "peterbot",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Le mantle réussi de Peterbot sur Zenn, plus gros pic de chat côté NA."
+        },
+        {
+          "position": 5,
+          "clip_id": "co_AmericanStrangeLobsterAMPEnergyCherry-2zX-Bo3hb8Qudgo8__peterbot_1219",
+          "streamer": "peterbot",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Double kill éclair de Peterbot, enchaîne sur le même streamer."
+        },
+        {
+          "position": 6,
+          "clip_id": "v6_cl_730__zetfartv_1219",
+          "streamer": "zetfartv",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "La cup skin de ZetFar démarre bien, top 1 à 16 kills : prépare son craquage."
+        },
+        {
+          "position": 7,
+          "clip_id": "co_TentativeDreamyKangarooDoggo-_71eieuKZJNTmFw-__shxrkfnbr_1219",
+          "streamer": "shxrkfnbr",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Shxrk gagne l'endgame custom presque seul, tête d'affiche et Victory Royale."
+        },
+        {
+          "position": 8,
+          "clip_id": "co_IgnorantBoringSquirrelTwitchRaid-w7H0eFZdvW4GZtPu__aussieantics_1219",
+          "streamer": "aussieantics",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Pump quasi 1v4 sur le trio de Peterbot, change de voix et de rythme."
+        },
+        {
+          "position": 9,
+          "clip_id": "co_ScrumptiousSoftSandwichKappaWealth-n2hwJD4XslXKXTS0__peterbot_1219",
+          "streamer": "peterbot",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "3v1 de Peterbot avec chambrage au vocal."
+        },
+        {
+          "position": 10,
+          "clip_id": "v6_cl_2884__leothecrack_1219",
+          "streamer": "leothecrack",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Léo et Izzi en wagers : présente le duo juste avant l'abandon."
+        },
+        {
+          "position": 11,
+          "clip_id": "v6_cl_6778__leothecrack_1219",
+          "streamer": "leothecrack",
+          "existe": true,
+          "role": "reponse",
+          "pourquoi": "La réponse à la question du titre : l'urgence, l'attente du chat, puis l'aveu de la cuvette."
+        },
+        {
+          "position": 12,
+          "clip_id": "v6_cl_6190__zetfartv_1219",
+          "streamer": "zetfartv",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Accroche 2 : ZetFar meurt seul et hurle qu'il en a marre de la cup."
+        },
+        {
+          "position": 13,
+          "clip_id": "co_GiftedJazzyHerbsFeelsBadMan-W8Cgi5Wp_6g-JIMO__asianjeff_1219",
+          "streamer": "asianjeff",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Victory Royale criée d'AsianJeff pour relancer après la rage."
+        },
+        {
+          "position": 14,
+          "clip_id": "co_TenaciousGrotesqueInternOSsloth-Fx89h5Thm3npqa0Y__peterbot_1219",
+          "streamer": "peterbot",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Headshot de Peterbot salué human aimbot, court."
+        },
+        {
+          "position": 15,
+          "clip_id": "co_VastKindRavenYouWHY-DWemAHG7szvMH8ep__peterbot_1219",
+          "streamer": "peterbot",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Triple spray en token, action dense."
+        },
+        {
+          "position": 16,
+          "clip_id": "co_WittySmallQueleaYee-xMWPBjlxZmHjk-f___peterbot_1219",
+          "streamer": "peterbot",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Cinq pompes sans tuer : respiration comique avant la fin."
+        },
+        {
+          "position": 17,
+          "clip_id": "co_GlutenFreeArbitraryPhoneSoonerLater-HZ24FWeUdEfd3E64__shxrkfnbr_1219",
+          "streamer": "shxrkfnbr",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Série de kills de Shxrk pour remonter l'intensité."
+        },
+        {
+          "position": 18,
+          "clip_id": "v6_cl_12027__zetfartv_1219",
+          "streamer": "zetfartv",
+          "existe": true,
+          "role": "chute",
+          "pourquoi": "ZetFar finit la soirée sur un top 1 avec Po et sa cape rouge : la revanche après le craquage."
+        }
+      ],
+      "reponse_du_titre": {
+        "clip_id": "v6_cl_6778__leothecrack_1219",
+        "streamer": "leothecrack",
+        "existe": true,
+        "minute_cible": 9.0
+      },
+      "remplissage": "Compléter avec les clips zone wars de Peterbot les mieux notés restants (round contre Reet, fight salué AI) et les kills customs de Shxrk."
+    },
+    "miniature": {
+      "source": "fable",
+      "titre": "POURQUOI LEO ABANDONNE IZZI EN PLEINE GAME ? 🤣 ZETFAR CRAQUE EN CUP SKIN 😡",
+      "gauche": {
+        "clip_id": "v6_cl_427__leothecrack_1219",
+        "streamer": "leothecrack",
+        "texte": "POURQUOI LEO ABANDONNE IZZI EN PLEINE GAME ?",
+        "punchline": "URGENCE EN GAME !",
+        "emoji": "🤣",
+        "expression": "embarrassed grimace, teeth clenched, eyes wide looking sideways as if about to rush out of the room",
+        "scene": "Fortnite snowy landscape with a character standing still and abandoned on a hill, pink trees in the background",
+        "palette": [
+          "sky blue",
+          "white",
+          "orange"
+        ],
+        "planche_case": 6,
+        "seconde": 73.76,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Léo en cam plein écran, de face, cheveux bouclés, t-shirt gris, regard légèrement baissé"
+      },
+      "droite": {
+        "clip_id": "v6_cl_6190__zetfartv_1219",
+        "streamer": "zetfartv",
+        "texte": "ZETFAR CRAQUE EN CUP SKIN",
+        "punchline": "J'EN AI MARRE !",
+        "emoji": "😡",
+        "expression": "angry frustrated shout, brows furrowed, jaw tight",
+        "scene": "Fortnite zero build endgame inside the purple storm, a lone character being eliminated near a snowy building",
+        "palette": [
+          "deep purple",
+          "magenta",
+          "icy white"
+        ],
+        "planche_case": 14,
+        "seconde": 199.89,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Lobby après la défaite : le personnage de ZetFar debout à côté de son mate, décor de Noël"
+      },
+      "element_jeu": null,
+      "idee_creative": "ZetFar n'a jamais montré son visage : aucun visage dans les clips du jour, la moitié droite utilise son personnage en jeu vu de près, seul dans la tempête violette. À gauche, Léo en gros plan devant son personnage resté immobile sur la neige, comme abandonné en pleine partie.",
+      "visage_manquant": "zetfartv (pas de face reveal : fournir son avatar de chaîne",
+      "idees_de_repli": [
+        "Droite : le skin Po de ZetFar avec sa cape rouge (c072, case 16) en version boudeuse, punchline C'EST HONTEUX !",
+        "Gauche : Léo case 8 de c018, doigts sur la moustache, punchline J'ARRIVE LE CHAT !"
+      ],
+      "ambiance": "Gauche lumineuse et comique, droite sombre et violette, contraste rire contre rage.",
+      "a_eviter": "Pas d'écran de lobby en fond, pas de toilettes montrées, pas deux fois la même expression, pas de visage inventé pour ZetFar.",
+      "assets_demandes": [
+        "Peely qui court pour sa vie"
+      ]
+    }
+  }
 }
