@@ -150,7 +150,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 19,
+      "note_jour_raison": "Léo sur Vico deux jours avant la séparation, mais talk",
+      "redacteur_description": "En pleine game, Léo explique que Vico a perdu du niveau avec sa pause et, selon la fiche, juge une séparation avec Malibuca impossible ; le chat réclame déjà le drop."
     },
     {
       "filename": "clip_001_mongraal_score90_subs.mp4",
@@ -217,9 +220,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1ay4SpsJwAPKsFtbnUwVnbh9ngg_B0p-b/view",
       "chat_clip_url": "",
       "size_mb": 29.2,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-23_2",
+      "arc_position": 1,
+      "arc_label": "LE RETOUR DE MONGRAAL : TOP 1, BUG ET GROS FIGHTS",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -260,7 +263,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 35,
+      "note_jour_raison": "Mongraal bugue le jeu et fait top 1, 63 vues",
+      "redacteur_description": "Mongraal déclenche un bug avec les pouvoirs de Doom, hurle qu'il a glitché le jeu et la partie se termine sur l'écran #1."
     },
     {
       "filename": "clip_006_momsyfnv2_score80.mp4",
@@ -371,7 +377,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "réaction FR au sujet du jour, talk sans transcription",
+      "redacteur_description": "En jouant, Momsy réagit à la fin du duo Malibuca-Vico, se dit en deuil et présente son stream comme un hommage."
     },
     {
       "filename": "clip_008_mongraal_score80_subs.mp4",
@@ -483,7 +492,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "moquerie sur Motor, contexte obscur pour le public FR",
+      "redacteur_description": "Dans un mini-jeu, Mongraal repère Motor dans le chat et jubile en annonçant qu'il a perdu 100k et s'est fait pirater son compte."
     },
     {
       "filename": "clip_003_rezonfn_score80_subs.mp4",
@@ -594,7 +606,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 28,
+      "note_jour_raison": "promet de l'aura puis meurt aussitôt, chute nette",
+      "redacteur_description": "Rezon promet au chat une action pleine d'aura pour prouver son niveau, attaque un joueur et se fait éliminer aussitôt sans mettre un dégât."
     },
     {
       "filename": "clip_007_mrsavage_score80_subs.mp4",
@@ -705,7 +720,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 18,
+      "note_jour_raison": "Victory Royale coachée par Savage, mais clip du 20/12",
+      "redacteur_description": "MrSavage coache son équipe sur la fin de partie en criant ses consignes et la mène à la Victory Royale ; le chat spamme les W."
     },
     {
       "filename": "clip_004_mongraal_score80_subs.mp4",
@@ -817,7 +835,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "anecdote talk sur ses écrans cassés",
+      "redacteur_description": "En jouant, Mongraal raconte avoir cassé plusieurs écrans pendant les cash cups solo, avec BloodX qui lui hurlait dans les oreilles."
     },
     {
       "filename": "clip_005_peterbot_score80_subs.mp4",
@@ -929,7 +950,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 46,
+      "note_jour_raison": "Peterbot survit de justesse, mur de OMG dans le chat",
+      "redacteur_description": "Peterbot se croit mort en plein combat de construction, se soigne au poisson, survit et crie oh my god ; le chat spamme OMG."
     },
     {
       "filename": "clip_004_zetfartv_score75_fan.mp4",
@@ -1046,7 +1070,10 @@
       "teaser_offset_sec": null,
       "seq_long_mode": "",
       "seq_span_sec": null,
-      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1aHSL64Ijj4XCUpbzjf0yvSNjP2Urm5fS"
+      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1aHSL64Ijj4XCUpbzjf0yvSNjP2Urm5fS",
+      "note_jour": 2,
+      "note_jour_raison": "repost TikTok fan, discussion de planning",
+      "redacteur_description": "En pleine partie, ZetFar explique à Rico qu'il a tout décalé pour leur tournage du samedi, y compris une demande de Wazz."
     },
     {
       "filename": "clip_003_mrsavage_score75_fan.mp4",
@@ -1163,7 +1190,10 @@
       "teaser_offset_sec": null,
       "seq_long_mode": "",
       "seq_span_sec": null,
-      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1qTGI6JLog16DMaJX0ymRTUI0ch8CNKyc"
+      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1qTGI6JLog16DMaJX0ymRTUI0ch8CNKyc",
+      "note_jour": 2,
+      "note_jour_raison": "repost TikTok fan, coaching confus",
+      "redacteur_description": "MrSavage règle des touches manette avec les joueurs qu'il coache pendant le tournoi de Tfue, puis une action sur un toit fait réagir le chat."
     },
     {
       "filename": "clip_002_mrsavage_score75_fan.mp4",
@@ -1280,7 +1310,10 @@
       "teaser_offset_sec": null,
       "seq_long_mode": "",
       "seq_span_sec": null,
-      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1KwaKnSjA7g0NeHBBXE5MWjKfx2yS6Jiq"
+      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1KwaKnSjA7g0NeHBBXE5MWjKfx2yS6Jiq",
+      "note_jour": 3,
+      "note_jour_raison": "repost TikTok fan, catégorie jamais gardée",
+      "redacteur_description": "En zéro build, MrSavage se fait poursuivre par un joueur aux pouvoirs de Doom et s'échappe pendant que le chat rit."
     },
     {
       "filename": "clip_001_zetfartv_score75_fan.mp4",
@@ -1397,7 +1430,10 @@
       "teaser_offset_sec": null,
       "seq_long_mode": "",
       "seq_span_sec": null,
-      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1lDV1m9KQ7aEqLzMIx3y3jNq0CcZtzdl4"
+      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1lDV1m9KQ7aEqLzMIx3y3jNq0CcZtzdl4",
+      "note_jour": 4,
+      "note_jour_raison": "repost TikTok fan du 19/12, pas de pic",
+      "redacteur_description": "En partie avec ses mates, ZetFar encaisse plusieurs gros tirs, tombe à 1 HP et peste contre les dégâts reçus."
     },
     {
       "filename": "clip_005_mrsavage_score75_fan.mp4",
@@ -1514,7 +1550,10 @@
       "teaser_offset_sec": null,
       "seq_long_mode": "",
       "seq_span_sec": null,
-      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1657lZDfUfy5V-TksDC7YdsiPdRMUaD8Y"
+      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1657lZDfUfy5V-TksDC7YdsiPdRMUaD8Y",
+      "note_jour": 2,
+      "note_jour_raison": "repost TikTok fan à 5 vues",
+      "redacteur_description": "MrSavage hésite à retirer son skin trop gros puis tombe sur un coffre rare, annoncé à 1 sur 10 000 par le chat."
     },
     {
       "filename": "clip_011_alibaba_rcm_score70.mp4",
@@ -1625,7 +1664,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "promesse de 20 kills puis mort immédiate, mais Alibaba rarement gardé",
+      "redacteur_description": "Alibaba promet 20 kills et aucune défaite, meurt dès l'atterrissage en Reload puis répète that doesn't count en réapparaissant."
     },
     {
       "filename": "clip_010_mongraal_score70_subs.mp4",
@@ -1737,7 +1779,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "annonce qu'il ne joue plus en compétition, mais talk",
+      "redacteur_description": "En plein 1v1, Mongraal explique ne plus vouloir jouer en compétition, qu'il juge trop chronophage et sans récompense."
     },
     {
       "filename": "clip_012_revenja_score70.mp4",
@@ -1805,9 +1850,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1Y3E1ySZ4hKmcnpdYs6udRAZ3aTw_b5N-/view",
       "chat_clip_url": "",
       "size_mb": 20.8,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-23_1",
+      "arc_position": 1,
+      "arc_label": "FINALE DU TRÔNE : XEY RENVERSE SHIDO, LE PERDANT CRAQUE",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1848,7 +1893,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "fin de la finale du trône, cast Revenja, chat moqueur",
+      "redacteur_description": "Xey bat Shido 5-3 en finale du trône en 1v1 ; Revenja crie victoire et le chat se moque du perdant, qu'il accuse de triche."
     },
     {
       "filename": "clip_016_alibaba_rcm_score70.mp4",
@@ -1960,7 +2008,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 21,
+      "note_jour_raison": "Victory Royale nette avec cri webcam, streamer peu gardé",
+      "redacteur_description": "Alibaba gagne un dernier combat en construction en Reload, la bannière Victory Royale s'affiche et il hurle à la webcam avant de lancer une emote."
     },
     {
       "filename": "clip_009_rezonfn_score70_subs.mp4",
@@ -2072,7 +2123,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "viewer et œuf cru, 96 vues mais hors Fortnite",
+      "redacteur_description": "En appel vidéo avec Rezon, un viewer s'écrase un œuf cru sur la tête face caméra ; Rezon et le chat éclatent de rire."
     },
     {
       "filename": "clip_015_mongraal_score70_subs.mp4",
@@ -2183,7 +2237,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "long avis sur les cash prizes, talk",
+      "redacteur_description": "Mongraal critique la baisse des cash prizes et se demande comment un pro peut en vivre sans gagner presque tous les tournois."
     },
     {
       "filename": "clip_013_venofn_score70_subs.mp4",
@@ -2295,7 +2352,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "Veno engueule son mate, streamer jamais gardé",
+      "redacteur_description": "Veno hurle sur son mate, trop bruyant en plein combat pour entendre l'adversaire, puis se fait éliminer et regarde la suite en spectateur."
     },
     {
       "filename": "clip_014_risezd_score70_subs.mp4",
@@ -2406,7 +2466,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "avis tranché sur Ritual et Veno, mercato NA",
+      "redacteur_description": "Rise s'indigne que Ritual ait choisi Veno plutôt que Cold pour jouer avec Peterbot et se demande s'il est drogué."
     },
     {
       "filename": "clip_017_revenja_score70.mp4",
@@ -2475,9 +2538,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1y_ZdxPSfnVf40eACz46RhGQ5FPXYxtBg/view",
       "chat_clip_url": "",
       "size_mb": 29.6,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-23_1",
+      "arc_position": 2,
+      "arc_label": "FINALE DU TRÔNE : XEY RENVERSE SHIDO, LE PERDANT CRAQUE",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -2518,7 +2581,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 17,
+      "note_jour_raison": "message d'insultes du perdant lu en live, mais lobby",
+      "redacteur_description": "Au lobby après la finale du trône, Revenja découvre le message rageur de Shido, battu 5-3, et le chat se moque du perdant."
     },
     {
       "filename": "clip_019_stizo__score60.mp4",
@@ -2630,7 +2696,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 63,
+      "note_jour_raison": "Stizo très gardé, fight commenté en avance puis danse, 94 vues",
+      "redacteur_description": "Stizo commente son combat en box en annonçant à l'avance les gestes de l'adversaire, danse pour le narguer, le fait paniquer et conclut que c'est le prime."
     },
     {
       "filename": "clip_018_rezonfn_score60_subs.mp4",
@@ -2741,7 +2810,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "visite de chambre en allemand, image floue",
+      "redacteur_description": "Rezon découvre en appel vidéo la chambre très sale d'un viewer et lui ordonne de ranger pendant que le chat s'indigne."
     },
     {
       "filename": "clip_021_alibaba_rcm_score60.mp4",
@@ -2853,7 +2925,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "mort à la 21e place, simple cri, 1 vue",
+      "redacteur_description": "Alibaba rate son tir, se fait éliminer à la 21e place et crie les mains sur la tête devant l'écran de fin."
     },
     {
       "filename": "clip_023_revenja_score60.mp4",
@@ -2965,7 +3040,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "cast peu lisible, chat perdu dans le règlement",
+      "redacteur_description": "En cast, Revenja se moque d'un joueur qui se fait passer pour une fille nommée Rose, puis s'exclame sur un kill et un tir à 180."
     },
     {
       "filename": "clip_020_vadeal_score60_subs.mp4",
@@ -3076,7 +3154,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "dispute d'argent en allemand au lobby, image fixe",
+      "redacteur_description": "Au lobby, Vadeal et ses mates s'accrochent en allemand sur un pari de 15 000 € lié à une qualification aux Worlds et sur d'anciennes dettes."
     },
     {
       "filename": "clip_022_kirillianfn1_score60_subs.mp4",
@@ -3188,7 +3269,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "fight d'équipe correct sans conclusion, clip du 15/12",
+      "redacteur_description": "Kirillian fonce sur une équipe en construction, annonce 150 de dégâts sur un adversaire et pousse ses mates à finir le combat."
     },
     {
       "filename": "clip_024_khanada__score60_subs.mp4",
@@ -3299,7 +3383,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "clutch salué par le chat mais Khanada gardé à 3 %",
+      "redacteur_description": "En tournoi trio, Khanada joue seul la fin de partie jusqu'à son élimination pendant que le chat salue son clutch."
     },
     {
       "filename": "clip_025_khanada__score60_subs.mp4",
@@ -3411,7 +3498,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "accusation de triche après une mort, 1 vue",
+      "redacteur_description": "Khanada se fait éliminer par un joueur qui utilise les pouvoirs de Doom et l'accuse plusieurs fois de tricher."
     },
     {
       "filename": "clip_026_venofn_score60_subs.mp4",
@@ -3522,7 +3612,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "mise au point sur Clix, drama NA parlé",
+      "redacteur_description": "En jouant, Veno revient sur le jour où il a demandé à Clix de ne pas streamer un tournoi et assure que l'argent n'était pas la raison."
     },
     {
       "filename": "clip_030_stizo__score60.mp4",
@@ -3633,7 +3726,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 49,
+      "note_jour_raison": "enchaînement de kills en box, Stizo réclame le respect",
+      "redacteur_description": "Stizo enchaîne les éliminations dans un combat en box serré, le chat envoie GG et OMG, puis il réclame du respect à ceux qui le disaient fini."
     },
     {
       "filename": "clip_031_alibaba_rcm_score60.mp4",
@@ -3744,7 +3840,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "craquage face cam plein écran, sans action de jeu",
+      "redacteur_description": "En webcam plein écran, Alibaba craque après des morts à répétition, accuse les stream snipers et dit retenir ses larmes ; le chat lui rappelle sa promesse de ne pas perdre."
     },
     {
       "filename": "clip_027_queasy_score60_subs.mp4",
@@ -3855,7 +3954,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "mort puis insultes au lobby, streamer jamais gardé",
+      "redacteur_description": "À court de matériaux, Queasy se fait éliminer en zone, retourne au lobby et insulte un joueur nommé Nako."
     },
     {
       "filename": "clip_028_risezd_score60_subs.mp4",
@@ -3967,7 +4069,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "anecdote longue sur son IGL, sans pic",
+      "redacteur_description": "En pleine partie, Risezd raconte comment son IGL l'a pressé de rentrer pour des scrims avant de s'endormir puis de partir voir Doomsday."
     },
     {
       "filename": "clip_029_rezonfn_score60_subs.mp4",
@@ -4079,7 +4184,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "backflip d'un viewer, sombre et hors jeu",
+      "redacteur_description": "En appel avec Rezon, un viewer annonce un backflip dans sa chambre pour mériter un meilleur setup ; Rezon doute et le chat s'inquiète."
     },
     {
       "filename": "clip_033_revenja_score60.mp4",
@@ -4148,9 +4256,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1ubxu_yuqUpRWxQNDUl-ZgnInBID_uugX/view",
       "chat_clip_url": "",
       "size_mb": 27.3,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-23_1",
+      "arc_position": 4,
+      "arc_label": "FINALE DU TRÔNE : XEY RENVERSE SHIDO, LE PERDANT CRAQUE",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -4191,7 +4299,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "égalisation 3-3 en finale, moment intermédiaire",
+      "redacteur_description": "Revenja caste la finale du trône : Xey place une décale puis une balle de pompe et revient à 3-3 contre Shido."
     },
     {
       "filename": "clip_032_revenja_score60.mp4",
@@ -4260,9 +4371,9 @@
       "drive_view_url": "https://drive.google.com/file/d/10nj6_UbqtJDuim4Jxpih-XoaMPicZqLD/view",
       "chat_clip_url": "",
       "size_mb": 21.5,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-23_1",
+      "arc_position": 3,
+      "arc_label": "FINALE DU TRÔNE : XEY RENVERSE SHIDO, LE PERDANT CRAQUE",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -4303,7 +4414,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "tir à 200 en finale du trône, cri de cast",
+      "redacteur_description": "Pendant la finale du trône en 1v1, un joueur place un tir à 200 après un escalier retourné et Revenja enchaîne les waouh."
     },
     {
       "filename": "clip_037_risezd_score60_subs.mp4",
@@ -4414,7 +4528,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "théorie mercato NA en écran de chargement",
+      "redacteur_description": "Rise expose sa théorie : Ritual et Peterbot utiliseraient Veno pour pousser Cold à se remettre au grind avant de reformer l'ancien trio."
     },
     {
       "filename": "clip_034_venofn_score60_subs.mp4",
@@ -4525,7 +4642,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "Veno démonte Cr1nge, pique sur un joueur XP42",
+      "redacteur_description": "Veno démonte le niveau de Cringe et affirme l'avoir mené 25-0 en off-spawn, dont une dizaine d'éliminations à la pioche."
     },
     {
       "filename": "clip_035_venofn_score60_subs.mp4",
@@ -4637,7 +4757,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "long avis sur un coach, talk",
+      "redacteur_description": "Veno juge Blood excellent coach et meilleur cerveau de Fortnite, critique son rôle trop large, puis un mate demande pourquoi il n'a rien gagné en quatre ans."
     },
     {
       "filename": "clip_036_risezd_score60_subs.mp4",
@@ -4748,7 +4871,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "rumeur de contest Higgs contre Clix, confus",
+      "redacteur_description": "En jouant, Rise raconte que Higgs veut atterrir à côté de Clix pour lui contester son drop et prédit un nettoyage."
     },
     {
       "filename": "clip_038_risezd_score60_subs.mp4",
@@ -4859,7 +4985,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "mate qui l'éjecte de la base, drôle mais 1 vue",
+      "redacteur_description": "En pleine partie, un coéquipier de Rise édite la construction et l'éjecte de la base ; Rise s'emporte contre lui."
     },
     {
       "filename": "clip_052_mongraal_score60_subs.mp4",
@@ -4971,7 +5100,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "doublon du sujet compétition, talk calme",
+      "redacteur_description": "Mongraal annonce des watch parties et quelques cash cups solo, mais ni FNCS ni gros tournois."
     },
     {
       "filename": "clip_055_mongraal_score60_subs.mp4",
@@ -5083,7 +5215,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "moquerie en mini-jeu, chat hilare mais hors Fortnite classique",
+      "redacteur_description": "Dans un mini-jeu, Mongraal se moque de Humza qui rate son saut vers la vitre et tombe ; le chat explose de rire."
     },
     {
       "filename": "clip_053_mongraal_score60_subs.mp4",
@@ -5194,7 +5329,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "plans du stream retour au lobby, talk statique",
+      "redacteur_description": "Au lobby en fin de stream retour, Mongraal détaille ses plans : pas de compétition hors cups solo et skins, plus de collabs et d'autres jeux."
     },
     {
       "filename": "clip_054_mongraal_score60_subs.mp4",
@@ -5262,9 +5400,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1422ysG_6r_cqpAD7RNVo2lK9kjpFKhjP/view",
       "chat_clip_url": "",
       "size_mb": 66.2,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-23_2",
+      "arc_position": 2,
+      "arc_label": "LE RETOUR DE MONGRAAL : TOP 1, BUG ET GROS FIGHTS",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -5305,7 +5443,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 31,
+      "note_jour_raison": "Victory Royale du retour de Mongraal, chat en W",
+      "redacteur_description": "Mongraal gagne un combat final en construction, la Victory Royale s'affiche, il crie yes et dit s'y remettre après un mois sans jouer."
     },
     {
       "filename": "clip_056_mongraal_score60_subs.mp4",
@@ -5417,7 +5558,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "onglet ASMR affiché par erreur, chat crie caught",
+      "redacteur_description": "En parcourant ses onglets, Mongraal laisse apparaître une vidéo d'ASMR de grattage de dos, panique en répétant non et le chat écrit caught."
     },
     {
       "filename": "clip_057_mongraal_score60_subs.mp4",
@@ -5485,9 +5629,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1mN7iFZ-vvnBUCK70C7NuJYSLXt43d6uD/view",
       "chat_clip_url": "",
       "size_mb": 72.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-23_2",
+      "arc_position": 3,
+      "arc_label": "LE RETOUR DE MONGRAAL : TOP 1, BUG ET GROS FIGHTS",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -5528,7 +5672,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 26,
+      "note_jour_raison": "fights commentés coup par coup, chat dit qu'il l'a encore",
+      "redacteur_description": "Mongraal enchaîne les combats en zone en annonçant chaque geste et ses dégâts jusqu'à 200, puis son stream coupe côté viewers."
     },
     {
       "filename": "clip_040_stizo__score50.mp4",
@@ -5639,7 +5786,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "annonce de maps GameWard, talk sans transcription",
+      "redacteur_description": "En jouant, Stizo annonce que des maps officielles GameWard pourraient sortir le jour de l'annonce du roster et qu'il y jouera avec Zosia et Nastro."
     },
     {
       "filename": "clip_039_rezonfn_score50_subs.mp4",
@@ -5751,7 +5901,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk sur Noël et sa montre",
+      "redacteur_description": "Rezon parle de Noël en jouant, puis passe en webcam plein écran pour montrer sa nouvelle montre au chat."
     },
     {
       "filename": "clip_042_alibaba_rcm_score50.mp4",
@@ -5862,7 +6015,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "râle anti stream snipers puis mort 25e, chat toxique",
+      "redacteur_description": "Alibaba peste contre les stream snipers, part en combat de construction et finit éliminé à la 25e place."
     },
     {
       "filename": "clip_043_twekfn_score50.mp4",
@@ -5974,7 +6130,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "panique en néerlandais, streamer inconnu de la chaîne",
+      "redacteur_description": "Twekfn panique en néerlandais auprès de son mate Sam pendant un combat en box, à vie très basse, jusqu'à son élimination."
     },
     {
       "filename": "clip_045_momsyfnv2_score50.mp4",
@@ -6086,7 +6245,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "Momsy battu par un viewer, petite vanne, pic faible",
+      "redacteur_description": "Momsy se fait éliminer en 1v1 par un viewer et plaisante sur ce tir qu'il se prend une fois tous les 10 ans."
     },
     {
       "filename": "clip_041_vadeal_score50_subs.mp4",
@@ -6198,7 +6360,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "mort en box puis râle, sans relief",
+      "redacteur_description": "Vadeal perd un combat en box puis répète en allemand qu'il lui faut une nouvelle équipe."
     },
     {
       "filename": "clip_050_stizo__score50.mp4",
@@ -6309,7 +6474,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 23,
+      "note_jour_raison": "Stizo réagit à Peterbot et répond à un viewer, léger",
+      "redacteur_description": "Devant une vidéo de Peterbot, Stizo apprend que le joueur streamera ses events, puis répond moi aussi à un viewer qui lui déclare ses sentiments."
     },
     {
       "filename": "clip_044_asianjeff_score50_subs.mp4",
@@ -6420,7 +6588,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "découverte d'un skin au casier, aucun gameplay",
+      "redacteur_description": "Dans le casier, AsianJeff fait défiler les styles du skin Kim Kardashian et s'exclame sur le débardeur et les bottes."
     },
     {
       "filename": "clip_046_venofn_score50_subs.mp4",
@@ -6532,7 +6703,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "226 vues mais Veno jamais gardé, contexte Clix",
+      "redacteur_description": "Entre deux rounds, Veno demande plusieurs fois aux fans de Clix présents sur son stream d'arrêter, en leur assurant que tout va bien."
     },
     {
       "filename": "clip_047_k1ng_score50_subs.mp4",
@@ -6644,7 +6818,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "anecdote en espagnol et aboiement, peu lisible pour le public FR",
+      "redacteur_description": "Pendant que K1ng raconte les rues de São Paulo la nuit, un coéquipier se met à aboyer et K1ng lui demande des explications en pleine partie."
     },
     {
       "filename": "clip_051_jannisz_score50_subs.mp4",
@@ -6756,7 +6933,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "mort surprise en zone, streamer jamais gardé",
+      "redacteur_description": "JannisZ se bat en construction dans la zone, se fait surprendre et éliminer, puis reste incrédule devant l'écran de fin."
     },
     {
       "filename": "clip_048_kirillianfn1_score50_subs.mp4",
@@ -6867,7 +7047,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "monologue sur un étirement, image fixe",
+      "redacteur_description": "Avant le début de partie, Kirillian explique très sérieusement une méthode d'étirement censée faire gagner un pouce de taille."
     },
     {
       "filename": "clip_049_jannisz_score50_subs.mp4",
@@ -6978,7 +7161,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "streamer allemand inconnu, kill banal et cri",
+      "redacteur_description": "JannisZ élimine un adversaire dans une box, constate qu'il n'avait aucun bouclier et pousse un long cri."
     },
     {
       "filename": "clip_058_revenja_score50.mp4",
@@ -7046,9 +7232,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1YsjAkKGlz-Waz1jVmFFSLLrDeQ3yjVo1/view",
       "chat_clip_url": "",
       "size_mb": 60.0,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-23_1",
+      "arc_position": 5,
+      "arc_label": "FINALE DU TRÔNE : XEY RENVERSE SHIDO, LE PERDANT CRAQUE",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -7089,7 +7275,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "début de finale, cri sans action claire",
+      "redacteur_description": "Pendant le 1v1 de Shido en finale du trône, Revenja envoie balader un viewer puis pousse un long cri tandis que le chat crie au cheat."
     },
     {
       "filename": "clip_060_rezonfn_score50_subs.mp4",
@@ -7200,7 +7389,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk sur son skin impossible",
+      "redacteur_description": "En jouant, Rezon explique qu'il n'aura jamais son propre skin dans Fortnite, selon lui impossible pour un créateur allemand."
     },
     {
       "filename": "clip_059_risezd_score50_subs.mp4",
@@ -7311,7 +7503,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk décousu sur Acorn et les IGL",
+      "redacteur_description": "En 2v1 réaliste, Rise défend le niveau d'Acorn puis se proclame meilleur IGL de sa région en combat ; son mate le contredit."
     },
     {
       "filename": "clip_064_rezonfn_score50_subs.mp4",
@@ -7422,7 +7617,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "visite d'un balcon dans le noir, rien de lisible",
+      "redacteur_description": "Rezon visite en appel vidéo la chambre d'un viewer et s'exclame en découvrant le grand balcon attenant ; l'image est très sombre."
     },
     {
       "filename": "clip_062_rezonfn_score50_subs.mp4",
@@ -7533,7 +7731,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "promesse en l'air, pas de pic",
+      "redacteur_description": "Rezon promet que si ses maps atteignent 100 000 joueurs en 2027, il pleurera, twerkera en live et offrira une voiture à chacun."
     },
     {
       "filename": "clip_063_rezonfn_score50_subs.mp4",
@@ -7644,7 +7845,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "page web à l'écran, risque d'adresse affichée",
+      "redacteur_description": "En ouvrant une page Amazon en direct, Rezon panique parce qu'il a failli afficher son adresse, puis se déconnecte de son compte."
     },
     {
       "filename": "clip_065_rezonfn_score50_subs.mp4",
@@ -7755,7 +7959,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "anecdote puis tir de loin, chat vide",
+      "redacteur_description": "Rezon se moque des joueurs qui réclament de l'argent pour jouer en duo, puis lâche un oh mein Gott après un tir de loin."
     },
     {
       "filename": "clip_067_alibaba_rcm_score50.mp4",
@@ -7866,7 +8073,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "blabla face cam sur Speed, hors jeu",
+      "redacteur_description": "Face caméra, Alibaba dit rêver d'une collab avec Speed et vouloir l'embrasser, puis supplie le chat d'oublier et de ne pas clipper."
     },
     {
       "filename": "clip_061_rezonfn_score50_subs.mp4",
@@ -7978,7 +8188,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk défensif sur ses stats",
+      "redacteur_description": "Rezon répond à ceux qui le disent fini : il affirme avoir eu les meilleures stats de la dernière cup avec Qerz et trouver le jeu ennuyeux."
     },
     {
       "filename": "clip_066_rezonfn_score50_subs.mp4",
@@ -8090,7 +8303,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "annonce un kill et meurt de peu, chat absent",
+      "redacteur_description": "En custom Reload duo, Rezon annonce qu'il va tuer un adversaire, l'attaque dans sa box en zone et finit éliminé de peu."
     },
     {
       "filename": "clip_068_venofn_score50_subs.mp4",
@@ -8202,7 +8418,275 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "analyse de spot de Bugha, talk",
+      "redacteur_description": "En s'entraînant au build, Veno explique que Bugha ne changerait de spot que si son équipe se faisait dominer à l'atterrissage."
     }
-  ]
+  ],
+  "redacteur": {
+    "sujet_du_jour": "Le retour de Mongraal (top 1, bug du jeu) porté par le show de Stizo, parce que le sujet mercato Vico-Malibuca n'existe ce matin qu'en clips talk, que Silixio ne garde presque jamais et qui ne peuvent pas tenir un plan.",
+    "titres": [
+      {
+        "titre": "MONGRAAL DE RETOUR CASSE LE JEU ? 🤯 STIZO HUMILIE SON ADVERSAIRE EN DANSANT 🤣",
+        "accroche_1": {
+          "clip_id": "co_DignifiedBrainyCrabsRuleFive-fnSL0zfjft4GO36f__mongraal_1223",
+          "pourquoi": "Mongraal, de retour en stream, déclenche un bug avec les pouvoirs de Doom, crie qu'il a glitché le jeu et finit top 1.",
+          "existe": true,
+          "streamer": "mongraal"
+        },
+        "accroche_2": {
+          "clip_id": "co_LongTangibleMallardNinjaGrumpy-sl5VK-0WX8yr-KLb__stizo_1223",
+          "pourquoi": "Stizo annonce les gestes de son adversaire, danse devant lui et le fait paniquer : la meilleure note du jour.",
+          "existe": true,
+          "streamer": "stizo_"
+        },
+        "angle": "performance"
+      },
+      {
+        "titre": "LEO : MALIBUCA NE LÂCHERA JAMAIS VICO... 😱 MOMSY EN DEUIL DU DUO 😢",
+        "accroche_1": {
+          "clip_id": "co_VictoriousColorfulHerdThunBeast-VbBNki2qIMpDrFX1__leothecrack_1223",
+          "pourquoi": "Deux jours avant l'annonce de Rax, Léo jugeait la séparation impossible : une prédiction que personne n'a revue.",
+          "existe": true,
+          "streamer": "leothecrack"
+        },
+        "accroche_2": {
+          "clip_id": "co_DullEasyPigeonANELE-nEVK-OJE1jZbk4uo__momsyfnv2_1223",
+          "pourquoi": "Momsy réagit à chaud à la fin du duo, se dit en deuil et dédie son stream : la réaction d'un joueur FR.",
+          "existe": true,
+          "streamer": "momsyfnv2"
+        },
+        "angle": "actu"
+      },
+      {
+        "titre": "REVENJA CHOQUÉ PAR LE MESSAGE DU FINALISTE 😱 MONGRAAL : LA COMPÉTITION C'EST FINI ? 🤔",
+        "accroche_1": {
+          "clip_id": "co_JoyousCarefulCoffeeOSkomodo-s1lzlCHzNV_Dp4zb__revenja_1223",
+          "pourquoi": "Battu 5-3 en finale du trône et accusé de cheat par le chat, Shido envoie un message rageur que Revenja découvre en live.",
+          "existe": true,
+          "streamer": "revenja"
+        },
+        "accroche_2": {
+          "clip_id": "co_StupidDrabFennelTBTacoLeft-kiRDj3jJzffruECV__mongraal_1223",
+          "pourquoi": "Mongraal dit en plein 1v1 qu'il ne veut plus jouer en compétition, trop chronophage et sans récompense.",
+          "existe": true,
+          "streamer": "mongraal"
+        },
+        "angle": "croustillant"
+      }
+    ],
+    "a_eviter": "Ne pas refaire un titre mercato générique ni une accroche sur une info déjà partout sur Twitter (le trio de Rax, le drop de Vico tel quel), et pas de joueur secondaire en tête comme le 18/12 : garder une tête connue et ce que seul le clip montre.",
+    "modele": "claude-fable-5-2",
+    "genere_le": "2026-12-23T06:34:23",
+    "plan": {
+      "titre_index": 1,
+      "titre": "MONGRAAL DE RETOUR CASSE LE JEU ? 🤯 STIZO HUMILIE SON ADVERSAIRE EN DANSANT 🤣",
+      "duree_cible_min": 15,
+      "ossature": [
+        {
+          "position": 1,
+          "clip_id": "co_CharmingFreezingStorkKappaClaus-awVNxgzt2Cf2XmER__mongraal_1223",
+          "streamer": "mongraal",
+          "existe": true,
+          "role": "ouverture",
+          "pourquoi": "Victory Royale immédiate et Mongraal qui dit s'y remettre après un mois : le retour se comprend seul."
+        },
+        {
+          "position": 2,
+          "clip_id": "co_LongTangibleMallardNinjaGrumpy-sl5VK-0WX8yr-KLb__stizo_1223",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Accroche 2 et meilleure note : Stizo annonce tout puis danse, on rit dès la deuxième minute."
+        },
+        {
+          "position": 3,
+          "clip_id": "co_ProudRockyPlumberBrokeBack-UI0d-3DLDgGjXYr5__stizo_1223",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Même stream, Stizo enchaîne les kills et réclame le respect : prolonge le bloc."
+        },
+        {
+          "position": 4,
+          "clip_id": "co_FairSecretiveCamelSuperVinlin-3g-UV-6E750nLUvK__peterbot_1223",
+          "streamer": "peterbot",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Survie de justesse de Peterbot avec le chat en OMG : pic de tension."
+        },
+        {
+          "position": 5,
+          "clip_id": "co_EnticingExuberantButterTBTacoLeft-4y4QvjOhm6Ay-faC__rezonfn_1223",
+          "streamer": "rezonfn",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Rezon promet de l'aura et meurt aussitôt : respiration comique courte."
+        },
+        {
+          "position": 6,
+          "clip_id": "co_BumblingPeppyTriangleEleGiggle-Hq9n1vJALb9oIwsD__mongraal_1223",
+          "streamer": "mongraal",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Mongraal commente ses fights coup par coup : il a encore le niveau, ça prépare la réponse."
+        },
+        {
+          "position": 7,
+          "clip_id": "co_TenderSlickTireHassaanChop-UqFAzb22ysSIuOJO__revenja_1223",
+          "streamer": "revenja",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Lance le bloc finale du trône avec le tir à 200 et les waouh de Revenja."
+        },
+        {
+          "position": 8,
+          "clip_id": "co_EvilSucculentEggImGlitch-1-KgrBNi_UN2lwy-__revenja_1223",
+          "streamer": "revenja",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Xey revient à 3-3 : fait monter l'enjeu de la finale."
+        },
+        {
+          "position": 9,
+          "clip_id": "co_DependablePuzzledSnakeRedCoat-70mSzamQSy9xD_0Y__revenja_1223",
+          "streamer": "revenja",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Xey gagne 5-3 et Revenja crie victoire : dénouement de la finale."
+        },
+        {
+          "position": 10,
+          "clip_id": "co_JoyousCarefulCoffeeOSkomodo-s1lzlCHzNV_Dp4zb__revenja_1223",
+          "streamer": "revenja",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Le message rageur du perdant découvert en live : la chute croustillante du bloc Revenja."
+        },
+        {
+          "position": 11,
+          "clip_id": "co_DignifiedBrainyCrabsRuleFive-fnSL0zfjft4GO36f__mongraal_1223",
+          "streamer": "mongraal",
+          "existe": true,
+          "role": "reponse",
+          "pourquoi": "Réponse au titre : Mongraal bugue vraiment le jeu avec Doom et finit top 1."
+        },
+        {
+          "position": 12,
+          "clip_id": "co_WrongExuberantLouseVoteYea-W3asLF6eJtRYfvXV__stizo_1223",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Stizo réagit à Peterbot puis répond à la déclaration d'un viewer : sourire rapide."
+        },
+        {
+          "position": 13,
+          "clip_id": "co_SuspiciousStrangeWombatBibleThump-aDHWmwupl4eYk2iB__alibabarcm_1223",
+          "streamer": "alibaba_rcm",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Victory Royale d'Alibaba avec son cri à la webcam : relance l'énergie."
+        },
+        {
+          "position": 14,
+          "clip_id": "co_FriendlyIgnorantMilkBudStar-dPj4dbyTsHuS3vwQ__mrsavage_1223",
+          "streamer": "mrsavage",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Top 1 coaché à la voix par MrSavage : ajoute un visage connu de la chaîne."
+        },
+        {
+          "position": 15,
+          "clip_id": "co_KindJollyMochaLitFam-hwZOw73mPawuqhjI__momsyfnv2_1223",
+          "streamer": "momsyfnv2",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Momsy battu par un viewer et bon joueur : présence FR avant la fin."
+        },
+        {
+          "position": 16,
+          "clip_id": "co_BrightApatheticOcelotDansGame-u2k9m9d-HWj2bWx4__alibabarcm_1223",
+          "streamer": "alibaba_rcm",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Alibaba promet 20 kills et meurt à l'atterrissage : dernier gag avant la chute."
+        },
+        {
+          "position": 17,
+          "clip_id": "co_ManlyHeadstrongJalapenoPanicVis-iTs8cKSVVPNfEZO4__mongraal_1223",
+          "streamer": "mongraal",
+          "existe": true,
+          "role": "chute",
+          "pourquoi": "L'onglet ASMR de Mongraal affiché par erreur : on finit sur un rire et sur la tête d'affiche du titre."
+        }
+      ],
+      "reponse_du_titre": {
+        "clip_id": "co_DignifiedBrainyCrabsRuleFive-fnSL0zfjft4GO36f__mongraal_1223",
+        "streamer": "mongraal",
+        "existe": true,
+        "minute_cible": 9.0
+      },
+      "remplissage": "Compléter avec les autres fights corrects du lot (Kirillian, Khanada, la fin de partie de Rezon) et, si Silixio veut un mot sur l'actu mercato, quelques secondes de Léo ou de Momsy sur Vico en transition."
+    },
+    "miniature": {
+      "source": "fable",
+      "titre": "MONGRAAL DE RETOUR CASSE LE JEU ? 🤯 STIZO HUMILIE SON ADVERSAIRE EN DANSANT 🤣",
+      "gauche": {
+        "clip_id": "co_CharmingFreezingStorkKappaClaus-awVNxgzt2Cf2XmER__mongraal_1223",
+        "streamer": "mongraal",
+        "texte": "MONGRAAL DE RETOUR CASSE LE JEU ?",
+        "punchline": "J'AI CASSÉ LE JEU !!",
+        "emoji": "🤯",
+        "expression": "wide-eyed disbelief, mouth slightly open, leaning toward the screen",
+        "scene": "Fortnite storm zone at night with purple sky, a glitched hooded Doom character floating mid-air, a #1 placement graphic visible",
+        "palette": [
+          "deep purple",
+          "neon green",
+          "white"
+        ],
+        "planche_case": 1,
+        "seconde": 0.0,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Petite webcam de Mongraal en haut à gauche, de face, pendant un combat en construction"
+      },
+      "droite": {
+        "clip_id": "co_LongTangibleMallardNinjaGrumpy-sl5VK-0WX8yr-KLb__stizo_1223",
+        "streamer": "stizo_",
+        "texte": "STIZO HUMILIE SON ADVERSAIRE EN DANSANT",
+        "punchline": "PETITE DANSE",
+        "emoji": "🤣",
+        "expression": "cheeky confident grin, one eyebrow raised, looking straight at the camera",
+        "scene": "Fortnite daytime box fight, a yellow-suited character dancing in front of a wooden and brick box with an opponent trapped inside",
+        "palette": [
+          "warm orange",
+          "sky blue",
+          "yellow"
+        ],
+        "planche_case": 1,
+        "seconde": 0.0,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Petite webcam de Stizo en haut à gauche, de face, son personnage en skin jaune sur l'herbe"
+      },
+      "element_jeu": {
+        "clip_id": "co_DignifiedBrainyCrabsRuleFive-fnSL0zfjft4GO36f__mongraal_1223",
+        "streamer": "mongraal",
+        "planche_case": 4,
+        "seconde": 22.25,
+        "description": "écran de fin #1 après le bug de Mongraal"
+      },
+      "idee_creative": "Les deux webcams sont très petites dans les planches : il faut des photos nettes des deux streamers, celle de Mongraal en priorité. À gauche un personnage encapuchonné figé en l'air dans la zone violette avec le #1, à droite un personnage qui danse devant une box fermée.",
+      "visage_manquant": "mongraal",
+      "idees_de_repli": [
+        "Gauche : Mongraal poing serré devant la bannière Victory Royale de son premier top 1 du retour ; droite inchangée.",
+        "Droite : Stizo doigt pointé vers une box en briques d'où dépasse la pioche de l'adversaire ; gauche inchangée."
+      ],
+      "ambiance": "Gauche sombre et électrique, violet de zone ; droite lumineuse et moqueuse, plein jour ; émotion dominante : stupeur puis rire.",
+      "a_eviter": "Pas d'écran de lobby ni de menu, pas deux bouches grandes ouvertes, pas d'effet magique autour du personnage bugué, pas de mains sur la tête.",
+      "assets_demandes": [
+        "Graphique « #1 »",
+        "Bannière Victory Royale (actuelle)"
+      ]
+    }
+  }
 }
