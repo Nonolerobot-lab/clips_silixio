@@ -143,7 +143,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 23,
+      "note_jour_raison": "Clip commu de Stizo, élimination puis écran de rang",
+      "redacteur_description": "Clip communautaire tiré du stream de Stizo : fight sur des rampes en bois, écran d'élimination puis animation de progression de rang."
     },
     {
       "filename": "clip_001_dentoz-ysp5_score95_community_pro.mp4",
@@ -252,7 +255,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 27,
+      "note_jour_raison": "Clip commu de Stizo avec Victory Royale, sans résumé ni voix",
+      "redacteur_description": "Clip envoyé par la communauté depuis le stream de Stizo : séquence en vue à la première personne dans un décor glacé, qui se termine sur une Victory Royale."
     },
     {
       "filename": "clip_001_01-23-14_score89_v6_drama.mp4",
@@ -321,9 +327,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1vy31LZjWQ8XJHWeQ-O4cWFedUCwLmork/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1aliEEGibCdk6OLpZ_NLv2epB7nNLTEdt&export=download&confirm=t",
       "size_mb": 235.0,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-25_1",
+      "arc_position": 6,
+      "arc_label": "WaZz et Dizo : le matin de Noël qui tourne à l'enfer",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -413,7 +419,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 26,
+      "note_jour_raison": "Coup de gueule contre Epic et imitation des développeurs",
+      "redacteur_description": "Tué par un pompe d'immuable, WaZz accuse Epic de favoriser les mauvais joueurs et imite des développeurs de 56 ans devant la killcam."
     },
     {
       "filename": "clip_002_00-26-22_score86_v6_drama.mp4",
@@ -482,9 +491,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1gya8yiAYqMXNRVge1KvEFI4D1bn3vm6p/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1kduiXQCB5pXBgld4U14EWl-2Rv5XQqZh&export=download&confirm=t",
       "size_mb": 124.9,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-25_1",
+      "arc_position": 2,
+      "arc_label": "WaZz et Dizo : le matin de Noël qui tourne à l'enfer",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -546,7 +555,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 41,
+      "note_jour_raison": "Leak de la vente d'un joueur HavoK, chat en panique",
+      "redacteur_description": "En pleine game, WaZz annonce que des discussions vont peut-être s'ouvrir pour la vente d'un joueur inattendu. Le chat cite Idrop, Pixie ou Wox et WaZz parle d'une opportunité pour ce joueur."
     },
     {
       "filename": "clip_003_00-35-35_score85_v6_funny.mp4",
@@ -670,7 +682,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 25,
+      "note_jour_raison": "Anecdote du faux compte, chute drôle, chat mort de rire",
+      "redacteur_description": "Au lobby puis en début de game, WaZz raconte être allé sous faux compte chez un petit streamer HvK qui cite Zetfar et Grimz comme casters préférés, jamais lui."
     },
     {
       "filename": "clip_004_00-56-40_score84_v6_hype.mp4",
@@ -739,9 +754,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1Fl2EdZlzda61oKG50sWTEMf4ItWWWmyT/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1QPwPTk9k-aT_V6tT0VD8dalwqdcDSqSK&export=download&confirm=t",
       "size_mb": 309.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-25_1",
+      "arc_position": 5,
+      "arc_label": "WaZz et Dizo : le matin de Noël qui tourne à l'enfer",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -851,7 +866,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 33,
+      "note_jour_raison": "Seul top 1 du stream de WaZz, kill au chargeur",
+      "redacteur_description": "WaZz tue un adversaire en lançant son chargeur, meurt piégé par sa bulle, refuse d'aider Dizo puis le duo bat des immuables et décroche le top 1."
     },
     {
       "filename": "clip_009_00-31-44_score80_v6_funny.mp4",
@@ -920,9 +938,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1Cquev4-Ud_XGdIupBT7t9URWpSHVUERh/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1JLp8EkDdgiFSH21KVTtwOR8cwWOTk6fV&export=download&confirm=t",
       "size_mb": 260.8,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-25_1",
+      "arc_position": 3,
+      "arc_label": "WaZz et Dizo : le matin de Noël qui tourne à l'enfer",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1032,7 +1050,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 20,
+      "note_jour_raison": "Six minutes de duo chaotique, pic de chat fort",
+      "redacteur_description": "WaZz laisse filer un adversaire à 1 HP, place un tir à 160, plaisante sur un mariage par Elvis puis le duo meurt faute de matériaux et s'accuse."
     },
     {
       "filename": "clip_004_aussieantics_score80_subs.mp4",
@@ -1144,7 +1165,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 19,
+      "note_jour_raison": "1v2 final avec réaction caméra des casteuses, pic de chat net",
+      "redacteur_description": "Une joueuse seule gagne un 1v2 final contre deux adversaires qui paniquent. AussieAntics répète qu'ils ont craqué sous la pression et les co-casteuses réagissent face caméra."
     },
     {
       "filename": "clip_002_k1ng_score80_subs.mp4",
@@ -1255,7 +1279,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "K1ng hurle sur le Père Noël, drôle mais en espagnol",
+      "redacteur_description": "Dans le lobby, K1ng hurle non en boucle quand on révèle en vocal la vérité sur le Père Noël, puis la blague dérape sur Epstein."
     },
     {
       "filename": "clip_001_aussieantics_score80_subs.mp4",
@@ -1324,9 +1351,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1kx8GxwWqTMBb5ZSkzxO9jz6Bb9WC4ir4/view",
       "chat_clip_url": "",
       "size_mb": 7.2,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-25_2",
+      "arc_position": 1,
+      "arc_label": "Lucka écrase le tournoi féminin",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1367,7 +1394,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "VR nette mais tournoi féminin du 16/12, cast anglais",
+      "redacteur_description": "Lucka, à court de matériaux, gagne la fin de partie d'un tournoi féminin casté par AussieAntics. La bannière Victory Royale s'affiche, le chat salue ses games à plus de 12 kills."
     },
     {
       "filename": "clip_003_aussieantics_score80_subs.mp4",
@@ -1436,9 +1466,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1JStHsSOSSQKo5npubVpIeCkqyOatq6co/view",
       "chat_clip_url": "",
       "size_mb": 11.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-25_2",
+      "arc_position": 2,
+      "arc_label": "Lucka écrase le tournoi féminin",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1479,7 +1509,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 17,
+      "note_jour_raison": "Top 1 à 17 kills de Lucka, chat impressionné, clip daté",
+      "redacteur_description": "Lucka conclut une partie à 17 kills par une Victory Royale pendant que les casteurs citent Thanos. Le chat la compare à Peterbot."
     },
     {
       "filename": "clip_005_aussieantics_score80_subs.mp4",
@@ -1591,7 +1624,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "Fin de partie confuse, noms inconnus du public français",
+      "redacteur_description": "Fran tente un clutch en fin de zone mais tombe sans matériaux, et l'équipe de Daya prend la Victory Royale. AussieAntics croit d'abord que Fran a gagné."
     },
     {
       "filename": "clip_006_aussieantics_score80_subs.mp4",
@@ -1702,7 +1738,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "Drama Peterbot en anglais, écran de carte fixe, daté 14/12",
+      "redacteur_description": "AussieAntics explique devant une carte fixe comment Peterbot change de trio à répétition. Il se demande quand cela se retournera contre lui."
     },
     {
       "filename": "clip_035_aussieantics_score80_subs.mp4",
@@ -1814,7 +1853,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 29,
+      "note_jour_raison": "Shxrk, T3eny et Pixie gagnent EU puis NA, chat explose",
+      "redacteur_description": "AussieAntics caste la fin de la finale NA et annonce que Shxrk, T3eny et Pixie gagnent les finales de Cash Cup EU et NA le même jour. Le chat spamme EU ON TOP."
     },
     {
       "filename": "clip_010_00-50-21_score78_v6_funny.mp4",
@@ -1883,9 +1925,9 @@
       "drive_view_url": "https://drive.google.com/file/d/142CdODnqEqOOU5x6brdIntiuUeN0S1LO/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1_jjy4Z-GwssGaZevbzOhYp2LuSkJ_-M_&export=download&confirm=t",
       "size_mb": 214.7,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-25_1",
+      "arc_position": 4,
+      "arc_label": "WaZz et Dizo : le matin de Noël qui tourne à l'enfer",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -1979,7 +2021,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 19,
+      "note_jour_raison": "Dizo zéro top 1, chute au lobby, cinq minutes",
+      "redacteur_description": "WaZz meurt après avoir touché tout le monde et s'en prend à Dizo qui retourne encore au lobby. Au menu, il découvre que Dizo n'a aucun top 1 cette saison."
     },
     {
       "filename": "clip_011_00-18-11_score77_v6_funny.mp4",
@@ -2048,9 +2093,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1pnejDDndtHRilYfhqg9rHGu0xGY5Z2kB/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1hAdzc4BJRndyGGir_hgGIm9N8BftqmDk&export=download&confirm=t",
       "size_mb": 53.4,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-25_1",
+      "arc_position": 1,
+      "arc_label": "WaZz et Dizo : le matin de Noël qui tourne à l'enfer",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -2111,7 +2156,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 24,
+      "note_jour_raison": "WaZz rate tout en première game, clippé deux fois",
+      "redacteur_description": "Sur sa première game, WaZz rate toutes ses balles, se fait éliminer dans une maison et ouvre le menu de signalement. Il accuse ses mains congelées."
     },
     {
       "filename": "clip_012_01-31-33_score77_v6_funny.mp4",
@@ -2180,9 +2228,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1rSVCIAaLM0DVoyPSydoTGmnFJBoV1CQh/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1XRrSQ-rGVCtdvJri-eQJoM4_QLpbS0Rp&export=download&confirm=t",
       "size_mb": 224.2,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-25_1",
+      "arc_position": 7,
+      "arc_label": "WaZz et Dizo : le matin de Noël qui tourne à l'enfer",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -2260,7 +2308,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 12,
+      "note_jour_raison": "Fin de stream longue, mort puis vanne sur Noël",
+      "redacteur_description": "Dernier essai : WaZz atterrit mal, tombe à court de balles, meurt et déclare son 24 décembre ruiné quand le chat lui souhaite un joyeux Noël."
     },
     {
       "filename": "clip_013_01-16-23_score76_v6_talk.mp4",
@@ -2401,7 +2452,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 4,
+      "note_jour_raison": "Talk de quatre minutes, catégorie presque jamais gardée",
+      "redacteur_description": "En jouant, WaZz et Dizo racontent leurs lives YouTube de 6h30 en 2018 et la technique de la fin de game à 6h50 pour passer de 1000 à 5000 viewers."
     },
     {
       "filename": "clip_014_01-26-31_score76_v6_funny.mp4",
@@ -2533,7 +2587,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 14,
+      "note_jour_raison": "Théorie des pseudos puis mort absurde, clippé une fois",
+      "redacteur_description": "WaZz imagine comment des viewers ont choisi les pseudos HavoK Tracteur et HvK Radiateur, puis meurt poussé du haut d'un bâtiment."
     },
     {
       "filename": "clip_015_00-22-44_score72_v6_funny.mp4",
@@ -2652,7 +2709,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 12,
+      "note_jour_raison": "Vanne sur Dizo pendant une course, peu d'action",
+      "redacteur_description": "En courant sur la carte de nuit, WaZz demande au chat combien il faudrait le payer pour jouer avec Dizo. Les montants s'envolent dans le chat."
     },
     {
       "filename": "clip_016_00-42-03_score71_v6_funny.mp4",
@@ -2793,7 +2853,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 12,
+      "note_jour_raison": "WaZz charrie Dizo sur ses dégâts, redite du duo",
+      "redacteur_description": "WaZz enchaîne les touches, reproche à Dizo de ne toucher personne, meurt puis compare les dégâts au lobby."
     },
     {
       "filename": "clip_017_00-44-15_score70_v6_funny.mp4",
@@ -2912,7 +2975,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 9,
+      "note_jour_raison": "Discussion Miami contre Paris dans le bus, peu visuel",
+      "redacteur_description": "Pendant le bus, WaZz propose Miami à Dizo qui refuse à cause de la foule et compare la ville à Paris. WaZz s'indigne."
     },
     {
       "filename": "clip_009_k1ng_score70_subs.mp4",
@@ -3024,7 +3090,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "Talk mercato hispanophone dans le lobby",
+      "redacteur_description": "Dans le lobby, un mate évoque le futur trio et un départ en Europe ; K1ng lui demande pourquoi il leak."
     },
     {
       "filename": "clip_007_wazz_score70.mp4",
@@ -3137,7 +3206,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 11,
+      "note_jour_raison": "Même moment que le clip funnel de la première game",
+      "redacteur_description": "WaZz se fait mettre à terre dans une maison, soupçonne un stream hacker et se réjouit de pouvoir le signaler."
     },
     {
       "filename": "clip_008_stizo__score70.mp4",
@@ -3248,7 +3320,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 52,
+      "note_jour_raison": "Stizo hurle sur la win de ses mates, chat en feu",
+      "redacteur_description": "Éliminé en zone, Stizo regarde ses coéquipiers finir la dernière squad et hurle de joie. Le chat spamme les emotes GW et les rires."
     },
     {
       "filename": "clip_012_wazz_score70.mp4",
@@ -3360,7 +3435,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 13,
+      "note_jour_raison": "Mort par sa propre bulle, déjà dans la game du top 1",
+      "redacteur_description": "WaZz se retrouve piégé par sa propre bulle de protection en plein fight et se fait éliminer."
     },
     {
       "filename": "clip_011_wazz_score70.mp4",
@@ -3473,7 +3551,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 10,
+      "note_jour_raison": "Même mort en zone que le clip long du duo",
+      "redacteur_description": "Coincé dans la zone sans matériaux, WaZz meurt avec son mate et s'emporte contre lui."
     },
     {
       "filename": "clip_010_wazz_score70.mp4",
@@ -3585,7 +3666,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 5,
+      "note_jour_raison": "Talk, même sujet que le leak, voix sans l'info",
+      "redacteur_description": "WaZz poursuit un adversaire à 1 HP pendant que le chat spécule sur le joueur HavoK qui serait vendu, entre Wox, Idrop et Pixie."
     },
     {
       "filename": "clip_036_aussieantics_score70_subs.mp4",
@@ -3697,7 +3781,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "1v1v1 féminin, chat quasi muet, 3 vues",
+      "redacteur_description": "Dans un 1v1v1 final, Victoria joue sans fusil à pompe contre Natalcia et prend le kill décisif. AussieAntics commente la fin en hauteur."
     },
     {
       "filename": "clip_037_aussieantics_score70_subs.mp4",
@@ -3809,7 +3896,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "VR de Girly Bella en 2v2v2, enjeu faible pour la chaîne",
+      "redacteur_description": "Girly Bella élimine Natalcia dans un 2v2v2 final avec presque plus de matériaux et décroche la Victory Royale. Le chat salue la partie."
     },
     {
       "filename": "clip_038_aussieantics_score70_subs.mp4",
@@ -3878,9 +3968,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1qo3zluuEQOKe5dea5QS1qbAwCTKtM4Kh/view",
       "chat_clip_url": "",
       "size_mb": 22.4,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-25_3",
+      "arc_position": 1,
+      "arc_label": "Fran et Nina : cinq wins, personne ne les arrête",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -3921,7 +4011,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "Quatrième win de Fran et Nina, répétitif, 2 vues",
+      "redacteur_description": "Regs tombe à 10 kills puis Fran et Nina gagnent leur quatrième partie sur six. Le chat réclame une règle de clémence."
     },
     {
       "filename": "clip_001_gentlemates_score60_twitter_2136114680565285005_subs.mp4",
@@ -4033,7 +4126,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "Annonce M8 Street Fighter et Tekken, hors Fortnite, talk",
+      "redacteur_description": "MK_RZA fait croire à son départ de Gentle Mates puis annonce face caméra les signatures de Kayne sur Street Fighter et de Paulee sur Tekken."
     },
     {
       "filename": "clip_017_mrsavage_score60_subs.mp4",
@@ -4144,7 +4240,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "MrSavage piégé par Benjy, 3 vues, streamer peu gardé",
+      "redacteur_description": "MrSavage se fait surprendre et éliminer par Benjy en 1v1 et crie quoi en boucle. Benjy se vante d'avoir anticipé son mouvement."
     },
     {
       "filename": "clip_022_stizo__score60.mp4",
@@ -4256,7 +4355,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 28,
+      "note_jour_raison": "Stizo mort chambre en spectateur, chat rit, moins fort",
+      "redacteur_description": "Mort dans la zone, Stizo encourage Titi qui continue la fin de partie et plaisante en se disant meilleur joueur mort en ZB."
     },
     {
       "filename": "clip_019_peterbot_score60_subs.mp4",
@@ -4367,7 +4469,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 31,
+      "note_jour_raison": "Peterbot hype en zone wars, profil souvent gardé, 43 vues",
+      "redacteur_description": "Peterbot enchaîne builds et edits en zone wars à plusieurs, discute d'un kill avec son mate puis abat un adversaire à courte portée."
     },
     {
       "filename": "clip_021_harmonyglitch_score60.mp4",
@@ -4478,7 +4583,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "Streameuse jamais jugée, écran de calendrier fixe, pas de voix transcrite",
+      "redacteur_description": "HarmonyGlitch découvre sur le calendrier des esprits que ceux du 24 décembre ont été retirés et craint de passer pour une menteuse."
     },
     {
       "filename": "clip_015_talmo_score60.mp4",
@@ -4589,7 +4697,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "Talk anecdote dans le lobby, sans transcription",
+      "redacteur_description": "Dans le lobby, Talmo raconte face caméra s'être ouvert le crâne sur un coin de fenêtre puis évanoui devant son pote."
     },
     {
       "filename": "clip_018_revenja_score60.mp4",
@@ -4700,7 +4811,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "Cast Revenja du 16 novembre, périmé, chat quasi vide",
+      "redacteur_description": "Revenja caste une fin de game avec Victory Royale à l'écran, puis suit un joueur très bas en vie qui arrache deux kills."
     },
     {
       "filename": "clip_016_mongraal_score60_subs.mp4",
@@ -4812,7 +4926,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "Mongraal parle d'une idée de jeu, aucun gameplay",
+      "redacteur_description": "Bonnet de Noël sur la tête, Mongraal imagine face caméra un jeu de combat avec ses viewers et des joueurs Fortnite comme personnages."
     },
     {
       "filename": "clip_014_stizo__score60.mp4",
@@ -4923,7 +5040,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 47,
+      "note_jour_raison": "Gourde géante buguée, Stizo très gardé en funny, 61 vues",
+      "redacteur_description": "En skin de Noël, Stizo tombe sur une gourde géante causée par un bug et s'exclame qu'elle a 8000 HP. Le chat est hilare."
     },
     {
       "filename": "clip_013_wazz_score60.mp4",
@@ -5036,7 +5156,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 8,
+      "note_jour_raison": "Même moment que le leak, côté gameplay seulement",
+      "redacteur_description": "WaZz touche plusieurs tirs à distance sur un adversaire dans les collines pendant que le chat s'affole sur la vente d'un joueur."
     },
     {
       "filename": "clip_023_talmo_score60.mp4",
@@ -5148,7 +5271,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 17,
+      "note_jour_raison": "Talmo chambre en charabia multilingue après un kill",
+      "redacteur_description": "Talmo élimine son adversaire en 1v1 de build fight, le chambre puis part en charabia mêlant plusieurs langues. Le chat relève l'allemand."
     },
     {
       "filename": "clip_020_queasy_score60_subs.mp4",
@@ -5259,7 +5385,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "Talk Queasy sur l'EWC en lootant, jamais gardé",
+      "redacteur_description": "Queasy loote une maison en expliquant qu'il se moque un peu de l'EWC et veut la jouer avec Squee avant de tryhard les FNCS."
     },
     {
       "filename": "clip_041_wazz_score60.mp4",
@@ -5372,7 +5501,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 9,
+      "note_jour_raison": "Extrait déjà contenu dans la longue game avec Dizo",
+      "redacteur_description": "WaZz cherche un adversaire en fuite, râle sur son mate, le retrouve et place un tir à 160, puis plaisante sur un mariage à Miami."
     },
     {
       "filename": "clip_040_aussieantics_score60_subs.mp4",
@@ -5483,7 +5615,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "Drama trios NA sur écran Twitter, hors cible française",
+      "redacteur_description": "AussieAntics lit les annonces de séparation des trios NA et devine que Clix va rejouer avec Rapid. Écran de navigateur et petite webcam."
     },
     {
       "filename": "clip_039_aussieantics_score60_subs.mp4",
@@ -5552,9 +5687,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1mv4OOKnuFfv1ey-ImrWuekJvYargDamK/view",
       "chat_clip_url": "",
       "size_mb": 9.7,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-25_2",
+      "arc_position": 3,
+      "arc_label": "Lucka écrase le tournoi féminin",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -5595,7 +5730,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "Simple kill en hauteur, planche incomplète, sans chute",
+      "redacteur_description": "Lucka, première du classement, élimine en hauteur l'équipe classée deuxième et signe son sixième kill de la partie."
     },
     {
       "filename": "clip_042_aussieantics_score60_subs.mp4",
@@ -5707,7 +5845,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "Talk sur des stats, tableau à l'écran, catégorie jamais gardée",
+      "redacteur_description": "AussieAntics montre à Clix le tableau de stats de Lucka : 70 des 94 éliminations de son équipe et près de 16 000 dégâts."
     },
     {
       "filename": "clip_043_aussieantics_score60_subs.mp4",
@@ -5776,9 +5917,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1QoPo2IrzjCWaYDM2mjtEvIclYsyaKN7c/view",
       "chat_clip_url": "",
       "size_mb": 20.7,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-25_3",
+      "arc_position": 2,
+      "arc_label": "Fran et Nina : cinq wins, personne ne les arrête",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -5819,7 +5960,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "Win puis caméra sur joueuse impassible, chat hilare",
+      "redacteur_description": "Fran et Nina gagnent un 2v1 final, puis la caméra montre une joueuse impassible devant son sapin. Le chat éclate de rire."
     },
     {
       "filename": "clip_044_aussieantics_score60_subs.mp4",
@@ -5888,9 +6032,9 @@
       "drive_view_url": "https://drive.google.com/file/d/17YnXpbHHB-8dQhOZFUkZDgt4nFIE2dFo/view",
       "chat_clip_url": "",
       "size_mb": 25.0,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-25_3",
+      "arc_position": 3,
+      "arc_label": "Fran et Nina : cinq wins, personne ne les arrête",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -5931,7 +6075,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "Cinquième win de Fran et Nina, doublon de sujet",
+      "redacteur_description": "Fran et Nina remportent leur cinquième partie, la quatrième d'affilée, dans une fin jouée en tempête à trois équipes."
     },
     {
       "filename": "clip_024_stizo__score50.mp4",
@@ -6042,7 +6189,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 21,
+      "note_jour_raison": "Stizo bloque sur un prénom écorché, blague mince",
+      "redacteur_description": "Caché dans un buisson en skin de Noël, Stizo entend un coéquipier écorcher le prénom d'Anas et bloque dessus."
     },
     {
       "filename": "clip_025_talmo_score50.mp4",
@@ -6154,7 +6304,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "Tir à 195 de Talmo, puis il se fait punir",
+      "redacteur_description": "Talmo place un tir à 195 en build fight 1v1 et s'en étonne, puis encaisse à son tour au round suivant."
     },
     {
       "filename": "clip_029_queasy_score50.mp4",
@@ -6265,7 +6418,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "Kill en intérieur sans voix ni chat, Queasy jamais gardé",
+      "redacteur_description": "Queasy se bat dans une maison, passe de pièce en pièce et élimine un adversaire à bout portant près d'une porte."
     },
     {
       "filename": "clip_028_peterbot_score50_subs.mp4",
@@ -6377,7 +6533,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 34,
+      "note_jour_raison": "Pompe à 200 de Peterbot sur matériel de dépannage",
+      "redacteur_description": "Peterbot explique jouer sur une vieille souris et un autre clavier, puis gagne la manche de zone wars sur un coup de pompe à 200."
     },
     {
       "filename": "clip_027_k1ng_score50_subs.mp4",
@@ -6489,7 +6648,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "Moquerie mercato puis mort, court et peu lisible",
+      "redacteur_description": "K1ng se moque d'un trio déjà séparé dont le tweet aurait été supprimé, puis se fait éliminer en plein combat."
     },
     {
       "filename": "clip_032_peterbot_score50_subs.mp4",
@@ -6600,7 +6762,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "Peterbot et les 250 dollars, drama parlé pendant du gameplay",
+      "redacteur_description": "En pleine zone wars, Peterbot explique qu'il fait payer 250 dollars l'entrée à un joueur parce que celui-ci a triché par le passé."
     },
     {
       "filename": "clip_031_asianjeff_score50_subs.mp4",
@@ -6711,7 +6876,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "AsianJeff rarement gardé, 6 vues, simple réaction en box fight",
+      "redacteur_description": "AsianJeff commente un box fight, traite un joueur de nul puis réalise qu'il est fort et s'enflamme. Petite webcam à gauche, combat en builds."
     },
     {
       "filename": "clip_030_venofn_score50_subs.mp4",
@@ -6822,7 +6990,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "Veno jamais gardé sur 13 clips jugés",
+      "redacteur_description": "Veno et son équipe gagnent un round de build fight serré ; il crie et réclame de la positivité à ses mates."
     },
     {
       "filename": "clip_033_peterbot_score50_subs.mp4",
@@ -6933,7 +7104,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "Talk anecdote Bugha, décousu, 3 vues",
+      "redacteur_description": "Peterbot raconte entre deux manches que Bugha l'a vu entrer dans l'ascenseur sans venir le saluer, puis hésite sur sa souris."
     },
     {
       "filename": "clip_034_peterbot_score50_subs.mp4",
@@ -7044,7 +7218,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 18,
+      "note_jour_raison": "Peterbot jure que le Père Noël existe, thème du jour",
+      "redacteur_description": "En zone wars, Peterbot et ses mates jurent que le Père Noël existe et reprochent à Vino de gâcher la magie."
     },
     {
       "filename": "clip_026_mongraal_score50_subs.mp4",
@@ -7156,7 +7333,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "Mongraal descend son mate, long passage au lobby",
+      "redacteur_description": "Après une élimination, Mongraal critique le niveau de son mate Humza, refait son lobby et cherche un remplaçant dans le chat qui spamme me."
     },
     {
       "filename": "clip_045_wazz_score50.mp4",
@@ -7269,7 +7449,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 10,
+      "note_jour_raison": "Skin croisé sur l'île de départ, inclus dans le dernier essai",
+      "redacteur_description": "Sur l'île de départ, WaZz croise un joueur au skin à cape rouge et répète attends en boucle."
     },
     {
       "filename": "clip_048_aussieantics_score50_subs.mp4",
@@ -7381,7 +7564,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "Talk IRL en voiture sur des études de droit",
+      "redacteur_description": "En voiture avec Clix et Faxuty, Thea explique qu'elle finit sa troisième année de droit. Faxuty est bluffé et AussieAntics commente le diplôme."
     },
     {
       "filename": "clip_047_aussieantics_score50_subs.mp4",
@@ -7450,9 +7636,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1g67SLXWTNgkhpbXXdOxiU8Nm3VDa5Tjq/view",
       "chat_clip_url": "",
       "size_mb": 21.6,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-25_3",
+      "arc_position": 4,
+      "arc_label": "Fran et Nina : cinq wins, personne ne les arrête",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -7493,7 +7679,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "Kill en hauteur de Fran, 1 vue, pas de fin",
+      "redacteur_description": "Fran élimine une adversaire en hauteur et provoque un 2v2 final contre une équipe sans matériaux ni bouclier."
     },
     {
       "filename": "clip_046_aussieantics_score50_subs.mp4",
@@ -7605,7 +7794,282 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "Fight technique sans dénouement, chat vide",
+      "redacteur_description": "En 2v2 final du tournoi féminin, Girly Bella prend la hauteur, enchaîne les pièces et met une adversaire au sol sous le commentaire d'AussieAntics."
     }
-  ]
+  ],
+  "redacteur": {
+    "sujet_du_jour": "Le leak de WaZz sur la vente d'un joueur HavoK, pris par ce que seul le clip apporte (une vente subie, pour offrir une opportunité au joueur), parce que l'angle Doumbè-Jolavanille du brief n'existe dans aucun clip du matin.",
+    "titres": [
+      {
+        "titre": "WAZZ VEND UN JOUEUR HAVOK POUR L'AIDER ? 😱 STIZO ET LA GOURDE À 8000 HP 🤣",
+        "accroche_1": {
+          "clip_id": "v6_cl_1582__wazz_1225",
+          "pourquoi": "Le tweet a déjà donné la phrase ; le clip ajoute la raison : une opportunité pour le joueur, qui doit rejoindre l'équipe d'un autre.",
+          "existe": true,
+          "streamer": "wazz"
+        },
+        "accroche_2": {
+          "clip_id": "co_BlatantAmusedSoybeanWOOP-BAB-1CxEoStEQP5G__stizo_1225",
+          "pourquoi": "Bug visuel jamais montré, Stizo crie lui-même le chiffre de 8000 HP.",
+          "existe": true,
+          "streamer": "stizo_"
+        },
+        "angle": "actu"
+      },
+      {
+        "titre": "WAZZ DÉMONTE EPIC : UN JEU FAIT POUR LES NULS ? 😡 PIXIE & SHXRK GAGNENT EU ET NA LE MÊME JOUR 🏆",
+        "accroche_1": {
+          "clip_id": "v6_cl_4994__wazz_1225",
+          "pourquoi": "Coup de gueule et imitation des développeurs après sa mort contre le pompe d'immuable.",
+          "existe": true,
+          "streamer": "wazz"
+        },
+        "accroche_2": {
+          "clip_id": "co_BlueConfidentBaconCopyThis-zO18BU2inT7-kwRD__aussieantics_1225",
+          "pourquoi": "AussieAntics annonce le doublé EU et NA de Shxrk, T3eny et Pixie le même jour.",
+          "existe": true,
+          "streamer": "aussieantics"
+        },
+        "angle": "performance"
+      },
+      {
+        "titre": "WAZZ BALANCE SA TECHNIQUE POUR x5 SES VIEWERS 🤯 PETERBOT FAIT PAYER 250$ À UN TRICHEUR ? 🤔",
+        "accroche_1": {
+          "clip_id": "v6_cl_4583__wazz_1225",
+          "pourquoi": "Coulisse jamais racontée : la fin de game étirée à 6h50 pour passer de 1000 à 5000 viewers.",
+          "existe": true,
+          "streamer": "wazz"
+        },
+        "accroche_2": {
+          "clip_id": "co_RoundEnchantingLorisStrawBeary-ooMMpp3bkSmoHv0s__peterbot_1225",
+          "pourquoi": "Peterbot dit lui-même faire payer 250 dollars à un joueur qui a triché.",
+          "existe": true,
+          "streamer": "peterbot"
+        },
+        "angle": "croustillant"
+      }
+    ],
+    "a_eviter": "Ne pas reprendre mot pour mot la phrase de WaZz déjà tweetée, ne pas rejouer le dossier Vico-Malibuca ni un titre de pur mercato sans nom, et ne pas vendre Doumbè ou Jolavanille que les clips ne montrent pas.",
+    "modele": "claude-fable-5-2",
+    "genere_le": "2026-12-25T06:49:12",
+    "plan": {
+      "titre_index": 1,
+      "titre": "WAZZ VEND UN JOUEUR HAVOK POUR L'AIDER ? 😱 STIZO ET LA GOURDE À 8000 HP 🤣",
+      "duree_cible_min": 15,
+      "ossature": [
+        {
+          "position": 1,
+          "clip_id": "co_BlatantAmusedSoybeanWOOP-BAB-1CxEoStEQP5G__stizo_1225",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "ouverture",
+          "pourquoi": "La gourde géante se comprend en trois secondes sans contexte, et c'est l'accroche 2 du titre."
+        },
+        {
+          "position": 2,
+          "clip_id": "co_CulturedPunchyDumplingsTheRinger-Vm8J_7kDL8qAk-Xm__stizo_1225",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Meilleure note du jour : Stizo hurle sur la win de ses mates, l'énergie reste haute."
+        },
+        {
+          "position": 3,
+          "clip_id": "co_BusyAlluringAirGuitarItsBoshyTime-hhjNu3d7BcN21ZIc__peterbot_1225",
+          "streamer": "peterbot",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Pompe à 200 de Peterbot, court et net, pour changer de voix."
+        },
+        {
+          "position": 4,
+          "clip_id": "v6_cl_1091__wazz_1225",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Entrée de WaZz : première game, mains congelées, il rate tout."
+        },
+        {
+          "position": 5,
+          "clip_id": "v6_cl_2135__wazz_1225",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "L'anecdote du faux compte installe le personnage avant le leak."
+        },
+        {
+          "position": 6,
+          "clip_id": "community_dentoz-ysp5",
+          "streamer": "community",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Clip commu de Stizo avec Victory Royale, respiration courte."
+        },
+        {
+          "position": 7,
+          "clip_id": "co_BashfulTrappedPlumageKappa-xmxLs9rdNX6befW8__peterbot_1225",
+          "streamer": "peterbot",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Peterbot en zone wars, du jeu pur entre deux blocs parlés."
+        },
+        {
+          "position": 8,
+          "clip_id": "co_BlueConfidentBaconCopyThis-zO18BU2inT7-kwRD__aussieantics_1225",
+          "streamer": "aussieantics",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Shxrk et Pixie vainqueurs EU et NA : la performance du plan."
+        },
+        {
+          "position": 9,
+          "clip_id": "v6_cl_3021__wazz_1225",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "WaZz craque sur Dizo et son zéro top 1, la tension du duo monte."
+        },
+        {
+          "position": 10,
+          "clip_id": "co_TastyGleamingRaisinCharlieBitMe-MECZ-Qx1Gs445RQW__stizo_1225",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Stizo mort qui chambre, sourire rapide avant le temps fort."
+        },
+        {
+          "position": 11,
+          "clip_id": "v6_cl_1582__wazz_1225",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "reponse",
+          "pourquoi": "Le leak complet : la vente, puis l'explication de l'opportunité pour le joueur."
+        },
+        {
+          "position": 12,
+          "clip_id": "v6_cl_1904__wazz_1225",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Suite directe : s'il faut le faire on le fera, puis la game s'écroule."
+        },
+        {
+          "position": 13,
+          "clip_id": "co_BillowingPoliteSrirachaTinyFace-mrMrjc-BxMdVeVU7__peterbot_1225",
+          "streamer": "peterbot",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Peterbot jure que le Père Noël existe, clin d'œil au 25 décembre."
+        },
+        {
+          "position": 14,
+          "clip_id": "co_GrossOutstandingYamPMSTwin-y2LOduNOdriRUIWZ__k1ng_1225",
+          "streamer": "k1ng",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Même blague côté K1ng ; pris malgré sa note pour faire entrer un streamer."
+        },
+        {
+          "position": 15,
+          "clip_id": "community_dentoz-vmpt",
+          "streamer": "community",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Second clip commu de Stizo, court, pour relancer."
+        },
+        {
+          "position": 16,
+          "clip_id": "v6_cl_4994__wazz_1225",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Coup de gueule contre Epic et imitation des développeurs."
+        },
+        {
+          "position": 17,
+          "clip_id": "co_FineHomelySowTriHard-HDHWBK59NtKZB9mD__aussieantics_1225",
+          "streamer": "aussieantics",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "1v2 final avec réactions caméra, dernier pic avant la fin."
+        },
+        {
+          "position": 18,
+          "clip_id": "v6_cl_3401__wazz_1225",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "chute",
+          "pourquoi": "Après toutes les défaites, WaZz et Dizo décrochent enfin le top 1."
+        }
+      ],
+      "reponse_du_titre": {
+        "clip_id": "v6_cl_1582__wazz_1225",
+        "streamer": "wazz",
+        "existe": true,
+        "minute_cible": 9.0
+      },
+      "remplissage": "Compléter avec les autres Stizo (c040) et Talmo (c042, c043) ; ne pas ajouter de WaZz, déjà à 7 clips."
+    },
+    "miniature": {
+      "source": "fable",
+      "titre": "WAZZ VEND UN JOUEUR HAVOK POUR L'AIDER ? 😱 STIZO ET LA GOURDE À 8000 HP 🤣",
+      "gauche": {
+        "clip_id": "v6_cl_1582__wazz_1225",
+        "streamer": "wazz",
+        "texte": "WAZZ VEND UN JOUEUR HAVOK POUR L'AIDER ?",
+        "punchline": "ON LE VEND ?!",
+        "emoji": "😱",
+        "expression": "wide-eyed disbelief, eyebrows raised, mouth slightly open as if caught leaking a secret",
+        "scene": "Fortnite island at dusk with a purple sky and palm trees, a lone dark-suited character walking away down a road",
+        "palette": [
+          "deep purple",
+          "black",
+          "white"
+        ],
+        "planche_case": 6,
+        "seconde": 51.79,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Aucune webcam : le personnage sombre de WaZz de dos, en train de tirer, flash jaune du tir"
+      },
+      "droite": {
+        "clip_id": "co_BlatantAmusedSoybeanWOOP-BAB-1CxEoStEQP5G__stizo_1225",
+        "streamer": "stizo_",
+        "texte": "STIZO ET LA GOURDE À 8000 HP",
+        "punchline": "8000 HP ??",
+        "emoji": "🤣",
+        "expression": "laughing in surprise, big open smile, eyes looking up at something huge",
+        "scene": "snowy Fortnite pine forest in daylight, an oversized chug jug towering next to a small character in a Santa outfit",
+        "palette": [
+          "bright yellow",
+          "sky blue",
+          "red"
+        ],
+        "planche_case": 6,
+        "seconde": 12.12,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Petite webcam de Stizo en haut à gauche, son personnage en skin de Noël sur une plateforme en bois"
+      },
+      "element_jeu": {
+        "clip_id": "co_BlatantAmusedSoybeanWOOP-BAB-1CxEoStEQP5G__stizo_1225",
+        "streamer": "stizo_",
+        "planche_case": 10,
+        "seconde": 21.82,
+        "description": "gros objet jaune au premier plan à côté du personnage de Stizo, sans doute la gourde buguée, à vérifier sur la vidéo"
+      },
+      "idee_creative": "À gauche, WaZz n'a pas de webcam dans ses clips : utiliser une photo de lui, avec derrière un joueur de dos qui s'éloigne sur une route de l'île, sac sur l'épaule, sans nom ni maillot identifiable. À droite, Stizo lève les yeux vers une gourde trois fois plus grande que son personnage.",
+      "visage_manquant": "wazz",
+      "idees_de_repli": [
+        "Gauche : WaZz devant une silhouette de joueur noire avec un point d'interrogation blanc, sans maillot reconnaissable.",
+        "Droite : le personnage en skin de Noël de Stizo minuscule au pied de la gourde géante, visage de Stizo en médaillon."
+      ],
+      "ambiance": "Gauche sombre, violette et tendue ; droite lumineuse, enneigée et rieuse.",
+      "a_eviter": "Aucun visage ni nom de joueur HavoK précis côté vente, pas d'écran de lobby, pas deux fois la même expression.",
+      "assets_demandes": [
+        "Chug Jug (grande gourde)"
+      ]
+    }
+  }
 }
