@@ -3,14 +3,14 @@
     {
       "date": "BACKLOG",
       "label": "⏳ Clips en retard",
-      "total_clips": 501,
+      "total_clips": 485,
       "streamers": [
         "akiiral2",
         "alibaba_rcm",
         "asianjeff",
         "aussieantics",
         "buzzftn",
-        "community",
+        "flickzyv2",
         "fortnitefraactu",
         "harmonyglitch",
         "jannisz",
@@ -25,6 +25,7 @@
         "mrsavage",
         "noahreyli",
         "peterbot",
+        "podasai",
         "queasy",
         "revenja",
         "rezonfn",
@@ -35,7 +36,6 @@
         "talmo",
         "twekfn",
         "vadeal",
-        "vanyak3kk",
         "venofn",
         "wazz",
         "zetfartv"
@@ -84,6 +84,27 @@
         "vicotryona",
         "wazz",
         "zetfartv"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "total_clips": 64,
+      "streamers": [
+        "asianjeff",
+        "aussieantics",
+        "community",
+        "gentlemates",
+        "harmonyglitch",
+        "k1ng",
+        "mongraal",
+        "mrsavage",
+        "peterbot",
+        "queasy",
+        "revenja",
+        "stizo_",
+        "talmo",
+        "venofn",
+        "wazz"
       ]
     },
     {
@@ -199,29 +220,7 @@
         "venofn",
         "zetfartv"
       ]
-    },
-    {
-      "date": "2026-12-18",
-      "total_clips": 161,
-      "streamers": [
-        "aussieantics",
-        "buzzftn",
-        "community",
-        "fortnitefraactu",
-        "khanada_",
-        "kirillianfn1",
-        "leothecrack",
-        "mrsavage",
-        "peterbot",
-        "revenja",
-        "shxrkfnbr",
-        "snayzy",
-        "talmo",
-        "vadeal",
-        "vanyak3kk",
-        "wazz"
-      ]
     }
   ],
-  "latest": "2026-12-24"
+  "latest": "2026-12-25"
 }
