@@ -149,7 +149,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 31,
+      "note_jour_raison": "clip commu Kurama de 14 s, kill en build puis lobby",
+      "redacteur_description": "Clip envoyé par la communauté depuis le live de Kurama : un enchaînement d'edits en créatif conclu par une élimination, puis retour sur la map de 1v1."
     },
     {
       "filename": "clip_001_dentoz-wjtr_score95_community_pro.mp4",
@@ -258,7 +261,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 41,
+      "note_jour_raison": "clip commu tiré de Stizo, court, jeu en hauteur lisible",
+      "redacteur_description": "Clip envoyé par la communauté depuis le live de Stizo : en skin de Noël, le joueur monte en hauteur sur ses builds et enchaîne l'action en 30 secondes."
     },
     {
       "filename": "clip_002_01-18-35_score91_v6_react.mp4",
@@ -327,9 +333,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1qBJEHKbeeoUPTJj5KYDVSp7DVgc7m_0n/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1FTE-sxy-mkrfc0DuYndm8DjAwO65LMKD&export=download&confirm=t",
       "size_mb": 214.9,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-27_3",
+      "arc_position": 2,
+      "arc_label": "WAZZ, LE GROUPE DE LA MORT ET LE HATEWATCH DE WOX",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -406,7 +412,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 10,
+      "note_jour_raison": "tirage complet, pic de chat énorme mais 10 minutes",
+      "redacteur_description": "WaZz suit le tirage de la Myke Winter Rivals : HavoK tombe avec la Grèce, la Suède de Wox puis la France, il explose et tremble jusqu'à la dernière boule."
     },
     {
       "filename": "clip_005_03-43-35_score88_v6_hype.mp4",
@@ -475,9 +484,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1n9NwACfgemyILRRPYT3gjgg-ejiahud9/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1o6Iv6AQoJ-RSygmTAZMWcTuR2UUYHrhE&export=download&confirm=t",
       "size_mb": 274.3,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-27_4",
+      "arc_position": 4,
+      "arc_label": "ZETFAR ENCHAÎNE LES TOP 1 EN CLASSÉ",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -602,7 +611,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "top 1 à 33 kills mais 7 minutes, doublon c077",
+      "redacteur_description": "Un adversaire s'envole dans sa bulle à coups de grappin ; ZetFar gagne quand même à 33 kills puis décortique la technique en rediffusion."
     },
     {
       "filename": "clip_002_02-12-38_score88_v6_hype.mp4",
@@ -671,9 +683,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1UP7qH13DB_sHhG03jnWQcAWI2Ax2u0Df/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1-qp0K-FuEo27VAUQ2uvLucLKa-Y2eqvE&export=download&confirm=t",
       "size_mb": 279.8,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-27_4",
+      "arc_position": 3,
+      "arc_label": "ZETFAR ENCHAÎNE LES TOP 1 EN CLASSÉ",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -810,7 +822,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "revanche sur des stream snipers, 6 min 30",
+      "redacteur_description": "Deux abonnés traquent ZetFar et le tuent en boucle ; avec Rico il finit par les éliminer, gagne la partie et danse."
     },
     {
       "filename": "clip_008_01-05-05_score85_v6_talk.mp4",
@@ -928,7 +943,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk code créateur, lobby, catégorie jetée",
+      "redacteur_description": "ZetFar ouvre ses stats, découvre 1 261 soutiens le jour de Noël et raconte l'époque où le code créateur rapportait des fortunes."
     },
     {
       "filename": "clip_001_01-06-42_score85_v6_funny_subs.mp4",
@@ -1055,7 +1073,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "anecdote mamie et ChatGPT, lobby fixe, anglais",
+      "redacteur_description": "MrSavage montre les messages Instagram de sa grand-mère, qui lui renvoie cinq fois son propre reel, puis raconte son appel à ChatGPT."
     },
     {
       "filename": "clip_009_01-46-35_score83_v6_funny.mp4",
@@ -1223,7 +1244,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "pari de ne pas râler, 7 minutes",
+      "redacteur_description": "ZetFar et Rico parient un gage sur le premier qui se plaint, craquent vite, puis Rico finit seul et prend le top 1."
     },
     {
       "filename": "clip_002_01-11-00_score83_v6_funny_subs.mp4",
@@ -1355,7 +1379,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 14,
+      "note_jour_raison": "rage PC et voix chipmunk, chat explose mais Savage",
+      "redacteur_description": "Après un nouveau crash, MrSavage menace de jeter son PC par la fenêtre ; sa voix sort alors en version chipmunk et il coupe le live."
     },
     {
       "filename": "clip_011_04-10-59_score82_v6_drama.mp4",
@@ -1559,7 +1586,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "craquage sur des stream snipers, discours déjà vu",
+      "redacteur_description": "Pour sa dernière partie, ZetFar pourchasse un joueur, se fait cibler de partout, relève les pseudos pour Epic et finit Élite 3."
     },
     {
       "filename": "clip_003_00-57-47_score82_v6_talk_subs.mp4",
@@ -1686,7 +1716,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "talk de Savage sur des prédictions, écran Twitter fixe",
+      "redacteur_description": "MrSavage lit des hot takes 2027 sur Twitter, défend son bilan en LAN et lâche que celui joué avec Mongraal ne compte pas."
     },
     {
       "filename": "clip_004_01-04-16_score82_v6_talk_subs.mp4",
@@ -1813,7 +1846,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "talk de lobby de 5 min 38 sur sa famille",
+      "redacteur_description": "Dans le lobby, MrSavage annonce qu'il doit couper pour voir sa grand-mère ; Vampi doute de sa promesse de jouer cinq sessions le lendemain."
     },
     {
       "filename": "clip_012_03-15-10_score81_v6_talk.mp4",
@@ -1944,7 +1980,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "talk projet 2027, sujet fort mais catégorie jetée",
+      "redacteur_description": "Dans le lobby, ZetFar détaille son plan 2027 : arc sans construction, Coupe du monde et face reveal s'il se qualifie."
     },
     {
       "filename": "clip_005_00-20-38_score81_v6_hype_subs.mp4",
@@ -2096,7 +2135,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "game de Savage de 5 min 38, chat calme",
+      "redacteur_description": "MrSavage et Vampi survivent à un mauvais départ, enchaînent les snipes dans la tempête et tombent en fin de zone."
     },
     {
       "filename": "clip_002_venofn_score80_subs.mp4",
@@ -2207,7 +2249,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 17,
+      "note_jour_raison": "ragequit de Veno, 165 vues mais écran noir",
+      "redacteur_description": "Veno quitte le 4v4 en pleine série, furieux d'avoir quatre adversaires dans sa box ; l'écran reste noir pendant qu'il râle."
     },
     {
       "filename": "clip_003_wazz_score80.mp4",
@@ -2320,7 +2365,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 3,
+      "note_jour_raison": "extrait du tirage, même moment que c059",
+      "redacteur_description": "Pendant le tirage, la carte Suède de Wox s'affiche dans le groupe de HavoK et WaZz se demande s'il faut jouer sans Pixie."
     },
     {
       "filename": "clip_005_kurama_203_score80.mp4",
@@ -2432,7 +2480,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 60,
+      "note_jour_raison": "top 1 francophone de Kurama, catégorie vr la plus gardée",
+      "redacteur_description": "Kurama et ses mates gèrent la dernière zone aux splashs, éliminent les derniers joueurs et la Victory Royale s'affiche ; le chat enchaîne les GG."
     },
     {
       "filename": "clip_004_zetfartv_score80.mp4",
@@ -2545,7 +2596,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 20,
+      "note_jour_raison": "version 30 s du top 1 à 33 kills",
+      "redacteur_description": "Dans le désert, ZetFar chambre son dernier adversaire, l'élimine et la Victory Royale s'affiche ; il crie let's go."
     },
     {
       "filename": "clip_001_peterbot_score80_subs.mp4",
@@ -2614,9 +2668,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1EGjqiSXvb7ZiugrKwcGC_lDBhwlO2rqM/view",
       "chat_clip_url": "",
       "size_mb": 57.7,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-27_2",
+      "arc_position": 1,
+      "arc_label": "PETERBOT ET RON : LA REMONTÉE DE 0-3",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -2657,7 +2711,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 53,
+      "note_jour_raison": "Peterbot conclut la remontée de 0-3, chat en OMG",
+      "redacteur_description": "Guidé par Ron qui compte les builds restants, Peterbot finit un adversaire à court de matériaux ; le tableau des scores affiche la fin du match."
     },
     {
       "filename": "clip_003_01-28-12_score79_v6_funny.mp4",
@@ -2726,9 +2783,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1buwJvqvl5z1iMxwSjveJpfAbMvVE6c-n/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1P5Rfv91_xAwsi7e-06Duq9bc6VNwHRWP&export=download&confirm=t",
       "size_mb": 36.9,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-27_3",
+      "arc_position": 3,
+      "arc_label": "WAZZ, LE GROUPE DE LA MORT ET LE HATEWATCH DE WOX",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -2785,7 +2842,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 5,
+      "note_jour_raison": "blague sur le ping de Wox, écran de planning",
+      "redacteur_description": "WaZz plaisante que Polo va donner du ping à Wox et exige le hatewatch ; le chat spamme W Wox et L WaZz."
     },
     {
       "filename": "clip_013_01-29-54_score77_v6_funny.mp4",
@@ -2916,7 +2976,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "sketch de lobby sur son âge, 3 min 24",
+      "redacteur_description": "ZetFar jure au chat qu'il a 16 ans et entre en seconde ; le chat ressort sa vraie date de naissance et Rico joue le jeu."
     },
     {
       "filename": "clip_008_00-17-29_score77_v6_funny_subs.mp4",
@@ -3047,7 +3110,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 10,
+      "note_jour_raison": "Savage en vidéo Secret Santa, 4 minutes, anglais",
+      "redacteur_description": "MrSavage revoit sa séquence du Secret Santa XSET où il déballe une poupée gonflable, et raconte avoir soufflé huit minutes à 2 h du matin."
     },
     {
       "filename": "clip_004_01-10-08_score76_v6_funny.mp4",
@@ -3116,9 +3182,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1JTdasyeVxhaNFkYSSRpCM1lFhJxQQxwQ/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1h19WHpNY2odbKUjgG84_vHmu5UgTGTsg&export=download&confirm=t",
       "size_mb": 25.2,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-27_3",
+      "arc_position": 1,
+      "arc_label": "WAZZ, LE GROUPE DE LA MORT ET LE HATEWATCH DE WOX",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -3166,7 +3232,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 4,
+      "note_jour_raison": "WaZz devant un planning fixe, promet le hatewatch",
+      "redacteur_description": "Devant le planning du tournoi, WaZz annonce qu'il va hatewatch Wox et espérer qu'il meure de chute ; le chat répond par des L."
     },
     {
       "filename": "clip_014_00-55-12_score75_v6_hype.mp4",
@@ -3235,9 +3304,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1IE0h5qTSGDAgG7KVQ61LhB4d2Xs7I9Pc/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1BFYN6syyxx67Gq4xi3DdwRMtHyuRGLen&export=download&confirm=t",
       "size_mb": 163.2,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-27_4",
+      "arc_position": 2,
+      "arc_label": "ZETFAR ENCHAÎNE LES TOP 1 EN CLASSÉ",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -3314,7 +3383,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "troisième top 1 de suite, game calme",
+      "redacteur_description": "Avec Rico en vocal, ZetFar termine la partie, décroche un troisième top 1 d'affilée et passe platine 3."
     },
     {
       "filename": "clip_001_leothecrack_score75_fan.mp4",
@@ -3431,7 +3503,10 @@
       "teaser_offset_sec": null,
       "seq_long_mode": "",
       "seq_span_sec": null,
-      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1lIvndw1hZU0iiuTnvQby7XMdpSd6NhyJ"
+      "chat_video_url": "https://clips-proxy.contactdentoz.workers.dev/?id=1lIvndw1hZU0iiuTnvQby7XMdpSd6NhyJ",
+      "note_jour": 1,
+      "note_jour_raison": "tiktok de fan, catégorie jamais gardée, lobby fixe",
+      "redacteur_description": "Dans le lobby, Drim Tim explique à Leo son théorème du bus et l'angle de 71 degrés pour un saut longue distance ; le chat se moque d'un 217."
     },
     {
       "filename": "clip_015_03-19-08_score74_v6_talk.mp4",
@@ -3575,7 +3650,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 3,
+      "note_jour_raison": "échange sincère avec un viewer, talk",
+      "redacteur_description": "En pleine partie, ZetFar répond à Calabria, joueur de rugby fauteuil qui vise les JO 2028, et lui dit son admiration."
     },
     {
       "filename": "clip_016_00-24-59_score73_v6_funny.mp4",
@@ -3693,7 +3771,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "ZetFar râle sur ses touches, menus à l'écran",
+      "redacteur_description": "ZetFar découvre en lançant sa partie que Semko a changé ses touches et ressort le dossier Rico, qui lui avait fait pareil sur Valorant."
     },
     {
       "filename": "clip_017_01-35-16_score73_v6_drama.mp4",
@@ -3873,7 +3954,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "game perdue de 5 min 37, chat plat",
+      "redacteur_description": "Poursuivi par Doom puis dépouillé par des oiseaux, ZetFar survit plusieurs fois avec Rico avant de tomber à court de balles."
     },
     {
       "filename": "clip_005_00-54-42_score72_v6_funny.mp4",
@@ -4014,7 +4098,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 5,
+      "note_jour_raison": "WaZz ironise sur un stream sniper, menus à l'écran",
+      "redacteur_description": "Un joueur atterrit deux fois dans la box de WaZz, qui ironise sur ce pur hasard et masque son pseudo à l'écran."
     },
     {
       "filename": "clip_019_04-04-15_score71_v6_talk.mp4",
@@ -4146,7 +4233,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "message d'un père lu en jeu, talk calme",
+      "redacteur_description": "ZetFar lit le message d'un père qui le félicite de rester agréable à écouter et répond qu'il veut montrer l'exemple."
     },
     {
       "filename": "clip_006_00-23-22_score71_v6_funny.mp4",
@@ -4283,7 +4373,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 4,
+      "note_jour_raison": "WaZz et Pablo sur Noël, WaZz presque jamais gardé",
+      "redacteur_description": "Pablo arrive dans le chat et WaZz, faussement vexé, lui reproche en anglais de ne pas lui avoir souhaité Noël."
     },
     {
       "filename": "clip_020_00-39-38_score70_v6_hype.mp4",
@@ -4352,9 +4445,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1e0cij_XRXN5w__vfnhl_C5v_UuvAPK2o/view",
       "chat_clip_url": "https://drive.usercontent.google.com/download?id=1efEhQr9KIAVa9ngXN4JgmEtoc_T1GXNP&export=download&confirm=t",
       "size_mb": 249.7,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-27_4",
+      "arc_position": 1,
+      "arc_label": "ZETFAR ENCHAÎNE LES TOP 1 EN CLASSÉ",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -4439,7 +4532,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "top 1 classé sans construction, 6 minutes",
+      "redacteur_description": "ZetFar frôle la mort, joue la zone caché dans les buissons, achève le dernier adversaire et signe un deuxième top 1 en classé."
     },
     {
       "filename": "clip_006_peterbot_score70_subs.mp4",
@@ -4507,9 +4603,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1eS-R9oZ4cvn6VmdkslBKIgDBPwDMeQtN/view",
       "chat_clip_url": "",
       "size_mb": 36.1,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-27_2",
+      "arc_position": 2,
+      "arc_label": "PETERBOT ET RON : LA REMONTÉE DE 0-3",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -4550,7 +4646,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 42,
+      "note_jour_raison": "Peterbot en 2v2, clip le plus vu du jour",
+      "redacteur_description": "Peterbot prend la hauteur en 2v2 contre Twunti et Hydra, enchaîne les dégâts et insulte son adversaire à chaud."
     },
     {
       "filename": "clip_009_zetfartv_score70.mp4",
@@ -4662,7 +4761,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "ZetFar bloqué par un lit, court, 53 vues",
+      "redacteur_description": "ZetFar se retrouve coincé contre un lit dans une petite chambre, se fait éliminer et le chat le charrie."
     },
     {
       "filename": "clip_012_snayzy_score70.mp4",
@@ -4731,9 +4833,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1i6MpEYIbcv4kDklJovH5biEBG7MW_hFh/view",
       "chat_clip_url": "",
       "size_mb": 57.2,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-27_1",
+      "arc_position": 1,
+      "arc_label": "SNAYZY VS ICE : DU 12-2 AU PIRE DUO",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -4775,7 +4877,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 38,
+      "note_jour_raison": "Snayzy rate son pompe et dit ne plus y arriver",
+      "redacteur_description": "Snayzy rate son tir de pompe, se fait éliminer par Trasballa et lâche qu'il ne peut plus jouer à ce jeu, qu'il n'y arrive plus."
     },
     {
       "filename": "clip_011_talmo_score70.mp4",
@@ -4887,7 +4992,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 29,
+      "note_jour_raison": "Talmo imite Jolavanille, grande cam, 34 vues",
+      "redacteur_description": "En plein 1v1 créatif, Talmo, cam en grand, imite Jolavanille qui panique en tournoi en hurlant ses calls."
     },
     {
       "filename": "clip_013_mongraal_score70_subs.mp4",
@@ -4998,7 +5106,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 25,
+      "note_jour_raison": "top 1 Reload de Mongraal avec cris, anglophone jamais gardé",
+      "redacteur_description": "Mongraal et son équipe gagnent une partie Reload ; il crie let's go plusieurs fois et le chat spamme les W."
     },
     {
       "filename": "clip_007_venofn_score70_subs.mp4",
@@ -5110,7 +5221,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "mantle chanceux de Veno, moment court",
+      "redacteur_description": "En 4v4, Veno tombe dans le vide, se rattrape au bord de la colline et n'en revient pas ; le chat salue le mantle."
     },
     {
       "filename": "clip_008_wazz_score70.mp4",
@@ -5222,7 +5336,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 6,
+      "note_jour_raison": "fin du tirage en 30 s, doublon de c059",
+      "redacteur_description": "Dernière boule du tirage : WaZz supplie d'éviter la Roumanie de Shxrk, l'Ibérie sort et il souffle."
     },
     {
       "filename": "clip_010_kurama_203_score70.mp4",
@@ -5334,7 +5451,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 34,
+      "note_jour_raison": "Kurama met 200 au sniper puis insulte à chaud",
+      "redacteur_description": "Depuis son abri en bois, Kurama met 200 au sniper à un adversaire, hurle et lui lance de rester à sa place."
     },
     {
       "filename": "clip_019_rezonfn_score60_subs.mp4",
@@ -5446,7 +5566,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 19,
+      "note_jour_raison": "Rezon meurt et hurle en allemand, clip du 12/12",
+      "redacteur_description": "Rezon se fait éliminer par Big Kaczkaaa dans un combat en box et hurle sur son mate Hadi face caméra."
     },
     {
       "filename": "clip_020_mongraal_score60_subs.mp4",
@@ -5558,7 +5681,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "Mongraal tombe avec sa squad, réaction courte",
+      "redacteur_description": "Mongraal crie no, no, no quand son équipe s'effondre et qu'il se fait mettre à terre ; le chat se moque de la squad."
     },
     {
       "filename": "clip_021_revenja_score60.mp4",
@@ -5669,7 +5795,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "talk revenus YouTube de Revenja, sans transcription",
+      "redacteur_description": "En jouant, Revenja détaille au chat ce que rapportent ses vidéos YouTube, dont 176 € pour l'une d'elles."
     },
     {
       "filename": "clip_014_peterbot_score60_subs.mp4",
@@ -5780,7 +5909,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 23,
+      "note_jour_raison": "Peterbot chambre Twunti puis perd le round",
+      "redacteur_description": "Peterbot se moque de Twunti avant le round, puis encaisse un énorme tir, perd la manche et concède okay, je te l'accorde."
     },
     {
       "filename": "clip_015_mrsavage_score60_subs.mp4",
@@ -5891,7 +6023,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 4,
+      "note_jour_raison": "talk sur écran Twitter, même moment que c025",
+      "redacteur_description": "Sur un post de prédictions 2027, MrSavage conteste ses 20 % de chances d'aller aux Globals et glisse une pique sur son LAN avec Mongraal."
     },
     {
       "filename": "clip_017_vadeal_score60_subs.mp4",
@@ -6003,7 +6138,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "Vadeal en allemand sur Rezon, public FR peu concerné",
+      "redacteur_description": "Interrogé par son chat sur un duo avec Rezon, Vadeal répond en allemand que Rezon est mauvais."
     },
     {
       "filename": "clip_018_snayzy_score60.mp4",
@@ -6072,9 +6210,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1JmCgbs1z2AuVYzOYPftDLLLuK56qjEh1/view",
       "chat_clip_url": "",
       "size_mb": 33.7,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-27_1",
+      "arc_position": 2,
+      "arc_label": "SNAYZY VS ICE : DU 12-2 AU PIRE DUO",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -6116,7 +6254,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 51,
+      "note_jour_raison": "Snayzy très gardé, kill annoncé à la pioche sur Ice",
+      "redacteur_description": "En 1v1 créatif, Snayzy annonce à Ice qu'il va le finir à la pioche, y parvient et le chambre aussitôt."
     },
     {
       "filename": "clip_016_k1ng_score60_subs.mp4",
@@ -6227,7 +6368,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 11,
+      "note_jour_raison": "K1ng hispanophone, snipe à 200 dans la zone, 2 vues",
+      "redacteur_description": "K1ng touche un adversaire à 200 au sniper dans la tempête et répète doscientos pendant que son chat rigole."
     },
     {
       "filename": "clip_022_kirillianfn1_score60_subs.mp4",
@@ -6339,7 +6483,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 49,
+      "note_jour_raison": "Kirillian très gardé, gros coup de pompe, clip court",
+      "redacteur_description": "Kirillian ouvre un mur, élimine son adversaire d'un tir de pompe à très gros dégâts et commente got slammed."
     },
     {
       "filename": "clip_023_shxrkfnbr_score60.mp4",
@@ -6450,7 +6597,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 24,
+      "note_jour_raison": "kill propre de Shxrk, sans voix, clip du 16/12",
+      "redacteur_description": "Shxrk détruit la structure d'un joueur, le rattrape près d'un arbre et l'élimine ; le chat enchaîne les omg."
     },
     {
       "filename": "clip_024_kirillianfn1_score60_subs.mp4",
@@ -6562,7 +6712,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 45,
+      "note_jour_raison": "Kirillian, kill en fin de partie avec réaction vocale",
+      "redacteur_description": "Kirillian traverse les builds en fin de partie, élimine un joueur et s'exclame qu'il vient de le clipper."
     },
     {
       "filename": "clip_026_leothecrack_score60.mp4",
@@ -6674,7 +6827,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 12,
+      "note_jour_raison": "Leo chambre en créatif, drama léger, Leo peu gardé",
+      "redacteur_description": "En map de 1v1, Leo chambre un joueur qui refuse de l'affronter en stream et parle de Zeiki à qui il a laissé des kills."
     },
     {
       "filename": "clip_028_snayzy_score60.mp4",
@@ -6743,9 +6899,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1ldBohm8GFoB9L7uH_QoSwca3u5pZatw3/view",
       "chat_clip_url": "",
       "size_mb": 61.7,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-27_1",
+      "arc_position": 3,
+      "arc_label": "SNAYZY VS ICE : DU 12-2 AU PIRE DUO",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -6787,7 +6943,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 44,
+      "note_jour_raison": "fail au crash pad d'Ice, Snayzy rappelle la prédiction",
+      "redacteur_description": "Ice rate son escalade, déclenche un crash pad par erreur et le duo est éliminé ; Snayzy lui reproche de ne pas lire son chat, qui l'avait prédit."
     },
     {
       "filename": "clip_025_aussieantics_score60_subs.mp4",
@@ -6899,7 +7058,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 5,
+      "note_jour_raison": "clip du 17/12, anglophone, casteuse inconnue du public FR",
+      "redacteur_description": "AussieAntics regarde le plateau officiel où Kelly Link annonce son dernier show Fortnite ; il réagit attristé et le chat spamme NOOO."
     },
     {
       "filename": "clip_029_snayzy_score60.mp4",
@@ -6968,9 +7130,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1PAzICFpWkcHT-yzjVGib2hlUWJjgbeXz/view",
       "chat_clip_url": "",
       "size_mb": 72.2,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-27_1",
+      "arc_position": 4,
+      "arc_label": "SNAYZY VS ICE : DU 12-2 AU PIRE DUO",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -7012,7 +7174,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 33,
+      "note_jour_raison": "Snayzy tente un 1v2 sur Demus et meurt",
+      "redacteur_description": "Snayzy interdit à Ice d'intervenir, tente le 1v2 contre Demus et son duo, meurt et peste contre sa balle de pompe."
     },
     {
       "filename": "clip_030_shxrkfnbr_score60.mp4",
@@ -7123,7 +7288,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 18,
+      "note_jour_raison": "Shxrk, chevauche le clip précédent, sans voix",
+      "redacteur_description": "Shxrk fonce sur une box adverse, prend le mur, élimine l'occupant au pompe puis ramasse son loot."
     },
     {
       "filename": "clip_027_peterbot_score60_subs.mp4",
@@ -7234,7 +7402,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 21,
+      "note_jour_raison": "semble le duel à 169 PV déjà téléchargé hier",
+      "redacteur_description": "Ron guide Peterbot contre un joueur en panique à 185 puis 169 PV ; l'échange se termine sur un tir à travers le sol."
     },
     {
       "filename": "clip_034_wazz_score50.mp4",
@@ -7347,7 +7518,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 7,
+      "note_jour_raison": "WaZz teste le ping NA, 115 vues, peu d'action",
+      "redacteur_description": "WaZz court sur les serveurs NA, juge le ping injouable et se demande comment ses joueurs y ont gagné."
     },
     {
       "filename": "clip_035_stizo__score50.mp4",
@@ -7458,7 +7632,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 55,
+      "note_jour_raison": "Stizo très gardé, sursaut net, 89 vues",
+      "redacteur_description": "Stizo discute tranquillement dans la tempête quand un adversaire surgit ; il sursaute et crie que ça fait peur."
     },
     {
       "filename": "clip_031_peterbot_score50_subs.mp4",
@@ -7569,7 +7746,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "talk stratégie Higgs, même sujet jeté hier",
+      "redacteur_description": "En zone wars, Peterbot explique ce qu'il ferait à la place de Higgs : ignorer le spawn voisin jusqu'aux Grand Finals."
     },
     {
       "filename": "clip_032_mrsavage_score50_subs.mp4",
@@ -7681,7 +7861,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 2,
+      "note_jour_raison": "talk de 40 s, doublon du moment famille de c026",
+      "redacteur_description": "Dans le lobby, MrSavage explique avoir délaissé le stream trois jours pour sa famille et en culpabiliser."
     },
     {
       "filename": "clip_033_venofn_score50_subs.mp4",
@@ -7792,7 +7975,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "Veno spectateur de Donnie, peu lisible",
+      "redacteur_description": "Donnie, coéquipier de Veno, termine une manche en infériorité face à l'équipe de Clix et Veno parle de tournant du match."
     },
     {
       "filename": "clip_038_snayzy_score50.mp4",
@@ -7861,9 +8047,9 @@
       "drive_view_url": "https://drive.google.com/file/d/19dbMOO_0f4LDKLb5umh4yshfg_91sR9e/view",
       "chat_clip_url": "",
       "size_mb": 29.7,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-27_1",
+      "arc_position": 5,
+      "arc_label": "SNAYZY VS ICE : DU 12-2 AU PIRE DUO",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -7905,7 +8091,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 37,
+      "note_jour_raison": "Snayzy mené 12-2 annonce la remontada, 1 vue",
+      "redacteur_description": "Mené 12-2 par Ice en 1v1, Snayzy arrache un round à 22 HP et annonce ironiquement la remontada."
     },
     {
       "filename": "clip_040_momsyfnv2_score50.mp4",
@@ -8017,7 +8206,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 16,
+      "note_jour_raison": "Momsy gagne un fight et jure avoir fait exprès",
+      "redacteur_description": "Momsy gagne un combat dans les builds après s'être mis en difficulté et assure au chat qu'il l'a fait exprès."
     },
     {
       "filename": "clip_036_k1ng_score50_subs.mp4",
@@ -8129,7 +8321,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 6,
+      "note_jour_raison": "mort de K1ng en espagnol, rien de marquant",
+      "redacteur_description": "K1ng se fait éliminer en plein build fight et demande qu'on lui explique les dégâts qu'il vient de prendre."
     },
     {
       "filename": "clip_037_vadeal_score50_subs.mp4",
@@ -8241,7 +8436,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 8,
+      "note_jour_raison": "pique en allemand puis mort, drama peu gardé",
+      "redacteur_description": "Vadeal lance en allemand que c'est ta faute si tu n'es pas millionnaire en plein combat, puis se fait éliminer par adz."
     },
     {
       "filename": "clip_042_momsyfnv2_score50.mp4",
@@ -8352,7 +8550,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 7,
+      "note_jour_raison": "mort de Momsy du 15/12, sans transcription ni chat",
+      "redacteur_description": "Momsy annonce un joueur tombé en fin de partie, se fait éliminer par Xilowww et l'écran de fin s'affiche."
     },
     {
       "filename": "clip_043_talmo_score50.mp4",
@@ -8463,7 +8664,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "Talmo contre un père de joueur, 1 vue",
+      "redacteur_description": "Talmo affronte en 1v1 le père d'un joueur et lui demande si à table ça débite aussi des têtes de noeud."
     },
     {
       "filename": "clip_041_kirillianfn1_score50.mp4",
@@ -8574,7 +8778,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 35,
+      "note_jour_raison": "Kirillian sans voix, poursuite au-dessus de la ville",
+      "redacteur_description": "Kirillian poursuit une équipe au-dessus de la ville, entre dans sa box et y décroche des éliminations, sans un mot."
     },
     {
       "filename": "clip_039_mongraal_score50_subs.mp4",
@@ -8686,7 +8893,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 9,
+      "note_jour_raison": "Mongraal parle à une IA, hors jeu, en anglais",
+      "redacteur_description": "En courant sur la map, Mongraal ordonne à une IA qui contrôle son PC de remettre son stream en 60 fps sans rien leaker."
     },
     {
       "filename": "clip_046_wazz_score50.mp4",
@@ -8798,7 +9008,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 3,
+      "note_jour_raison": "extrait du tirage, même moment que c059",
+      "redacteur_description": "Devant le tableau des groupes, WaZz répète qu'il va tomber sur la Roumanie de Shxrk pendant que le chat défend Snoxx."
     },
     {
       "filename": "clip_047_k1ng_score50_subs.mp4",
@@ -8910,7 +9123,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 13,
+      "note_jour_raison": "kill en box de K1ng, court mais streamer peu gardé",
+      "redacteur_description": "K1ng attaque un joueur en build fight, l'élimine dans sa box et lâche no, hermanito ; le chat plaint l'adversaire."
     },
     {
       "filename": "clip_045_wazz_score50.mp4",
@@ -9022,7 +9238,10 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 4,
+      "note_jour_raison": "mort distraite de WaZz, 2 vues",
+      "redacteur_description": "WaZz discute en anglais avec Pablo dans le chat, lâche son écran des yeux et se fait éliminer en plein combat."
     },
     {
       "filename": "clip_044_noahreyli_score50_subs.mp4",
@@ -9133,7 +9352,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 47,
+      "note_jour_raison": "Noahreyli très gardé, 200 en créatif avec cri",
+      "redacteur_description": "Noahreyli met 200 à son adversaire en 1v1 créatif, crie oh my god et annonce qu'il doit aller se laver les mains."
     },
     {
       "filename": "clip_049_kirillianfn1_score50_subs.mp4",
@@ -9245,7 +9467,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 39,
+      "note_jour_raison": "Kirillian touche Freeze en créatif, réaction oh my god",
+      "redacteur_description": "Kirillian affronte Freeze en créatif, le touche après une série d'edits et s'exclame oh mon dieu."
     },
     {
       "filename": "clip_050_peterbot_score50_subs.mp4",
@@ -9313,9 +9538,9 @@
       "drive_view_url": "https://drive.google.com/file/d/1_3Po-fcA8uDJZahopCSDd_hh8boge5oc/view",
       "chat_clip_url": "",
       "size_mb": 27.6,
-      "arc_id": null,
-      "arc_position": 0,
-      "arc_label": "",
+      "arc_id": "seq_digest_2026-12-27_2",
+      "arc_position": 3,
+      "arc_label": "PETERBOT ET RON : LA REMONTÉE DE 0-3",
       "review_flag": "",
       "review_ai_keep_original": null,
       "review_drop_reason": "",
@@ -9356,7 +9581,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 27,
+      "note_jour_raison": "Peterbot survit à 17 PV puis engueule son mate",
+      "redacteur_description": "Peterbot survit à 17 PV en 2v2, perd quand même le round et s'énerve contre son coéquipier déjà mort."
     },
     {
       "filename": "clip_048_kirillianfn1_score50.mp4",
@@ -9467,7 +9695,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 43,
+      "note_jour_raison": "Kirillian, deux kills dans la même box, chat réactif",
+      "redacteur_description": "Kirillian prend un mur dans une box, élimine un joueur puis en enchaîne un second dans la même structure."
     },
     {
       "filename": "clip_052_kirillianfn1_score50_subs.mp4",
@@ -9579,7 +9810,10 @@
       "tiktok_fan_url": "",
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
-      "tiktok_fan_posts": []
+      "tiktok_fan_posts": [],
+      "note_jour": 15,
+      "note_jour_raison": "Kirillian meurt en endgame, simple plainte sur la zone",
+      "redacteur_description": "Kirillian se plaint de la vitesse de la zone en endgame, force un combat et se fait éliminer aussitôt."
     },
     {
       "filename": "clip_051_wazz_score50.mp4",
@@ -9691,7 +9925,283 @@
       "tiktok_fan_account": "",
       "tiktok_fan_caption": "",
       "tiktok_fan_posts": [],
-      "editorial_context": "Dans best-of Dentoz recemment : Nikof"
+      "editorial_context": "Dans best-of Dentoz recemment : Nikof",
+      "note_jour": 4,
+      "note_jour_raison": "lecture des groupes, vanne mineure sur Gordete",
+      "redacteur_description": "WaZz relit les groupes du tournoi et résume le duo ibérique par Gordete et le deuxième, ce qui fait rire le chat."
     }
-  ]
+  ],
+  "redacteur": {
+    "sujet_du_jour": "Snayzy qui dit ne plus y arriver face à Ice, adossé au tirage de la Myke Winter Rivals où HavoK tombe dans le groupe de la mort : la Solary Cup du brief n'existe dans aucun clip, et ce tirage est la seule actu neuve du matin.",
+    "titres": [
+      {
+        "titre": "SNAYZY N'ARRIVE PLUS À JOUER ? 😢 HAVOK DANS LE GROUPE DE LA MORT 😱",
+        "accroche_1": {
+          "clip_id": "co_FurtiveAmorphousFoxYouWHY-HQiJaJO-TNoHT4mB__snayzy_1227",
+          "pourquoi": "Snayzy rate son pompe, meurt et dit lui-même qu'il ne peut plus jouer, qu'il n'y arrive plus.",
+          "existe": true,
+          "streamer": "snayzy"
+        },
+        "accroche_2": {
+          "clip_id": "v6_cl_4715__wazz_1227",
+          "pourquoi": "WaZz voit HavoK tirer la Grèce, la Suède de Wox et la France et parle de groupe de la mort.",
+          "existe": true,
+          "streamer": "wazz"
+        },
+        "angle": "actu"
+      },
+      {
+        "titre": "ZETFAR MONTRE SON VISAGE S'IL SE QUALIFIE ? 🤩 KURAMA MET 200 ET L'INSULTE 🤣",
+        "accroche_1": {
+          "clip_id": "v6_cl_11710__zetfartv_1227",
+          "pourquoi": "ZetFar lie son face reveal à une qualification en Coupe du monde sans construction.",
+          "existe": true,
+          "streamer": "zetfartv"
+        },
+        "accroche_2": {
+          "clip_id": "co_CoweringUnsightlyLEDTooSpicy-dTwh4Tbin6jScf7Q__kurama203_1227",
+          "pourquoi": "Kurama met 200 au sniper puis insulte son adversaire à chaud.",
+          "existe": true,
+          "streamer": "kurama_203"
+        },
+        "angle": "croustillant"
+      },
+      {
+        "titre": "JOLAVANILLE IMITÉ PAR TALMO EN TOURNOI 🤣 PETERBOT REMONTE UN 0-3 🤯",
+        "accroche_1": {
+          "clip_id": "co_BlueCharmingPorcupine4Head-c3LycKRp8Xg6ijVV__talmo_1227",
+          "pourquoi": "Talmo imite Jolavanille qui panique en tournoi, cam en grand.",
+          "existe": true,
+          "streamer": "talmo"
+        },
+        "accroche_2": {
+          "clip_id": "co_TameKitschyClintDoritosChip-xee8ndh66YbiWYY3__peterbot_1227",
+          "pourquoi": "Peterbot conclut la remontée de 0-3 à la victoire, guidé par Ron.",
+          "existe": true,
+          "streamer": "peterbot"
+        },
+        "angle": "performance"
+      }
+    ],
+    "a_eviter": "Ne pas bâtir tout le titre sur WaZz ou sur un clip talk : ces clips finissent jetés, et les titres à deux accroches vagues (7/12) font les moins bonnes vues.",
+    "modele": "claude-fable-5-2",
+    "genere_le": "2026-12-27T07:10:07",
+    "plan": {
+      "titre_index": 1,
+      "titre": "SNAYZY N'ARRIVE PLUS À JOUER ? 😢 HAVOK DANS LE GROUPE DE LA MORT 😱",
+      "duree_cible_min": 15,
+      "ossature": [
+        {
+          "position": 1,
+          "clip_id": "co_FurtiveAmorphousFoxYouWHY-HQiJaJO-TNoHT4mB__snayzy_1227",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "ouverture",
+          "pourquoi": "Pompe raté, mort et la phrase du titre dans les premières secondes : se comprend sans contexte."
+        },
+        {
+          "position": 2,
+          "clip_id": "co_TrustworthySquareThymeKappaRoss-zpTTdrqWmusjcR5j__snayzy_1227",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Le 12-2 contre Ice installe la question : Snayzy est-il vraiment à la rue ?"
+        },
+        {
+          "position": 3,
+          "clip_id": "co_SpeedyDignifiedDurianDancingBaby-VhVN0sQe5Di98YkQ__stizo_1227",
+          "streamer": "stizo_",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Le sursaut de Stizo, court et drôle, change de voix après deux Snayzy."
+        },
+        {
+          "position": 4,
+          "clip_id": "co_ThirstyFragileAuberginePeanutButterJellyTime-YbbiqWQwWszjwoVz__kurama203_1227",
+          "streamer": "kurama_203",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Premier top 1 francophone de la vidéo, meilleure note du jour."
+        },
+        {
+          "position": 5,
+          "clip_id": "co_FrigidFairPoultryKevinTurtle-TR-TqZnPHuVipzsb__peterbot_1227",
+          "streamer": "peterbot",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Peterbot prend la hauteur en 2v2 : lance le bloc performance."
+        },
+        {
+          "position": 6,
+          "clip_id": "co_TameKitschyClintDoritosChip-xee8ndh66YbiWYY3__peterbot_1227",
+          "streamer": "peterbot",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "La remontée de 0-3 se conclut, chat en OMG."
+        },
+        {
+          "position": 7,
+          "clip_id": "co_FineFilthySkunkKreygasm-qsL7DZB8DVrpc2Lu__kirillianfn1_1227",
+          "streamer": "kirillianfn1",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Coup de pompe sec de Kirillian, respiration sans parole."
+        },
+        {
+          "position": 8,
+          "clip_id": "co_CoweringIntelligentPhoneOSkomodo-nAIscU3GL4u5tlZ3__noahreyli_1227",
+          "streamer": "noahreyli",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Le 200 de Noahreyli et son cri relancent le rythme."
+        },
+        {
+          "position": 9,
+          "clip_id": "community_dentoz-wjtr",
+          "streamer": "community",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Clip commu court tiré de Stizo, transition vers le retour de Snayzy."
+        },
+        {
+          "position": 10,
+          "clip_id": "co_LitigiousSpotlessTruffleThisIsSparta-b4YyHlZlm0WDeFIf__snayzy_1227",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Snayzy tente le 1v2 sur Demus et meurt : le doute grandit avant la réponse."
+        },
+        {
+          "position": 11,
+          "clip_id": "co_OptimisticBumblingEyeballTooSpicy-4hZBYRk7eb6aNQKJ__snayzy_1227",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "reponse",
+          "pourquoi": "La réponse au titre : il annonce le kill à la pioche sur Ice et le réussit."
+        },
+        {
+          "position": 12,
+          "clip_id": "co_MotionlessRoundFlamingoImGlitch-tDFsBL--GBtyFU2P__snayzy_1227",
+          "streamer": "snayzy",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Le crash pad raté d'Ice prolonge la réponse : le problème du duo, c'est aussi Ice."
+        },
+        {
+          "position": 13,
+          "clip_id": "co_CoweringUnsightlyLEDTooSpicy-dTwh4Tbin6jScf7Q__kurama203_1227",
+          "streamer": "kurama_203",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "Le 200 de Kurama et son insulte gardent l'énergie haute."
+        },
+        {
+          "position": 14,
+          "clip_id": "co_SecretiveHumbleWasabiWoofer-PMnOVEf6fZEuZmzd__kirillianfn1_1227",
+          "streamer": "kirillianfn1",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Kill rapide de Kirillian avant le bloc tirage."
+        },
+        {
+          "position": 15,
+          "clip_id": "v6_cl_4715__wazz_1227",
+          "streamer": "wazz",
+          "existe": true,
+          "role": "montee",
+          "pourquoi": "L'accroche 2 : le tirage où HavoK enchaîne Grèce, Suède et France, WaZz explose."
+        },
+        {
+          "position": 16,
+          "clip_id": "co_BlueCharmingPorcupine4Head-c3LycKRp8Xg6ijVV__talmo_1227",
+          "streamer": "talmo",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "L'imitation de Jolavanille par Talmo fait redescendre en rire."
+        },
+        {
+          "position": 17,
+          "clip_id": "community_dentoz-t7nt",
+          "streamer": "community",
+          "existe": true,
+          "role": "liant",
+          "pourquoi": "Clip commu de 14 s tiré de Kurama, pont vers la fin."
+        },
+        {
+          "position": 18,
+          "clip_id": "BraveReliableHamburgerChocolateRain-VnWoIDVWEW3F7pgg",
+          "streamer": "zetfartv",
+          "existe": true,
+          "role": "chute",
+          "pourquoi": "ZetFar chambre le dernier joueur et gagne à 33 kills : on finit sur une victoire."
+        }
+      ],
+      "reponse_du_titre": {
+        "clip_id": "co_OptimisticBumblingEyeballTooSpicy-4hZBYRk7eb6aNQKJ__snayzy_1227",
+        "streamer": "snayzy",
+        "existe": true,
+        "minute_cible": 9.0
+      },
+      "remplissage": "Compléter avec les autres Kirillian et Peterbot bien notés (c010, c011, c036) et le duo Shxrk (c039) ; pour le tirage, n'ajouter que la dernière boule (c060)."
+    },
+    "miniature": {
+      "source": "fable",
+      "titre": "SNAYZY N'ARRIVE PLUS À JOUER ? 😢 HAVOK DANS LE GROUPE DE LA MORT 😱",
+      "gauche": {
+        "clip_id": "co_OptimisticBumblingEyeballTooSpicy-4hZBYRk7eb6aNQKJ__snayzy_1227",
+        "streamer": "snayzy",
+        "texte": "SNAYZY N'ARRIVE PLUS À JOUER ?",
+        "punchline": "J'Y ARRIVE PLUS !",
+        "emoji": "😢",
+        "expression": "defeated and discouraged, lips pressed, eyes looking down at the screen, slight head shake",
+        "scene": "Fortnite build fight inside a wooden box, a missed shotgun shot, elimination feed visible",
+        "palette": [
+          "hot pink",
+          "mint green",
+          "black"
+        ],
+        "planche_case": 1,
+        "seconde": 0.0,
+        "seconde_source": "planche",
+        "ce_quon_voit": "Snayzy en webcam en haut à gauche, de face, casque sur la tête, map de 1v1 derrière"
+      },
+      "droite": {
+        "clip_id": "v6_cl_4208__wazz_1227",
+        "streamer": "wazz",
+        "texte": "HAVOK DANS LE GROUPE DE LA MORT",
+        "punchline": "GROUPE DE LA MORT",
+        "emoji": "😱",
+        "expression": "wide-eyed disbelief, mouth slightly open, eyebrows raised, leaning toward the screen",
+        "scene": "esports group draw board with country flags on a snowy mountain backdrop, one team card highlighted",
+        "palette": [
+          "golden yellow",
+          "white",
+          "navy blue"
+        ],
+        "planche_case": 6,
+        "seconde": 23.64,
+        "seconde_source": "planche",
+        "ce_quon_voit": "WaZz en petite webcam en haut de l'écran, de face, devant le planning du tournoi"
+      },
+      "element_jeu": {
+        "clip_id": "v6_cl_4715__wazz_1227",
+        "streamer": "wazz",
+        "planche_case": 5,
+        "seconde": 145.02,
+        "description": "carte HavoK avec Tjino et Pixie affichée pendant le tirage des groupes"
+      },
+      "idee_creative": "Les deux webcams sont petites dans les clips du jour : recadrer serré sur chaque visage et compléter avec les photos du pipeline. Côté WaZz, le tableau du groupe A avec les drapeaux de la Grèce, de la Suède et de la France alignés derrière lui ; côté Snayzy, son personnage à terre devant un mur en brique.",
+      "visage_manquant": "",
+      "idees_de_repli": [
+        "Gauche Snayzy devant le score 12-2 du 1v1 contre Ice, droite WaZz devant la carte Suède de Wox.",
+        "Gauche Snayzy pioche à la main face à Ice, droite la carte HavoK Tjino/Pixie avec WaZz inquiet."
+      ],
+      "ambiance": "Lumière froide côté tirage, plus chaude côté Snayzy ; émotion dominante : l'inquiétude, découragée à gauche, paniquée à droite.",
+      "a_eviter": "Pas d'écran de lobby, pas deux fois la même expression, pas de drapeaux illisibles ni de noms de joueurs inventés sur le tableau.",
+      "assets_demandes": [
+        "Fusil à pompe",
+        "Icône tableau de tournoi"
+      ]
+    }
+  }
 }
