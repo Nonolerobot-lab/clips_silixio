@@ -2828,6 +2828,11 @@
                     + ' (' + noteJourLibelle(nj) + ' ; ancienne note : ' + Math.round(clip.score || 0) + ')';
                 noteHtml = '<span class="score" title="' + escHtml(njTip).replace(/"/g, '&quot;') + '" style="color:' + noteJourColor(nj) + ';cursor:help;margin-left:0;">' + nj + '<span style="font-size:0.7em;font-weight:normal;"> %</span></span>';
                 detailsHtml += '<div style="' + DET_GRIS + '">Ancienne note (lane) : ' + Math.round(clip.score || 0) + '</div>';
+            } else if (clip.lane === 'fenetre' && clip.fenetre_note) {
+                // GO PO 30/12/2026 : fenetre « selection » = pourquoi ce clip est la (moment
+                // re-regarde, LAN, Twitter, deja garde, sequence), pas son nombre de vues.
+                noteHtml = '<span class="score" title="' + escHtml('N° ' + (clip.fenetre_rang || '?') + ' · ' + (clip.fenetre_raison || '')).replace(/"/g, '&quot;')
+                    + '" style="color:#f1c40f;margin-left:0;cursor:help;">' + escHtml(clip.fenetre_note) + '</span>';
             } else if (clip.lane === 'fenetre') {
                 // GO PO 19/12/2026 : fenetre de clips = triee par vues Twitch, seul critere
                 const vues = Math.round(clip.fenetre_vues || clip.co_view_count || 0);
