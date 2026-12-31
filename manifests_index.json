@@ -3,34 +3,36 @@
     {
       "date": "BACKLOG",
       "label": "⏳ Clips en retard",
-      "total_clips": 303,
+      "total_clips": 202,
       "streamers": [
+        "ajerss",
         "akiiral2",
-        "alibaba_rcm",
         "artskill",
         "asianjeff",
         "aussieantics",
-        "buzzftn",
         "community",
         "cooper",
-        "flickzyv2",
-        "fortnitefraactu",
         "harmonyglitch",
         "k1ng",
         "kirillianfn1",
+        "kurama_203",
         "leothecrack",
+        "merstaach",
         "mongraal",
         "mrsavage",
         "noahreyli",
         "peterbot",
-        "podasai",
+        "queasy",
         "revenja",
         "rezonfn",
         "risezd",
+        "seyytofn",
         "shxrkfnbr",
         "snayzy",
         "stizo_",
         "talmo",
+        "twekfn",
+        "vadeal",
         "venofn",
         "wazz"
       ]
@@ -165,6 +167,39 @@
       ]
     },
     {
+      "date": "2026-12-31",
+      "total_clips": 50,
+      "streamers": [
+        "akiiral2",
+        "alibaba_rcm",
+        "asianjeff",
+        "aussieantics",
+        "community",
+        "cringefn",
+        "k1ng",
+        "khanada_",
+        "kirillianfn1",
+        "kurama_203",
+        "leothecrack",
+        "merstaach",
+        "mongraal",
+        "mrsavage",
+        "noahreyli",
+        "peterbot",
+        "queasy",
+        "revenja",
+        "risezd",
+        "seyytofn",
+        "shxrkfnbr",
+        "snayzy",
+        "stizo_",
+        "talmo",
+        "twekfn",
+        "vadeal",
+        "venofn"
+      ]
+    },
+    {
       "date": "2026-12-30",
       "total_clips": 44,
       "streamers": [
@@ -293,35 +328,7 @@
         "venofn",
         "wazz"
       ]
-    },
-    {
-      "date": "2026-12-24",
-      "total_clips": 145,
-      "streamers": [
-        "alibaba_rcm",
-        "aussieantics",
-        "buzzftn",
-        "flickzyv2",
-        "fortnitefraactu",
-        "harmonyglitch",
-        "k1ng",
-        "kirillianfn1",
-        "leothecrack",
-        "mongraal",
-        "mrsavage",
-        "noahreyli",
-        "peterbot",
-        "podasai",
-        "revenja",
-        "rezonfn",
-        "risezd",
-        "shxrkfnbr",
-        "snayzy",
-        "stizo_",
-        "venofn",
-        "wazz"
-      ]
     }
   ],
-  "latest": "2026-12-30"
+  "latest": "2026-12-31"
 }
